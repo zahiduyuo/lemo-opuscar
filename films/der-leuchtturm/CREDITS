@@ -1,0 +1,17 @@
+Der Leuchtturm – Teaser (Tag 1)
+
+Picture: made in code (three.js, pixel textures and sprites drawn procedurally in this project).
+Engine pieces (px.js, kit.js, fx.js, post_ts.js) adapted from the 2.5D Pixel Art style of the Lemo-Opuscar library.
+
+Voices: generated with ElevenLabs (model eleven_v4), voices from the ElevenLabs voice library:
+  Erzähler – "Chris – Erzählstimme – Sanft"; Henrik – "Cornelius – Wise & Heartwarming Old Man".
+  Generated in the user's ElevenLabs account; use is subject to ElevenLabs' terms for that account.
+
+Music: original score for this film, played with samples:
+  Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios / Sam Gossner),
+  Versilian Community Sample Library (Versilian Studios).
+Sound effects and ambience: synthesized procedurally (no third-party recordings).
+
+Fonts (SIL Open Font License 1.1, Google Fonts): Cinzel (Natanael Gama), Cormorant Garamond (Christian Thalmann),
+  Caveat (Impallari Type).
+Speech check: faster-whisper with the Whisper "small" model (MIT).

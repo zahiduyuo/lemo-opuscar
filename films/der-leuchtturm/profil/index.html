@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../src/fonts/fonts.css">
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+<style>html,body{margin:0;background:#000}</style></head><body><canvas id="c" width="1080" height="1080"></canvas>
+<script type="module">
+import { PX, ramp, hex, h2, fbm } from '../src/px.js';
+import { atlas, GULL, drawGull } from '../src/hero.js';
+const v = new URLSearchParams(location.search).get('v') || 'a';
+const c = document.getElementById('c'), g = c.getContext('2d'); g.imageSmoothingEnabled = false;
+const S = 8, W = 135, H = 135;   // background drawn at 135×135 pixels, ×8
+const P = new PX(W, H);
+const sky = ramp(v === 'b' ? ['#1a1430', '#3a2450', '#7a3a5a', '#d06a5a', '#f0a070'] : ['#04060e', '#0a1224', '#142240', '#20345a', '#30507a'], .45);
+const sea = ramp(['#03060c', '#081428', '#10223c', '#1c3656'], .45);
+P.fill((x, y) => {
+  if (y < 96) { let k = v === 'b' ? y / 96 : 1 - y / 96 * .9; if (v !== 'b') k = .15 + (y / 96) * .7; return sky(k, x, y); }
+  const w = fbm(x * .15, y * .6, 3); return sea(.25 + w * .5 + (y - 96) / 40 * .1, x, y);
+});
+if (v !== 'b') for (let i = 0; i < 60; i++) { const x = h2(i, 1, 3) * W | 0, y = h2(i, 2, 3) * 70 | 0; P.set(x, y, h2(i, 3, 3) > .7 ? '#e8eeff' : '#8a9ac0'); }
+// lighthouse silhouette, far right, with beam
+const tx = 104;
+for (let y = 60; y < 97; y++) { const hw = 3 + (y - 60) * .08; for (let x = Math.floor(tx - hw); x <= tx + hw; x++) P.set(x, y, (y > 70 && y < 76) ? '#0a0a10' : (v === 'b' ? '#2a2030' : '#1a2030')); }
+P.rect(tx - 4, 58, 9, 2, '#0a0a10'); P.rect(tx - 3, 53, 7, 5, '#ffe6a0'); P.rect(tx - 2, 50, 5, 3, '#0c2a1c');
+// beam toward upper left
+const bc = document.createElement('canvas'); bc.width = W; bc.height = H; const bg = bc.getContext('2d');
+bg.drawImage(P.done(), 0, 0);
+bg.globalCompositeOperation = 'lighter';
+const gr = bg.createLinearGradient(tx, 55, 0, 20); gr.addColorStop(0, 'rgba(255,230,160,.55)'); gr.addColorStop(1, 'rgba(255,230,160,0)');
+bg.fillStyle = gr; bg.beginPath(); bg.moveTo(tx, 55); bg.lineTo(0, 0); bg.lineTo(0, 40); bg.closePath(); bg.fill();
+const rg = bg.createRadialGradient(tx, 55, 0, tx, 55, 14); rg.addColorStop(0, 'rgba(255,240,190,.9)'); rg.addColorStop(1, 'rgba(255,200,120,0)'); bg.fillStyle = rg; bg.fillRect(tx - 14, 41, 28, 28);
+g.drawImage(bc, 0, 0, W * S, H * S);
+// bollard + the gull, big, centre-left
+const A = atlas(GULL, drawGull, 20, 16), fr = A.names.indexOf(v === 'c' ? 'scream' : 'stand');
+const gs = 30, gx = 150, gy = 330;
+g.fillStyle = '#141418'; g.fillRect(gx + 7 * gs - 20, gy + 15 * gs, 6 * gs - 40, 1080);
+g.fillStyle = '#26262e'; g.fillRect(gx + 7 * gs - 20, gy + 15 * gs, 6 * gs - 40, 24);
+// captain's cap on the gull (pixel, same scale)
+g.drawImage(A.canvas, fr * 20, 0, 20, 16, gx, gy, 20 * gs, 16 * gs);
+const cap = (px, py, w, h, col) => { g.fillStyle = col; g.fillRect(gx + px * gs, gy + py * gs, w * gs, h * gs); };
+cap(12, 1, 5, 2, '#1a2238'); cap(12, 1, 5, 1, '#2a3658'); cap(12, 3, 5, 1, '#eeeae0'); cap(16, 3, 3, 1, '#0a0a10'); cap(14, 2, 1, 1, '#e2c27c');
+cap(11, 1, 1, 3, '#0a0a10'); cap(17, 1, 1, 2, '#0a0a10'); cap(12, 0, 5, 1, '#0a0a10');
+window.DUR = 1; window.render = () => {}; window.READY = true;
+</script></body></html>

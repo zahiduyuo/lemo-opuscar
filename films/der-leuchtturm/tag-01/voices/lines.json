@@ -1,0 +1,181 @@
+[
+ {
+  "id": "e01",
+  "who": "ERZÄHLER",
+  "prompt": "[low] [intense] Das Boot ist dein einziger Weg nach Hause. [short pause] Und jemand will nicht, dass du es nimmst.",
+  "text": "Das Boot ist dein einziger Weg nach Hause. Und jemand will nicht, dass du es nimmst.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e02",
+  "who": "ERZÄHLER",
+  "prompt": "[calm] Du hast dich auf eine Anzeige gemeldet. [short pause] Dreißigtausend Euro. Keine Fragen.",
+  "text": "Du hast dich auf eine Anzeige gemeldet. Dreißigtausend Euro. Keine Fragen.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e03",
+  "who": "ERZÄHLER",
+  "prompt": "[amused] Du hast nachgerechnet: tausend Euro pro Tag. [short pause] Fürs Licht-Anmachen. [short pause] Klingt fair.",
+  "text": "Du hast nachgerechnet: tausend Euro pro Tag. Fürs Licht-Anmachen. Klingt fair.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "j01",
+  "who": "JENS",
+  "prompt": "[gruff] Dreißig Tage. Dann hol ich dich ab. [short pause] Und hör zu… mach das Licht an. Jeden Abend.",
+  "text": "Dreißig Tage. Dann hol ich dich ab. Und hör zu… mach das Licht an. Jeden Abend.",
+  "voice": "Willy Lübke U2swAVvmpE98PJAkPUMP",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e04",
+  "who": "ERZÄHLER",
+  "prompt": "[dry] Er sagt das, als wäre es wichtiger als du. [short pause] Dann ist er weg. [short pause] Mit deinem Koffer.",
+  "text": "Er sagt das, als wäre es wichtiger als du. Dann ist er weg. Mit deinem Koffer.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e05",
+  "who": "ERZÄHLER",
+  "prompt": "[amused] Die Insel hat zwei Robben, einen Ölschuppen… [short pause] und eine Möwe, die dich jetzt schon hasst.",
+  "text": "Die Insel hat zwei Robben, einen Ölschuppen… und eine Möwe, die dich jetzt schon hasst.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e06",
+  "who": "ERZÄHLER",
+  "prompt": "[softly] Kein Netz. Kein Mensch. [short pause] Du wolltest weg von allem. [short pause] Das hier ist… ziemlich genau „alles weg\".",
+  "text": "Kein Netz. Kein Mensch. Du wolltest weg von allem. Das hier ist… ziemlich genau „alles weg\".",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e07",
+  "who": "ERZÄHLER",
+  "prompt": "[curious] Der Wärter vor dir hieß Henrik. [short pause] Einundvierzig Jahre war er hier. Allein. [short pause] Und er hat dir ein Notizbuch hinterlassen. Eine Anleitung.",
+  "text": "Der Wärter vor dir hieß Henrik. Einundvierzig Jahre war er hier. Allein. Und er hat dir ein Notizbuch hinterlassen. Eine Anleitung.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "h01",
+  "who": "HENRIK",
+  "prompt": "[warmly] [raspy] Moin, Nächster. Regel eins: Das Licht brennt ab Sonnenuntergang. Keine Minute später. [short pause] Docht /dɔxt/ gerade schneiden, Zylinder putzen, dann zünden. [chuckles] In der Reihenfolge. Sonst rußt alles voll.",
+  "text": "Moin, Nächster. Regel eins: Das Licht brennt ab Sonnenuntergang. Keine Minute später. Docht gerade schneiden, Zylinder putzen, dann zünden. In der Reihenfolge. Sonst rußt alles voll.",
+  "voice": "Cornelius 2baru8J0e15nxuG3bzXy",
+  "model": "eleven_v4",
+  "note": "IPA /dɔxt/ ile v4 \"Docht\" kelimesini iki kez okudu; birincisi kesildi (orijinal: voices/orig/). Whisper Docht'u \"Dort\" duyar (bilinen durum)."
+ },
+ {
+  "id": "h02",
+  "who": "HENRIK",
+  "prompt": "[serious] [softly] Und egal was passiert: Lass das Licht nie ausgehen.",
+  "text": "Und egal was passiert: Lass das Licht nie ausgehen.",
+  "voice": "Cornelius 2baru8J0e15nxuG3bzXy",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e08",
+  "who": "ERZÄHLER",
+  "prompt": "[slowly] Im Regal: das alte Logbuch. Seit achtzehnhundertsiebenundneunzig.",
+  "text": "Im Regal: das alte Logbuch. Seit achtzehnhundertsiebenundneunzig.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e09",
+  "who": "ERZÄHLER",
+  "prompt": "[quietly] Paulsen. Letzter Eintrag: Tag acht. [short pause] Hansen: Tag zwölf. [short pause] Brodersen: Tag neunzehn. [short pause] Petersen: Tag dreiundzwanzig.",
+  "text": "Paulsen. Letzter Eintrag: Tag acht. Hansen: Tag zwölf. Brodersen: Tag neunzehn. Petersen: Tag dreiundzwanzig.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e10",
+  "who": "ERZÄHLER",
+  "prompt": "[uneasy] Keiner kam bis Tag dreißig. [short pause] Die Einträge… hören einfach auf.",
+  "text": "Keiner kam bis Tag dreißig. Die Einträge… hören einfach auf.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e11",
+  "who": "ERZÄHLER",
+  "prompt": "[softly] Nur einer hat weitergeschrieben. Tag dreißig. Tag einunddreißig. [short pause] Einundvierzig Jahre lang. [short pause] Henrik.",
+  "text": "Nur einer hat weitergeschrieben. Tag dreißig. Tag einunddreißig. Einundvierzig Jahre lang. Henrik.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e12",
+  "who": "ERZÄHLER",
+  "prompt": "[dry] [quietly] Du schaust auf die Anzeige. Dreißigtausend Euro. [short pause] Plötzlich klingt das nicht mehr ganz so fair.",
+  "text": "Du schaust auf die Anzeige. Dreißigtausend Euro. Plötzlich klingt das nicht mehr ganz so fair.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e13",
+  "who": "ERZÄHLER",
+  "prompt": "[breathless] Sonnenuntergang. Hundertzweiunddreißig Stufen. [short pause] Und die Streichhölzer… [laughs] hat die Möwe!",
+  "text": "Sonnenuntergang. Hundertzweiunddreißig Stufen. Und die Streichhölzer… hat die Möwe!",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e14",
+  "who": "ERZÄHLER",
+  "prompt": "[amused] Erste Lektion auf der Insel: Die Möwe ist nicht dein Freund.",
+  "text": "Erste Lektion auf der Insel: Die Möwe ist nicht dein Freund.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4",
+  "note": "Whisper \"nicht ein Freund\" duyuyor: t ve d birleşiyor. Dinleyip \"dein\" olduğunu teyit et."
+ },
+ {
+  "id": "e15",
+  "who": "ERZÄHLER",
+  "prompt": "[in awe] Docht. Glas. Feuer.",
+  "text": "Docht. Glas. Feuer.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4",
+  "note": "IPA /dɔxt/ ile v4 \"Docht\" kelimesini iki kez okudu; birincisi kesildi (orijinal: voices/orig/). Whisper Docht'u \"Dort\" duyar (bilinen durum)."
+ },
+ {
+  "id": "e16",
+  "who": "ERZÄHLER",
+  "prompt": "[moved] Irgendwo da draußen hat dich gerade jemand gesehen. [short pause] Zum ersten Mal seit Langem… fühlst du dich nicht allein.",
+  "text": "Irgendwo da draußen hat dich gerade jemand gesehen. Zum ersten Mal seit Langem… fühlst du dich nicht allein.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e17",
+  "who": "ERZÄHLER",
+  "prompt": "[softly] Hinter der Linse: ein Zettel. Henriks Schrift. [short pause] Und auf der Rückseite…",
+  "text": "Hinter der Linse: ein Zettel. Henriks Schrift. Und auf der Rückseite…",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "h03",
+  "who": "HENRIK",
+  "prompt": "[whispers] [raspy] Ich hab's bis Tag dreißig geschafft. Das Boot kam. [long pause] Am Steuer saß niemand.",
+  "text": "Ich hab's bis Tag dreißig geschafft. Das Boot kam. Am Steuer saß niemand.",
+  "voice": "Cornelius 2baru8J0e15nxuG3bzXy",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e18",
+  "who": "ERZÄHLER",
+  "prompt": "[slowly] [nervous] Dreißig Tage. [short pause] Würdest du aufs Boot steigen?",
+  "text": "Dreißig Tage. Würdest du aufs Boot steigen?",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ }
+]

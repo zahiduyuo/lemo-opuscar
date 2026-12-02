@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8">
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+<style>html,body{margin:0;background:#2a3040}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+import { atlas, HERO, GULL, drawHero, drawGull, FW, FH } from '../src/hero.js';
+const c = document.getElementById('c'), g = c.getContext('2d'); g.imageSmoothingEnabled = false;
+const grd = g.createLinearGradient(0,0,0,1080); grd.addColorStop(0,'#3a4660'); grd.addColorStop(1,'#c07858'); g.fillStyle=grd; g.fillRect(0,0,1920,1080);
+const A = atlas(HERO, drawHero, FW, FH), B = atlas(GULL, drawGull, 20, 16);
+const s = 5, perRow = 10;
+A.names.forEach((n,i)=>{ const x = 20 + (i%perRow)*(FW*s+18), y = 20 + Math.floor(i/perRow)*(FH*s+40); g.drawImage(A.canvas, i*FW,0,FW,FH, x,y,FW*s,FH*s); g.fillStyle='#fff'; g.font='18px sans-serif'; g.fillText(n,x,y+FH*s+20); });
+B.names.forEach((n,i)=>{ const x = 20 + i*(20*7+30), y = 20 + 2*(FH*s+40); g.drawImage(B.canvas, i*20,0,20,16, x,y,140,112); g.fillStyle='#fff'; g.fillText(n,x,y+132); });
+window.DUR=1; window.render=()=>{}; window.READY=true;
+</script></body></html>
