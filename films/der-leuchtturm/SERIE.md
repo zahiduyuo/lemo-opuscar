@@ -48,7 +48,7 @@ Adaya gidiyorsun. Senden önceki bekçi Henrik sana kuralların yazılı olduğu
 
 ## Ton
 
-- **Mizah her bölümde:** martı Käpt'n, kahramanın kuru iç sesi, para sayacı (*„Noch 27.000 Euro. Und eine Möwe."*).
+- **Mizah her bölümde:** martı Käpt'n (Tag 2'de Henrik'in kaptan kepini çalar ve kanalın maskotu Käpt'n Möwe olur; ondan sonra hep kepli), kahramanın kuru iç sesi, para sayacı (*„Noch 27.000 Euro. Und eine Möwe."*).
 - **Anlatıcı (Stefan) her şeyi açıkça anlatır:** tarihler, isimler, kurallar. Görüntü sadece onu destekler.
 - **Henrik sıcak, ama giderek daha ciddi.** Her bölümün kuralı biraz daha kişisel.
 - **Doğaüstü yavaş yavaş artar:** Bölüm 1–3'te sadece tuhaflıklar var, 4'ten sonra açıkça doğaüstü.

@@ -12,7 +12,7 @@
 |---|---|
 | Hesap adı | **`kaeptn.moewe`** (YouTube Shorts, Instagram, TikTok) |
 | Görünen ad | Käpt'n Möwe |
-| Sembol | **Martı Käpt'n** (kaptan kepli gümüş martı). Kanalın kalıcı yüzü; **her hikâyede bir yerde görünür**. |
+| Sembol | **Martı Käpt'n** (kaptan kepli gümüş martı). Kanalın kalıcı yüzü; **her hikâyede bir yerde görünür**. **Tek martı:** adadaki huysuz martı ile Käpt'n Möwe aynı karakter. Tag 1'de kepsiz; **Tag 2'de Henrik'in kaptan kepini çalar** ve Käpt'n Möwe olur, sonra hep kepli. |
 | Profil fotoğrafı | `profilbild.jpg` (B: gün batımı, kepli martı, arkada fener) |
 | Biyografi önerisi | *„Jede Geschichte hat eine Möwe. 🕯️ Aktuell: Der Leuchtturm · 30 Tage"* |
 | Dil | Videolar **Almanca** (ses + altyazı). Kullanıcıyla konuşma dili: **Türkçe**. |

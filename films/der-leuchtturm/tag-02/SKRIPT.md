@@ -4,13 +4,13 @@
 **Karakterler:**
 - *Du*
 - *Henrik*: sadece ses ve el yazısı
-- *Käpt'n*: martı
+- *Käpt'n*: martı. **Bu bölümde Henrik'in kaptan kepini çalar ve Käpt'n Möwe olur** (kanalın maskotu); bundan sonra hep kepli.
 - **Yeni:** *Küstenfunk*, telsizdeki kıyı istasyonu. Sakin, resmî bir kadın sesi, hep parazitli.
 
 **Henrik'in dersi:** **Regel 2: Merceği her sabah temizle.**
 **Duygu yayı:** uykusuzluk → martıyla küçük bir dostluk → telsizde dış dünyayla ilk temas, sonra ilk tedirginlik → işin güzelliği → buğudaki ipucu → biri seni izliyor
 
-**Tag 1'den köprü:** Cebinde "Tag 31" yazan kâğıt var. Seyir defterinde senin ilk kaydın duruyor.
+**Tag 1'den köprü:** Cebinde merceğin arkasından çıkan not var (*„Steig an Tag 30 nicht aufs Boot.“* / arkası: *„Am Steuer saß niemand.“*). Seyir defterinde senin ilk kaydın duruyor.
 
 Köşeli parantezler ElevenLabs ses yönergeleridir (İngilizce kalmalı, okunmaz).
 
@@ -18,7 +18,7 @@ Köşeli parantezler ElevenLabs ses yönergeleridir (İngilizce kalmalı, okunma
 
 ## SAHNE 1 — Şafak, kulübe (0:00–0:10) · *hook*
 
-**Görüntü:** Mavi-gri şafak ışığı. Dar bir ranzada uyanıyorsun. Yastığın yanında katlı "Tag 31" kâğıdı duruyor. *Tık. Tık. Tık.* Pencerenin önünde Käpt'n gagasıyla cama vuruyor.
+**Görüntü:** Mavi-gri şafak ışığı. Dar bir ranzada uyanıyorsun. Yastığın yanında Henrik'in katlı notu duruyor. *Tık. Tık. Tık.* Pencerenin önünde Käpt'n gagasıyla cama vuruyor.
 **Kamera:** Kulübenin içi, yüksek 3/4 açı; martıya yakın plan.
 **Ses:** Gaganın cama vurma ritmi, uzakta dalgalar. Müzik yok.
 
@@ -26,12 +26,18 @@ Köşeli parantezler ElevenLabs ses yönergeleridir (İngilizce kalmalı, okunma
 
 ---
 
-## SAHNE 2 — Martıya isim (0:10–0:18) · *mizah + sıcaklık*
+## SAHNE 2 — Kep (0:10–0:20) · *mizah: Käpt'n Möwe doğuyor*
 
-**Görüntü:** Pencereyi açıyorsun. Martı önce sana, sonra masadaki ekmeğe bakıyor. Bir parça koparıp uzatıyorsun; martı kapıp pervaza geri konuyor ve memnun bir şekilde kabarıyor.
-**Ses:** Pencere gıcırtısı, kanat çırpışı, "kek-kek". Tek bir arp notası.
+**Görüntü:** Pencereyi aralıyorsun. Martı içeri dalıyor, yanından geçip doğruca kapının yanındaki eski askılığa gidiyor. Askılıkta, Henrik'in fotoğrafındaki **lacivert, altın şeritli kaptan kepi** asılı. Martı kepi gagasıyla kapıyor, kafasına geçiriyor (biraz yamuk), pervaza konup kabarıyor. Ondan sonra bütün dizi boyunca kep onda.
+**Kamera:** Kulübe içi, yüksek 3/4 açı; martının konuşuyla kepe yakın plan, kısa bir rack focus ile duvardaki Henrik fotoğrafından kepli martıya geçiş (aynı kep).
+**Ses:** Pencere gıcırtısı, kanat çırpışı, askılığın tıkırtısı, memnun bir "kek-kek". Kep kafaya oturduğunda tek bir arp notası ve glockenspiel ile kanalın dört notalı imzası (Tag 1 son kartındaki motif).
 
-> **ERZÄHLER** [amused] Du nennst sie Käpt'n. [short pause] Sie nennt dich gar nichts.
+> **ERZÄHLER** [amused] Kaum ist das Fenster offen, fliegt sie an dir vorbei. [short pause] Direkt zu Henriks alter Kapitänsmütze. [short pause] [dry] Steht ihr besser als ihm.
+> **ERZÄHLER** [dry] Du nennst sie Käpt'n. [short pause] Sie nennt dich gar nichts.
+
+*(Pencere açılır açılmaz yanından uçup geçiyor. Doğruca Henrik'in eski kaptan kepine. Ona Henrik'ten daha çok yakışıyor. Adını Käpt'n koyuyorsun. O sana hiçbir isim koymuyor.)*
+
+**Not:** Bu sahne, kanal maskotu **Käpt'n Möwe**'nin doğuşu. Tag 1'in son kartındaki kepli martı böylece bir ipucuna dönüşür. Sahne 3'teki Henrik cümlesi (*„Und sag der Möwe Guten Morgen. Sonst klaut sie."*) ve anlatıcının *„Zu spät."* cevabı da artık kepe ve kaşığa birlikte gönderme yapıyor.
 
 ---
 
@@ -124,7 +130,7 @@ Yavaşça başını kaldırıyorsun, merdivenin tepesine, fener odasına doğru.
 | Süre / metin | ~250 kelime + telsiz sesleri + ~15 sn yalnızca görüntü → yaklaşık 1:55–2:00 |
 | Seri etiketi | `DER LEUCHTTURM · TAG 2 / 30` |
 | Yeni setler | Şafakta kulübe (ranza, pencere, telsiz köşesi), gündüz fener odası (prizma gökkuşakları), spiral merdivenin dibi |
-| Yeni çizimler | Uyanma pozu, telsiz pozu, eldivenle silme pozu (2 kare), hohlama, eğilip tahtayı kaldırma, yukarı bakma; martı: cama vurma, kaşık çalma; polaroid yakın çekimi |
+| Yeni çizimler | Uyanma pozu, telsiz pozu, eldivenle silme pozu (2 kare), hohlama, eğilip tahtayı kaldırma, yukarı bakma; martı: cama vurma, kep kapma, kepli duruş (`cap`, `capScream` Tag 1'de hazır), kaşık çalma; yeni prop: kapı yanında askılık ve Henrik'in kepi; polaroid yakın çekimi |
 | Yeni ses | Küstenfunk (kadın, telsiz filtresi: band-pass ve hafif distorsiyon, `sfx.radio`) |
 | Native move | Buğunun içinde beliren yazı; gün ışığının prizmalarda gökkuşağına bölünmesi |
 | Sessizlikler | Sahne 1 başı (sadece vuruş), Sahne 4 (telsiz, müzik yok), Sahne 6 (sert kesme), Sahne 8 (neredeyse tam sessizlik) |
@@ -135,5 +141,5 @@ Yavaşça başını kaldırıyorsun, merdivenin tepesine, fener odasına doğru.
 | Bölüm | İpucu | Soru |
 |---|---|---|
 | Tag 1 | Yırtık sayfa: „Tag 31." · Jens: „Dreißig Tage. Versprochen." | 31. gün ne olacak? |
-| Tag 2 | Küstenfunk Henrik'in hâlâ adada olduğunu sanıyor · Camdaki „132" · Fenerden çekilmiş bir polaroid: sen, dün | Henrik adada mı? Seni kim izliyor? |
+| Tag 2 | Martı Henrik'in kepini alıyor (Käpt'n Möwe doğar) · Küstenfunk Henrik'in hâlâ adada olduğunu sanıyor · Camdaki „132" · Fenerden çekilmiş bir polaroid: sen, dün | Henrik adada mı? Seni kim izliyor? |
 | Tag 3 (öneri) | Regel 3: Saat mekanizmasını her 4 saatte bir kur. Sabah mekanizma çoktan kurulmuş. | Gece fenere biri mi çıkıyor? |
