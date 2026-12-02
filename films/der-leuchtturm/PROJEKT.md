@@ -61,6 +61,7 @@
 |---|---|
 | ✅ Teaser | `der-leuchtturm-teaser.mp4` (41 sn, eski anlatıcı Chris). Yayınlanmadı. Yeni yön (hook + Stefan) Bölüm 1'de uygulanacak. |
 | ✅ Bölüm 1 sesleri | 22 satır, `tag-01/voices/`, Whisper ile kontrol edildi (ElevenLabs flow „Der Leuchtturm – Tag 1 Stimmen“, `CmizbLx8ZbMHlSKorQ8R`) |
+| ✅ Bölüm 1 videosu | `tag-01/der-leuchtturm-tag-01.mp4` (2:50, 1080×1920, 30 fps, −14 LUFS) + `tag-01/der-leuchtturm-tag-01_de.srt`. Kod: `tag-01/src/` (render ~63 dk, 3 worker, GPU yok). **Sonraki bölümler ~2:00, render 4 worker.** |
 | ✅ Bölüm 1 senaryosu | `tag-01/SKRIPT.md` (v4, eskisi `SKRIPT_v3.md`; v3: ilan, 30.000 €, kaybolan bekçiler, Henrik'in kâğıdı) |
 | ✅ Dizi kitabı | `SERIE.md` |
 | ⏳ Bölüm 2 senaryosu | `tag-02/SKRIPT.md` eski yapıda; v3 kurallarına göre güncellenmeli |
