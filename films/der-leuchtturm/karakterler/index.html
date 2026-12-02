@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../tag-01/src/fonts/fonts.css">
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+<style>html,body{margin:0;background:#000}</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import { PX, ramp, h2 } from '../tag-01/src/px.js';
+import { atlas, HERO, GULL, JENS, SEAL, drawHero, drawGull, drawJens, drawSeal, FW, FH, GW, GH } from '../tag-01/src/hero.js';
+await document.fonts.ready;
+const c = document.getElementById('c'), g = c.getContext('2d'); g.imageSmoothingEnabled = false;
+// background: dusk sea, dark plate
+const bg = g.createLinearGradient(0, 0, 0, 1920); bg.addColorStop(0, '#141c2c'); bg.addColorStop(1, '#0a0e18'); g.fillStyle = bg; g.fillRect(0, 0, 1080, 1920);
+const GOLD = '#e2c27c', PAPER = '#eeeae0';
+g.textAlign = 'center'; g.fillStyle = GOLD; g.font = '700 64px Cinzel'; g.fillText('DER LEUCHTTURM', 540, 120);
+g.font = 'italic 40px "Cormorant Garamond"'; g.fillStyle = PAPER; g.fillText('Die Figuren · Tag 1', 540, 175);
+const H = atlas(HERO, drawHero, FW, FH), J = atlas(JENS, drawJens, FW, FH), G = atlas(GULL, drawGull, GW, GH);
+const SW = 30, SH = 14; const S_ = atlas(SEAL, drawSeal, SW, SH);
+const fr = (A, fw, fh, name, x, y, s) => { const i = A.names.indexOf(name); g.drawImage(A.canvas, i * fw, 0, fw, fh, x, y, fw * s, fh * s); };
+function card(y, h, title, sub) {
+  g.fillStyle = 'rgba(255,255,255,.04)'; g.fillRect(40, y, 1000, h); g.strokeStyle = GOLD; g.globalAlpha = .5; g.lineWidth = 2; g.strokeRect(40, y, 1000, h); g.globalAlpha = 1;
+  g.textAlign = 'left'; g.fillStyle = GOLD; g.font = '700 38px Cinzel'; g.fillText(title, 70, y + 55);
+  g.fillStyle = PAPER; g.font = 'italic 30px "Cormorant Garamond"'; g.fillText(sub, 70, y + 95);
+}
+// 1 hero
+card(220, 420, 'DU', 'Der neue Wärter · roter Overall, Mütze');
+['idle0', 'w1', 'match2', 'sitPhone'].forEach((n, i) => fr(H, FW, FH, n, 80 + i * 240, 340, 6));
+// 2 Jens + Henrik
+card(670, 420, 'JENS  ·  HENRIK', 'Der Fährmann  ·  der Wärter vor dir (41 Jahre)');
+['stand', 'point'].forEach((n, i) => fr(J, FW, FH, n, 80 + i * 230, 790, 6));
+{ const P = new PX(20, 26), Sep = ramp(['#3a2e22', '#6a5640', '#9a8466', '#c8b48e', '#e8dab8']), Fr = ramp(['#1a100a', '#3a2414', '#5a3a1e']);
+  P.fill((x, y) => { if (x < 2 || y < 2 || x > 17 || y > 23) return Fr(x === 0 || y === 0 ? .9 : .4, x, y); return Sep(.62 + (h2(x, y, 5) - .5) * .1 - y * .004, x, y); });
+  const s = (x, y, v) => P.set(x, y, Sep(v, x, y));
+  for (let y = 5; y < 8; y++) for (let x = 6; x < 14; x++) s(x, y, .12); for (let x = 5; x < 15; x++) s(x, 8, .2);
+  for (let y = 9; y < 14; y++) for (let x = 7; x < 13; x++) s(x, y, .75); s(8, 10, .1); s(11, 10, .1);
+  for (let y = 12; y < 17; y++) for (let x = 6 + (y > 14 ? 1 : 0); x < 14 - (y > 14 ? 1 : 0); x++) s(x, y, .95);
+  for (let y = 17; y < 24; y++) for (let x = 3; x < 17; x++) s(x, y, .2 + ((x + y) % 3 ? 0 : .06)); for (let y = 17; y < 19; y++) for (let x = 7; x < 13; x++) s(x, y, .3);
+  g.drawImage(P.done(), 640, 790, 20 * 13, 26 * 11); }
+// 3 gull
+card(1120, 340, 'DIE MÖWE', 'Hasst dich. Klaut die Streichhölzer.');
+['stand', 'scream', 'f1box'].forEach((n, i) => fr(G, GW, GH, n, 90 + i * 320, 1240, 12));
+// 4 Käpt'n Möwe + seals
+card(1490, 380, "KÄPT'N MÖWE  ·  ROBBEN", 'Das Gesicht des Kanals  ·  die zwei Nachbarn');
+fr(G, GW, GH, 'cap', 80, 1600, 13);
+if (S_) ['lie', 'up'].forEach((n, i) => fr(S_, SW, SH, n, 480 + i * 280, 1680, 8));
+window.DUR = 1; window.render = () => {}; window.READY = true;
+</script></body></html>

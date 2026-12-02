@@ -243,4 +243,4 @@ export const makeHero = () => makeSprite('hero');
 export const makeGull = () => makeSprite('gull');
 export const makeJens = () => makeSprite('jens');
 export const makeSeal = () => makeSprite('seal');
-export { atlas, HERO, GULL, JENS, SEAL, drawHero, drawGull, drawJens, FW, FH, GW, GH };
+export { atlas, HERO, GULL, JENS, SEAL, drawHero, drawGull, drawJens, drawSeal, FW, FH, GW, GH };
