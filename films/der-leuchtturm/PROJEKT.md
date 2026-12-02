@@ -6,6 +6,15 @@
 
 ---
 
+## 0. Yeni sohbette nereden devam?
+
+1. Bu dosyayı, sonra `SERIE.md` ve `tag-02/SKRIPT.md`'yi oku.
+2. **Bölüm 1 bitti:** `tag-01/der-leuchtturm-tag-01.mp4`. Bütün kodu `tag-01/src/` altında: `story.js` (zaman çizelgesi, tek kaynak), `island.js` (setler ve kameralar), `hero.js` (pixel karakterler), `ui.js` (yazılar, kâğıtlar, son kart), `mix.py` (müzik, foley, ses). Yeniden üretmek için: `sh films/der-leuchtturm/tag-01/build.sh`.
+3. **Bölüm 2 için:** `tag-01/src`'yi `tag-02/src`'ye kopyala; `story.js`'yi yeni sahnelerle baştan yaz, setleri ve kodu yeniden kullan.
+4. **ElevenLabs kredisi az:** Tag 1'den sonra yaklaşık 2.100 kredi kaldı (ücretsiz plan). Her satır 1 versiyon, asla tekrar üretme; hata varsa kes ya da düzelt. Önce senaryonun kullanıcı tarafından onaylanması gerekiyor.
+5. **Süre:** her bölüm **~2:00** (Shorts sınırı 3:00). Render bu sunucuda GPU'suz: 3D kare başına ~2,8 sn. 4 worker kullan.
+6. Kullanıcıyla **Türkçe** konuş; videolar **Almanca**.
+
 ## 1. Kanal
 
 | | |
@@ -33,7 +42,7 @@
 | **Du** (ana karakter = izleyici) | Kırmızı muşamba tulum, gri balıkçı kazağı, lacivert bere, siyah lastik çizme (taslaktaki seçenek **H**) | Konuşmaz; anlatıcı ona "du" der | Her şeyden kaçmak isteyen biri. Kuru bir mizahı var. |
 | **Erzähler** (anlatıcı) | — | **Stefan – Pleasant and Thoughtful** · voice_id `vDwyDGr1eD8s7GL6PX9i` | Hikâyeyi taşır. Teaser'daki "Chris" **artık kullanılmayacak** (kullanıcı beğenmedi). |
 | **Henrik** | Kaptan kepi, gri sakal, lacivert kazak (taslaktaki seçenek **F**). Şimdilik sadece fotoğraf ve el yazısı. | **Cornelius – Wise & Heartwarming Old Man** · `2baru8J0e15nxuG3bzXy` | 41 yıl adada kalmış eski bekçi. Defteri: *„Für den Nächsten."* Sıcak ama giderek gizemli. |
-| **Käpt'n** (martı) | Tombul gümüş martı, gözünün üstünde koyu leke, sarı gaga, kırmızı nokta | Sentez martı sesi | Her şeyi çalar, kahramandan "nefret eder". Mizahın ana kaynağı. |
+| **Käpt'n** (martı) | Tombul gümüş martı, gözünün üstünde koyu leke, sarı gaga, kırmızı nokta. **Tag 2'den itibaren Henrik'in lacivert, altın şeritli kaptan kepiyle** (sprite kareleri `cap`, `capScream` hazır) | Sentez martı sesi | Her şeyi çalar, kahramandan "nefret eder". Mizahın ana kaynağı. **Kanal maskotu Käpt'n Möwe ile aynı karakter.** |
 | **Jens** (tekne kaptanı) | Yaşlı, huysuz Kuzey Almanyalı denizci | **Willy Lübke** · `U2swAVvmpE98PJAkPUMP` (seçildi; örnek: `stimmproben/Jens_A_Willy.mp3`) | Seni getirir, 30. gün almaya gelecek. Güvenilir mi? |
 | Küstenfunk (Bölüm 2+) | Telsizdeki kıyı istasyonu | Seçilmedi (sakin bir kadın sesi, telsiz filtresi) | |
 
@@ -64,14 +73,15 @@
 | ✅ Bölüm 1 videosu | `tag-01/der-leuchtturm-tag-01.mp4` (2:50, 1080×1920, 30 fps, −14 LUFS) + `tag-01/der-leuchtturm-tag-01_de.srt`. Kod: `tag-01/src/` (render ~63 dk, 3 worker, GPU yok). **Sonraki bölümler ~2:00, render 4 worker.** |
 | ✅ Bölüm 1 senaryosu | `tag-01/SKRIPT.md` (v4, eskisi `SKRIPT_v3.md`; v3: ilan, 30.000 €, kaybolan bekçiler, Henrik'in kâğıdı) |
 | ✅ Dizi kitabı | `SERIE.md` |
-| ⏳ Bölüm 2 senaryosu | `tag-02/SKRIPT.md` eski yapıda; v3 kurallarına göre güncellenmeli |
+| ⏳ Bölüm 2 senaryosu | `tag-02/SKRIPT.md`: Sahne 2 yeni (martı Henrik'in kepini çalar → Käpt'n Möwe), Tag 1 köprüsü güncellendi. Kalan: Tag 1 v4 yapısına göre gözden geçir (hook + „… Stunden vorher“, para sayacı, ~2:00), Küstenfunk sesi seç. |
 | ✅ Jens'in sesi | Willy Lübke (A) |
-| ▶️ Sıradaki adım | Bölüm 1'in üretimi: Stefan + Henrik + Jens sesleri → yeni setler (tekne yolculuğu, seyir defteri, spiral merdiven, kâğıdın arkası, son kart) → render (~2–2,5 saat bu sunucuda) → mix → teslim |
+| ✅ Karakter sayfası | `karakterler/sheet_0.jpg` (Tag 1'deki bütün sprite'lar) |
+| ▶️ Sıradaki adım | **Bölüm 2:** senaryoyu kesinleştir → kullanıcıya göster → sesler (Stefan, Cornelius, Küstenfunk için kadın sesi) → `tag-01/src`'yi `tag-02/src`'ye kopyalayıp yeni setler → render → mix → teslim |
 
 ## 6. Teknik notlar (bulut oturumu için)
 
 - Proje klasörü: `films/der-leuchtturm/` (git'te `films/` yok sayılıyor; bu klasör branch'e `-f` ile eklendi).
-- Render: GPU yok → `LEMO_ANGLE=swiftshader`, `--size 1080x1920 --fps 30 --workers 2 --q 'tilt=1'`. 3D kareler ~2,3 sn/kare.
+- Render: GPU yok → `LEMO_ANGLE=swiftshader`, `--size 1080x1920 --fps 30 --workers 4 --q 'tilt=1'`. 3D kareler ~2,8 sn/kare (Tag 1: 5.113 kare, 3 worker ile 63 dk).
 - Ortam ağ izinleri (eklendi): `elevenlabsusercontent.com` (ses indirme), Hugging Face (`huggingface.co`, `us.aws.cdn.hf.co` …; Whisper için).
 - Konuşma kontrolü: `HF_HUB_DISABLE_XET=1 .venv/bin/python films/der-leuchtturm/src/asr_de.py` (Whisper small, Almanca). Whisper "Docht"u her seferinde "Dort" duyuyor: bilinen istisna.
 - Tek komutla teaser'ı yeniden üretmek: `sh films/der-leuchtturm/build.sh`
