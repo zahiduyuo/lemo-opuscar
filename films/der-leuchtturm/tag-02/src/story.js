@@ -1,7 +1,7 @@
 // Der Leuchtturm · Tag 2 / 30 „03:12". Timeline (seconds): shots, voice lines, key events. Single source of truth.
 // Line times are built from the real take lengths (voices/dur.json, copied into VD) and the gaps between lines.
 export const FPS = 30;
-export const VD = { k01: 4.5, e01: 7.5, e02: 4.4, e03: 5.0, e04: 6.8, e05: 4.0, e06: 6.0, h01: 8.5, h02: 5.0, h03: 8.5, e07: 5.6, e08: 7.6, e09: 3.6, e10: 5.6, k02: 4.6, k03: 5.2, e11: 2.4, e12: 5.6, e13: 6.6, e14: 7.4, e15: 7.6 };
+export const VD = { k01: 4.03, e01: 6.45, e02: 4.21, e03: 4.55, e04: 6.07, e05: 3.24, e06: 5.28, h01: 8.39, h02: 4.59, h03: 7.02, e07: 5.07, e08: 6.82, e09: 2.62, e10: 5.07, k02: 3.53, k03: 4.77, e11: 1.3, e12: 4.69, e13: 6.48, e14: 6.35, e15: 5.47 };
 const SUB = {
   k01: '… und Henrik hat sich heute Nacht gemeldet. Um drei Uhr zwölf.',
   e01: 'Henrik ist seit gestern weg. Einundvierzig Jahre war er hier. Und heute Nacht … hat er gefunkt.',
@@ -63,7 +63,7 @@ export const T = {
   mic: S.radio.a + .2, freeze: V.k02 + 1.0,
   noch: V.k03 + VD.k03 - .9, static: V.e11 - .2,
   steps: S.stairs.a + .3, bottom: V.e12 + 3.4, wobble: V.e12 + 4.4, lift: V.e12 + VD.e12 + .2, tin: V.e12 + VD.e12 + .9,
-  open2: V.e13 + 1.2, photoIn: V.e13 + 2.4, figure: V.e14 + .2, flip: V.e14 + 3.2, money: V.e15 + VD.e15 + .3,
+  open2: V.e13 + 1.2, photoIn: V.e13 + 3.0, figure: V.e14 + .2, flip: V.e14 + 3.2, money: V.e15 + VD.e15 + .3,
   endIn: S.end.a,
 };
 export const shotAt = t => SHOTS.find(s => t >= s.a && t < s.b) || SHOTS[SHOTS.length - 1];
