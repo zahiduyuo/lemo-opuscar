@@ -48,12 +48,14 @@ for L in lines:
         if best is None or score > best[0]: best = (score, p, y, words, sim, st)
     if not best: print('no takes for', L['id']); continue
     _, p, y, words, sim, st = best
+    if not words or sim < .6: print('BAD', L['id'], 'regenerate this line'); continue
     # gate everything outside the words, with 15 ms fades
     mk = mask_for(words, len(y), pre=.05, post=.12).astype(np.float32)
     k = int(.015 * SR); g = np.convolve(mk, np.ones(k) / k, 'same')
     y = y * (0.006 + 0.994 * g)
     a = max(0, int((words[0]['s'] - .06) * SR)); b = min(len(y), int((words[-1]['e'] + .22) * SR))
     y = y[a:b]; off = a / SR
+    if len(y) < SR * .3: print('BAD', L['id'], 'too short'); continue
     fade = int(.01 * SR); y[:fade] *= np.linspace(0, 1, fade); y[-fade:] *= np.linspace(1, 0, fade)
     sf.write(f"{vdir}/{L['id']}.wav", y, SR)
     WORDS[L['id']] = dict(dur=len(y) / SR, take=os.path.basename(p), sim=round(sim, 3), stray=round(st, 2),

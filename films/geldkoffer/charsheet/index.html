@@ -9,25 +9,25 @@ window.DUR=1;
 function label(x,y,a,b){g.fillStyle='#24242C';g.font='600 30px Jost';g.textAlign='center';g.fillText(a,x,y);g.fillStyle='#9C978C';g.font='500 20px Jost';g.letterSpacing='2px';g.fillText(b,x,y+30);g.letterSpacing='0px';g.textAlign='left';}
 window.render=()=>{
   g.fillStyle='#F3F0EA';g.fillRect(0,0,W,H);
-  g.fillStyle='#24242C';g.font='600 56px Jost';g.fillText('Die Truhe — Figuren',80,100);
-  g.fillStyle='#9C978C';g.font='500 24px Jost';g.fillText('DU: gelbe Mütze + gelber Schal. Grün bleibt nur für das Geld.',80,142);
+  g.fillStyle='#24242C';g.font='600 56px Jost';g.fillText('The Freezer — Characters',80,100);
+  g.fillStyle='#9C978C';g.font='500 24px Jost';g.fillText('YOU: yellow beanie + yellow scarf. Green is only for the money.',80,142);
   // row 1: du in poses
   const fy1=640, h=380;
   g.strokeStyle='#E2DDD2';g.lineWidth=3;g.beginPath();g.moveTo(60,fy1);g.lineTo(W-60,fy1);g.stroke();
-  const p1=[['stand','stehen'],['reach','greifen'],['shock','Schock'],['carry','tragen'],['think','grübeln']];
-  p1.forEach(([p,n],i)=>{const x=200+i*300;FIG.draw(g,x,fy1,h,p,'du',{flip:p==='reach'?-1:0});
+  const p1=[['stand','stand','neutral'],['reach','reach','shock'],['shock','shock','shock'],['carry','carry','worried'],['think','think','worried']];
+  p1.forEach(([p,n,f],i)=>{const x=200+i*300;FIG.draw(g,x,fy1,h,p,'du',{flip:p==='reach'?-1:0,face:f});
     if(p==='carry'){g.fillStyle='#3B3B44';g.beginPath();g.roundRect(x-40,fy1-205,96,70,10);g.fill();g.fillStyle='#3E9B5F';g.fillRect(x-26,fy1-212,30,12);g.fillRect(x+10,fy1-212,30,12);}
-    label(x,fy1+50,'DU',n.toUpperCase());});
+    label(x,fy1+50,'YOU',n.toUpperCase());});
   // face option
-  const fx=1720;g.fillStyle='#9C978C';g.font='500 20px Jost';g.letterSpacing='2px';g.fillText('OPTION: GESICHT',fx-110,200);g.letterSpacing='0px';
+  const fx=1720;g.fillStyle='#9C978C';g.font='500 20px Jost';g.letterSpacing='2px';g.fillText('EXPRESSIONS',fx-110,200);g.letterSpacing='0px';
   FIG.draw(g,fx-60,fy1-140,240,'stand','du',{face:'neutral'});FIG.draw(g,fx+70,fy1-140,240,'stand','du',{face:'worried'});
   FIG.draw(g,fx-60,fy1+130,240,'stand','du',{face:'shock'});FIG.draw(g,fx+70,fy1+130,240,'stand','du',{face:'angry'});
   // row 2: cast
   const fy2=1280;
   g.strokeStyle='#E2DDD2';g.lineWidth=3;g.beginPath();g.moveTo(60,fy2);g.lineTo(W-60,fy2);g.stroke();
-  const cast=[['polizei','stop','Polizei','STOPP'],['zoll','hold','Zoll','KONTROLLE'],['bank','stand','Bank','BERATERIN'],['haendler','hold','Autohändler','SCHLÜSSEL'],
-    ['cousin','stand','Cousin Deniz','IMBISS'],['pruefer','hold','Finanzamt','PRÜFERIN'],['besitzer','stand','Der Besitzer','???']];
-  cast.forEach(([r,p,a,b],i)=>{const x=150+i*268;FIG.draw(g,x,fy2,h,p,r);
+  const cast=[['polizei','stop','Police','POLICE'],['zoll','hold','Customs','CBP'],['bank','stand','Bank teller','BANK'],['haendler','hold','Dealer','CARS / AUCTION'],
+    ['cousin','stand','Cousin Dee','LAUNDROMAT'],['pruefer','hold','IRS auditor','IRS'],['besitzer','stand','The Owner','???']];
+  cast.forEach(([r,p,a,b],i)=>{const x=150+i*268;FIG.draw(g,x,fy2,h,p,r,{face:r==='besitzer'?'angry':'neutral'});
     if(r==='haendler'){g.fillStyle='#24242C';g.beginPath();g.roundRect(x+70,fy2-276,22,34,6);g.fill();}
     if(r==='pruefer'){g.fillStyle='#E9E4DA';g.strokeStyle='#24242C';g.lineWidth=4;g.beginPath();g.roundRect(x+62,fy2-300,48,64,4);g.fill();g.stroke();}
     if(r==='zoll'){g.fillStyle='#24242C';g.beginPath();g.roundRect(x+64,fy2-280,28,36,4);g.fill();}

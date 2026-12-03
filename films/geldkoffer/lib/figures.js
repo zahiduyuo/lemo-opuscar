@@ -2,10 +2,10 @@
 // costumes as flat fills behind the ink lines. FIG.draw(g, x, footY, h, pose, role, opt)
 (function () {
   const INK = '#24242C', PAPER = '#F3F0EA';
-  const ROLE = {
+  const ROLE = {  // roles: du = you (hero), polizei = police, zoll = customs (CBP), bank = teller, haendler = dealer/auctioneer, cousin = laundromat, besitzer = the owner, pruefer = IRS auditor
     du:       { hat: 'beanie', scarf: true, col: '#F2B62C' },
-    polizei:  { hat: 'police', jacket: '#2E3C60', label: 'POLIZEI', labelCol: '#F3F0EA' },
-    zoll:     { hat: 'zoll', jacket: '#5D7077', label: 'ZOLL', labelCol: '#F3F0EA' },
+    polizei:  { hat: 'police', jacket: '#2E3C60', label: 'POLICE', labelCol: '#F3F0EA' },
+    zoll:     { hat: 'zoll', jacket: '#5D7077', label: 'CBP', labelCol: '#F3F0EA' },
     bank:     { hair: 'bun', jacket: '#8193AE', badge: true },
     haendler: { hair: 'slick', jacket: '#B5AFA4', tie: '#9B3D3D' },
     cousin:   { hat: 'paper', apron: '#FBFAF6' },
@@ -87,20 +87,22 @@
     }
     if (R.glasses) { g.strokeStyle = INK; g.lineWidth = lw * .4; for (const s of [-1, 1]) { g.beginPath(); g.arc(cx + s * 15 * u + 6 * u * flip, cy + 2 * u, 11 * u, 0, 7); g.stroke(); } }
     // face (optional): two dots and brows
-    if (opt.face) {
+    const face = opt.face === false ? null : (opt.face || 'neutral');
+    if (face) {
       const fx = cx + 8 * u * flip; g.fillStyle = INK;
       for (const s of [-1, 1]) { g.beginPath(); g.arc(fx + s * 14 * u, cy + 4 * u, 4.2 * u, 0, 7); g.fill(); }
       g.lineWidth = lw * .35; g.strokeStyle = INK;
-      const bw = opt.face === 'worried' ? 1 : opt.face === 'angry' ? -1 : 0;
+      const bw = face === 'worried' ? 1 : face === 'angry' ? -1 : 0;
       for (const s of [-1, 1]) { g.beginPath(); g.moveTo(fx + s * 22 * u, cy - 8 * u + bw * 4 * u); g.lineTo(fx + s * 7 * u, cy - 9 * u - bw * 4 * u); g.stroke(); }
-      g.beginPath(); if (opt.face === 'shock') g.arc(fx, cy + 22 * u, 6 * u, 0, 7); else { g.moveTo(fx - 9 * u, cy + 21 * u); g.quadraticCurveTo(fx, cy + 21 * u + (opt.face === 'worried' ? -4 : 3) * u, fx + 9 * u, cy + 21 * u); } g.stroke();
+      g.beginPath(); if (face === 'shock') g.arc(fx, cy + 22 * u, 6 * u, 0, 7); else { g.moveTo(fx - 9 * u, cy + 21 * u); g.quadraticCurveTo(fx, cy + 21 * u + (face === 'worried' ? -4 : face === 'happy' ? 6 : 3) * u, fx + 9 * u, cy + 21 * u); } g.stroke();
     }
     // hats
     g.strokeStyle = INK; g.lineWidth = lw * .55;
     if (R.hat === 'beanie') {
-      g.fillStyle = R.col; g.beginPath(); g.arc(cx, cy - 2 * u, r + 4 * u, Math.PI, 0); g.lineTo(cx + r + 4 * u, cy - 2 * u); g.closePath(); g.fill(); g.stroke();
-      g.beginPath(); g.roundRect(cx - r - 7 * u, cy - 12 * u, 2 * r + 14 * u, 18 * u, 6 * u); g.fill(); g.stroke();
-      g.beginPath(); g.arc(cx, cy - r - 10 * u, 9 * u, 0, 7); g.fill(); g.stroke();
+      const by = cy - 16 * u;   // sits above the eyes
+      g.fillStyle = R.col; g.beginPath(); g.arc(cx, by, r + 3 * u, Math.PI, 0); g.closePath(); g.fill(); g.stroke();
+      g.beginPath(); g.roundRect(cx - r - 6 * u, by - 8 * u, 2 * r + 12 * u, 16 * u, 6 * u); g.fill(); g.stroke();
+      g.beginPath(); g.arc(cx, by - r - 8 * u, 9 * u, 0, 7); g.fill(); g.stroke();
     } else if (R.hat === 'police' || R.hat === 'zoll') {
       const c = R.hat === 'police' ? '#2E3C60' : '#5D7077';
       g.fillStyle = c; g.beginPath(); g.moveTo(cx - r - 6 * u, cy - 20 * u); g.lineTo(cx + r + 6 * u, cy - 20 * u); g.lineTo(cx + r - 4 * u, cy - r - 12 * u); g.lineTo(cx - r + 4 * u, cy - r - 12 * u); g.closePath(); g.fill(); g.stroke();
