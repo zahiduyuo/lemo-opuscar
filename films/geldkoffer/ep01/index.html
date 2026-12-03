@@ -87,22 +87,27 @@ function camera(cx,cy,z){g.translate(W/2,PIC/2);g.scale(z,z);g.translate(-cx,-cy
 
 // ---------- scenes: f(t, s0, s1) draws world, returns nothing ----------
 const S = {};
-S.hook=(t,s0,s1)=>{ // pull back out of the money to the open freezer
-  const k=ss(seg(t,s0+.3,s1-.2));
-  g.save();camera(lerp(470,520,k),lerp(975,860,k),lerp(6.2,1.08,eo(k)));
+S.hook=(t,s0,s1)=>{ // a wall of money, then cut to the pull back out of the freezer
+  const tc=1.7;
+  if(t<tc){const z=1.25-.15*(t/tc);g.save();g.translate(W/2,PIC/2);g.scale(z,z);g.translate(-W/2,-PIC/2);
+    g.fillStyle=C.inside;g.fillRect(-200,-200,W+400,PIC+400);
+    for(let r=0;r<14;r++)for(let c=-1;c<5;c++)brick(c*250+(r%2)*125-40,r*118-60,232,104);g.restore();}
+  else {
+  const k=ss(seg(t,tc,s1-.2));
+  g.save();camera(lerp(475,520,k),lerp(985,860,k),lerp(2.6,1.08,eo(k)));
   storageRoom();freezer(1,0);
   FIG.draw(g,880,1250,430,'reach','du',{t,face:'shock',flip:0});
   brick(632,962,62,26);
-  g.restore();
+  g.restore();}
   // the count, big, top-left
   const v=1800000*eo(seg(t,s0+.4,lt('l01')+2.2));
   g.fillStyle='rgba(243,240,234,.0)';font(600,104);g.fillStyle=C.paper;
-  g.save();g.shadowColor='rgba(36,36,44,.55)';g.shadowBlur=18;g.fillText(money$(v),64,250);g.restore();
+  const cw=g.measureText(money$(1800000)).width;rr(44,84,cw+60,200,16);g.fillStyle='rgba(36,36,44,.82)';g.fill();g.fillStyle=C.paper;g.fillText(money$(v),70,250);g.fillStyle='#6CC48C';
   font(500,22);g.letterSpacing='4px';g.fillStyle=C.paper;g.fillText('THE FREEZER · PART 1',68,128);g.letterSpacing='0px';
 };
 S.auction=(t,s0,s1)=>{
   const k=ss(seg(t,s0,s1));
-  g.save();camera(lerp(380,760,k),760,1.0);
+  g.save();camera(lerp(620,880,k),900,1.32);
   const FL=1180;
   g.fillStyle=C.sky;g.fillRect(-600,-600,2600,FL+600);
   // building with roll-up doors
@@ -140,7 +145,7 @@ S.auction=(t,s0,s1)=>{
     for(const [ox,sz] of [[300,1],[370,.8]]){const bx=x+ox,by=y+230;g.fillStyle='#C9B27A';g.beginPath();g.moveTo(bx-30*sz,by-120*sz);g.lineTo(bx+30*sz,by-120*sz);g.lineTo(bx+16*sz,by-70*sz);g.lineTo(bx-16*sz,by-70*sz);g.fill();
       g.fillRect(bx-5*sz,by-70*sz,10*sz,40*sz);g.fillRect(bx-26*sz,by-30*sz,52*sz,16*sz);g.strokeStyle=C.ink;g.lineWidth=3;g.strokeRect(bx-26*sz,by-30*sz,52*sz,16*sz);}
     g.restore();}
-  stamp('SOLD · $500',W/2+40,980,46,-.12,seg(t,tg,tg+.18));
+  stamp('SOLD · $500',860,430,52,-.12,seg(t,tg,tg+.18));
 };
 S.lease=(t,s0,s1)=>{
   g.fillStyle='#C9BBA3';g.fillRect(0,0,W,PIC);
@@ -187,12 +192,12 @@ S.weight=(t,s0,s1)=>{
   FIG.draw(g,900,FL,420,'shock','du',{t,face:'shock',flip:1});
   g.restore();
   textIn('18,000',64,420,600,150,lt('l10')-.1,t);
-  textIn('BILLS · ABOUT 40 LB',70,480,500,30,lt('l10')+.6,t,C.mute);
+  textIn('BILLS · ABOUT 40 LB',70,500,500,40,lt('l10')+.6,t,C.mute);
 };
 S.rule=(t,s0,s1)=>{
   g.fillStyle=C.paper;g.fillRect(0,0,W,PIC);
   const ta=lt('l12');
-  textIn('FOUND CASH',64,420,600,92,ta-.1,t);
+  textIn('FOUND CASH',64,420,600,92,s0,t);
   textIn('→ CALL THE POLICE',64,530,600,64,wt('l12','call')-.1,t,C.ink);
   // police officer pops in
   const p=back(seg(t,wt('l12','police')-.2,wt('l12','police')+.3));
@@ -214,7 +219,7 @@ S.bars=(t,s0,s1)=>{
   const a1=eo(seg(t,wt('l15','maybe')-.4,wt('l15','maybe')+.2)), a2=eo(seg(t,wt('l15','million')-.6,wt('l15','million')+1.0));
   if(a1>0){g.fillStyle=C.ink;g.fillRect(160,base-26*a1,240,26*a1);textIn('a maybe',160,base-60,600,48,wt('l15','maybe')-.3,t);
     font(500,20);g.letterSpacing='3px';g.fillStyle=C.mute;g.fillText('CALL THE POLICE',160,base+44);g.letterSpacing='0px';}
-  if(a2>0){g.fillStyle=C.money;g.fillRect(600,base-900*a2,300,900*a2);font(600,56);g.fillStyle=C.money;g.fillText(money$(1800000*a2),560,base-900*a2-34);
+  if(a2>0){g.fillStyle=C.money;g.fillRect(600,base-900*a2,300,900*a2);font(600,56);g.fillStyle=C.money;g.fillText(money$(a2>.995?1800000:1800000*a2),560,base-900*a2-34);
     font(500,20);g.letterSpacing='3px';g.fillStyle=C.mute;g.fillText('KEEP IT · RIGHT NOW',600,base+44);g.letterSpacing='0px';}
 };
 S.van=(t,s0,s1)=>{
@@ -291,7 +296,7 @@ function hud(t){
 function subs(t){
   const s=TL.subs.find(x=>t>=x.t0&&t<x.t1); if(!s)return;
   const a=Math.min(seg(t,s.t0,s.t0+.12),1-seg(t,s.t1-.1,s.t1));
-  g.globalAlpha=a;g.fillStyle=C.money;g.fillRect(56,1500,6,60);font(600,50);g.fillStyle=C.ink;g.fillText(s.text,84,1548);g.globalAlpha=1;
+  g.globalAlpha=a;g.fillStyle=C.money;g.fillRect(56,1500,6,60);let fs=50;font(600,fs);while(g.measureText(s.text).width>W-140&&fs>36){fs-=2;font(600,fs);}g.fillStyle=C.ink;g.fillText(s.text,84,1548);g.globalAlpha=1;
 }
 
 window.render=(t)=>{
