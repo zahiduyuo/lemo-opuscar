@@ -14,6 +14,7 @@
 4. **Sesler artık Chatterbox ile (3 Aralık 2026, kullanıcı kararı):** ücretsiz, MIT lisansı (ticari serbest), bu sunucuda CPU'da satır başına ~20–60 sn. Araç: `tools/stimme.py` (kullanımı dosyanın başında). Ortamın setup script'i `/opt/chatterbox`'ı ve modeli her oturumda hazır kurar. Sesler `stimmen/ref/`'teki Tag 1 kliplerinden (Stefan, Cornelius) klonlanır; duygu = uygun referans klip + `ex` (abartı) ayarı. Her satırdan birkaç take üret, en iyisini seç, Whisper ile kontrol et. ElevenLabs'te hâlâ 2.099 karakter var (yedek). Denenip elenenler: aşağıda §3 „Ses motoru".
 5. **Süre:** her bölüm **~2:00** (Shorts sınırı 3:00). Render bu sunucuda GPU'suz: 3D kare başına ~2,8 sn. 4 worker kullan.
 6. Kullanıcıyla **Türkçe** konuş; videolar **Almanca**.
+7. **Çalışma şekli (kullanıcı kararı, 3 Aralık 2026):** Her bölüm için önce **sadece senaryoyu** gönder. Onay gelince bölümü baştan sona üret ve teslim et; arada soru sorma. **Seslerin kalitesi en önemli konu:** her satıra birkaç take üret, her take'i Whisper ile kontrol et (eksik ya da yanlış kelime), patlama, uzun sessizlik ve garip uzamaları ölç; zayıf olanları yeniden üret. Render'dan önce seçilen bütün satırları tek bir dinleme dosyası olarak kullanıcıya gönder; beğenmediği satırı yeniden yap.
 
 ## 1. Kanal
 
