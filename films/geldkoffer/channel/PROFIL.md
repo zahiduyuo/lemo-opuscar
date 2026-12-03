@@ -13,7 +13,7 @@ Profil metinleri İngilizce (kanalın dili). Her hikâye değişince yalnızca *
 ## Ad ve tutamak
 
 - **Ad:** Yellow Beanie Stories
-- **Tutamak:** `@yellowbeaniestories` (kesin). Tüm platformlarda aynısı.
+- **Tutamak:** `@yellowbeanie.stories` (YouTube'da alındı). `@yellowbeaniestories` YouTube'da başkasına ait. TikTok ve Instagram'da da `yellowbeanie.stories` tercih edilir.
 
 ## YouTube: kanal açıklaması
 
