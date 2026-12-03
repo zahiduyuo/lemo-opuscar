@@ -11,7 +11,7 @@
 1. Bu dosyayı, sonra `SERIE.md` ve `tag-02/SKRIPT.md`'yi oku.
 2. **Bölüm 1 bitti:** `tag-01/der-leuchtturm-tag-01.mp4`. Bütün kodu `tag-01/src/` altında: `story.js` (zaman çizelgesi, tek kaynak), `island.js` (setler ve kameralar), `hero.js` (pixel karakterler), `ui.js` (yazılar, kâğıtlar, son kart), `mix.py` (müzik, foley, ses). Yeniden üretmek için: `sh films/der-leuchtturm/tag-01/build.sh`.
 3. **Bölüm 2 için:** `tag-01/src`'yi `tag-02/src`'ye kopyala; `story.js`'yi yeni sahnelerle baştan yaz, setleri ve kodu yeniden kullan.
-4. **ElevenLabs kredisi az:** Tag 1'den sonra yaklaşık 2.100 kredi kaldı (ücretsiz plan). Her satır 1 versiyon, asla tekrar üretme; hata varsa kes ya da düzelt. Önce senaryonun kullanıcı tarafından onaylanması gerekiyor.
+4. **ElevenLabs kredisi az:** Tag 1'den sonra 2.099 karakter kaldı (3 Aralık 2026'da kontrol edildi; Tag 2 ~1.800 harcar) (ücretsiz plan). Her satır 1 versiyon, asla tekrar üretme; hata varsa kes ya da düzelt. Önce senaryonun kullanıcı tarafından onaylanması gerekiyor.
 5. **Süre:** her bölüm **~2:00** (Shorts sınırı 3:00). Render bu sunucuda GPU'suz: 3D kare başına ~2,8 sn. 4 worker kullan.
 6. Kullanıcıyla **Türkçe** konuş; videolar **Almanca**.
 
@@ -73,7 +73,7 @@
 | ✅ Bölüm 1 videosu | `tag-01/der-leuchtturm-tag-01.mp4` (2:50, 1080×1920, 30 fps, −14 LUFS) + `tag-01/der-leuchtturm-tag-01_de.srt`. Kod: `tag-01/src/` (render ~63 dk, 3 worker, GPU yok). **Sonraki bölümler ~2:00, render 4 worker.** |
 | ✅ Bölüm 1 senaryosu | `tag-01/SKRIPT.md` (v4, eskisi `SKRIPT_v3.md`; v3: ilan, 30.000 €, kaybolan bekçiler, Henrik'in kâğıdı) |
 | ✅ Dizi kitabı | `SERIE.md` |
-| ⏳ Bölüm 2 senaryosu | `tag-02/SKRIPT.md`: Sahne 2 yeni (martı Henrik'in kepini çalar → Käpt'n Möwe), Tag 1 köprüsü güncellendi. Kalan: Tag 1 v4 yapısına göre gözden geçir (hook + „… Stunden vorher“, para sayacı, ~2:00), Küstenfunk sesi seç. |
+| ⏳ Bölüm 2 senaryosu | `tag-02/SKRIPT.md` **v2** (eski: `SKRIPT_v1.md`): Tag 1 v4 yapısında (hook „132" → *Drei Stunden vorher*, sayaç 1.000 → 2.000 €, izleyiciye soru), 20 satır, ~212 kelime, ~1.800 karakter. **Kullanıcı onayı bekleniyor.** Küstenfunk ses adayları (telsiz filtreli ücretsiz örnekler): `stimmproben/kuestenfunk/` → Alina `QR3u6NImjjOZiLeMunRk`, Melissa `paJLeKT4SGdqKEMFGc6U`, Mone `9MLJqrJovoHNO3qBlSfy`. |
 | ✅ Jens'in sesi | Willy Lübke (A) |
 | ✅ Karakter sayfası | `karakterler/sheet_0.jpg` (Tag 1'deki bütün sprite'lar) |
 | ▶️ Sıradaki adım | **Bölüm 2:** senaryoyu kesinleştir → kullanıcıya göster → sesler (Stefan, Cornelius, Küstenfunk için kadın sesi) → `tag-01/src`'yi `tag-02/src`'ye kopyalayıp yeni setler → render → mix → teslim |
