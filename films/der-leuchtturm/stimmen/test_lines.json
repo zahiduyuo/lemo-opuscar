@@ -1,0 +1,4 @@
+[
+ {"id": "e02", "text": "Tag zwei. Du hast kaum geschlafen. Und jemand klopft.", "ref": "stefan_e04", "ex": 0.5, "cfg": 0.4},
+ {"id": "h03", "text": "Und sag der Möwe Guten Morgen. Sonst klaut sie.", "ref": "cornelius", "ex": 0.9, "cfg": 0.3}
+]

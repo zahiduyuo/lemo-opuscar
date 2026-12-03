@@ -11,7 +11,7 @@
 1. Bu dosyayı, sonra `SERIE.md` ve `tag-02/SKRIPT.md`'yi oku.
 2. **Bölüm 1 bitti:** `tag-01/der-leuchtturm-tag-01.mp4`. Bütün kodu `tag-01/src/` altında: `story.js` (zaman çizelgesi, tek kaynak), `island.js` (setler ve kameralar), `hero.js` (pixel karakterler), `ui.js` (yazılar, kâğıtlar, son kart), `mix.py` (müzik, foley, ses). Yeniden üretmek için: `sh films/der-leuchtturm/tag-01/build.sh`.
 3. **Bölüm 2 için:** `tag-01/src`'yi `tag-02/src`'ye kopyala; `story.js`'yi yeni sahnelerle baştan yaz, setleri ve kodu yeniden kullan.
-4. **ElevenLabs kredisi az:** Tag 1'den sonra 2.099 karakter kaldı (3 Aralık 2026'da kontrol edildi; Tag 2 ~1.800 harcar) (ücretsiz plan). Her satır 1 versiyon, asla tekrar üretme; hata varsa kes ya da düzelt. Önce senaryonun kullanıcı tarafından onaylanması gerekiyor.
+4. **Sesler artık Chatterbox ile (3 Aralık 2026, kullanıcı kararı):** ücretsiz, MIT lisansı (ticari serbest), bu sunucuda CPU'da satır başına ~20–60 sn. Araç: `tools/stimme.py` (kullanımı dosyanın başında). Ortamın setup script'i `/opt/chatterbox`'ı ve modeli her oturumda hazır kurar. Sesler `stimmen/ref/`'teki Tag 1 kliplerinden (Stefan, Cornelius) klonlanır; duygu = uygun referans klip + `ex` (abartı) ayarı. Her satırdan birkaç take üret, en iyisini seç, Whisper ile kontrol et. ElevenLabs'te hâlâ 2.099 karakter var (yedek). Denenip elenenler: aşağıda §3 „Ses motoru".
 5. **Süre:** her bölüm **~2:00** (Shorts sınırı 3:00). Render bu sunucuda GPU'suz: 3D kare başına ~2,8 sn. 4 worker kullan.
 6. Kullanıcıyla **Türkçe** konuş; videolar **Almanca**.
 
@@ -46,7 +46,9 @@
 | **Jens** (tekne kaptanı) | Yaşlı, huysuz Kuzey Almanyalı denizci | **Willy Lübke** · `U2swAVvmpE98PJAkPUMP` (seçildi; örnek: `stimmproben/Jens_A_Willy.mp3`) | Seni getirir, 30. gün almaya gelecek. Güvenilir mi? |
 | Küstenfunk (Bölüm 2+) | Telsizdeki kıyı istasyonu | Seçilmedi (sakin bir kadın sesi, telsiz filtresi) | |
 
-**Ses kuralları:** Duygu yönergeleri köşeli parantez içinde ve İngilizce, örneğin `[whispers]`, `[amused]`. **IPA kullanma:** eleven_v4 IPA yazımını ikinci bir kelime gibi okuyor („Docht, Docht“). Fazla kelime çıkarsa kesip at, yeniden üretme. Satırları teker teker üret; ücretsiz planın dakika sınırı var. Kredi tasarrufu: her satır için 1 versiyon (`generations_count: 1`); örnekleri kısa tut. ElevenLabs flow: *„Der Leuchtturm – Teaser Stimmen"* (`0wrXcUB5aTB2sYnjtHxJ`).
+**Ses motoru (3 Aralık 2026 testleri, `stimmproben/`):** ✅ **Chatterbox Multilingual** seçildi (`stimmproben/chatterbox/`; kullanıcı: „iyi"). Elenenler: VoiceStudio/VoxCPM2 klon (duygu yok) ve ses tasarımı (kullanıcı: „çok kötü"); VoiceStudio/OmniVoice (CC-BY-NC, ticari değil); dots.tts (bu CPU'da bir satır >15 dk); Qwen3-TTS VoiceDesign (`stimmproben/qwen/duygu/`: duygu yanlış, ses satırdan satıra değişiyor) ve CustomVoice (`stimmproben/qwen/customvoice/`); Fish Audio S2 (ticari değil, kullanıcı durdurdu). Sıradaki aday gerekirse: **Kartoffelbox** (Almanca Chatterbox, MIT, HF'de kabul + kullanıcı token'ı gerekir).
+
+**ElevenLabs ses kuralları (yedek):** Duygu yönergeleri köşeli parantez içinde ve İngilizce, örneğin `[whispers]`, `[amused]`. **IPA kullanma:** eleven_v4 IPA yazımını ikinci bir kelime gibi okuyor („Docht, Docht“). Fazla kelime çıkarsa kesip at, yeniden üretme. Satırları teker teker üret; ücretsiz planın dakika sınırı var. Kredi tasarrufu: her satır için 1 versiyon (`generations_count: 1`); örnekleri kısa tut. ElevenLabs flow: *„Der Leuchtturm – Teaser Stimmen"* (`0wrXcUB5aTB2sYnjtHxJ`).
 
 ## 4. Dizi: "Der Leuchtturm" (30 bölüm, her bölüm bir gün)
 
@@ -76,13 +78,14 @@
 | ⏳ Bölüm 2 senaryosu | `tag-02/SKRIPT.md` **v2** (eski: `SKRIPT_v1.md`): Tag 1 v4 yapısında (hook „132" → *Drei Stunden vorher*, sayaç 1.000 → 2.000 €, izleyiciye soru), 20 satır, ~212 kelime, ~1.800 karakter. **Kullanıcı onayı bekleniyor.** Küstenfunk ses adayları (telsiz filtreli ücretsiz örnekler): `stimmproben/kuestenfunk/` → Alina `QR3u6NImjjOZiLeMunRk`, Melissa `paJLeKT4SGdqKEMFGc6U`, Mone `9MLJqrJovoHNO3qBlSfy`. |
 | ✅ Jens'in sesi | Willy Lübke (A) |
 | ✅ Karakter sayfası | `karakterler/sheet_0.jpg` (Tag 1'deki bütün sprite'lar) |
-| ▶️ Sıradaki adım | **Bölüm 2:** senaryoyu kesinleştir → kullanıcıya göster → sesler (Stefan, Cornelius, Küstenfunk için kadın sesi) → `tag-01/src`'yi `tag-02/src`'ye kopyalayıp yeni setler → render → mix → teslim |
+| ▶️ Sıradaki adım | **Bölüm 2:** senaryoyu kesinleştir → kullanıcıya göster → sesler Chatterbox ile (`tools/stimme.py`; Stefan, Cornelius; Küstenfunk için kadın referans klibi gerekiyor) → `tag-01/src`'yi `tag-02/src`'ye kopyalayıp yeni setler → render → mix → teslim |
 
 ## 6. Teknik notlar (bulut oturumu için)
 
 - Proje klasörü: `films/der-leuchtturm/` (git'te `films/` yok sayılıyor; bu klasör branch'e `-f` ile eklendi).
 - Render: GPU yok → `LEMO_ANGLE=swiftshader`, `--size 1080x1920 --fps 30 --workers 4 --q 'tilt=1'`. 3D kareler ~2,8 sn/kare (Tag 1: 5.113 kare, 3 worker ile 63 dk).
-- Ortam ağ izinleri (eklendi): `elevenlabsusercontent.com` (ses indirme), Hugging Face (`huggingface.co`, `us.aws.cdn.hf.co` …; Whisper için).
+- Ortam ağ izinleri (eklendi): `elevenlabsusercontent.com` (ses indirme), Hugging Face (`huggingface.co`, `us.aws.cdn.hf.co` …; Whisper ve Chatterbox için), `download.pytorch.org` + `download-r2.pytorch.org`. Hugging Face indirmelerinde `HF_HUB_DISABLE_XET=1` kullan (Xet sunucusu engelli).
+- Chatterbox: `/opt/chatterbox/bin/python` (setup script kurar, `setuptools<80` şart: yoksa filigran modülü `pkg_resources` bulamıyor).
 - Konuşma kontrolü: `HF_HUB_DISABLE_XET=1 .venv/bin/python films/der-leuchtturm/src/asr_de.py` (Whisper small, Almanca). Whisper "Docht"u her seferinde "Dort" duyuyor: bilinen istisna.
 - Tek komutla teaser'ı yeniden üretmek: `sh films/der-leuchtturm/build.sh`
 - Fontlar (Cinzel, Cormorant Garamond, Caveat; OFL) `src/fonts/` altında.
