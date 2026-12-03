@@ -105,14 +105,14 @@ export function buildSets() {
   const bows = particles(150, (i, t, o) => { const band = i % 6, grp = Math.floor(i / 6), ang = h2(grp, 1) * Math.PI * 2 + t * .02, r = .9 + h2(grp, 2) * 1.1;
     const onWall = h2(grp, 3) > .55, rr = onWall ? RR - .04 : r, yy = onWall ? .08 + h2(grp, 4) * .3 : .02;
     const off = (band - 2.5) * .028; o.x = Math.cos(ang + off / rr) * rr; o.z = Math.sin(ang + off / rr) * rr; o.y = yy + (onWall ? off * .4 : 0);
-    o.a = bowK * (.55 + .45 * Math.sin(t * .8 + grp)); o.s = .05; const c = SPEC[band]; o.r = c[0] * 1.6; o.g = c[1] * 1.6; o.b = c[2] * 1.6; }, { soft: 1 });
+    o.a = bowK * (.7 + .3 * Math.sin(t * .8 + grp)); o.s = .45; const c = SPEC[band]; o.r = c[0] * 2.4; o.g = c[1] * 2.4; o.b = c[2] * 2.4; }, { soft: 1 });
   let bowK = 0; lampG.add(bows);
   const motes = particles(70, (i, t, o) => { o.x = (h2(i, 1) - .5) * 4; o.z = (h2(i, 2) - .5) * 4; o.y = .2 + ((h2(i, 3) * 2.2 + t * .06) % 2.2); o.a = .4; o.s = .022; o.r = 1.3; o.g = 1.2; o.b = 1.0; }, { soft: 1 });
   lampG.add(motes);
 
   // ═══════════════ HUT INTERIOR ═══════════════
   const HP = new THREE.Vector3(-400, 0, 0); hutG.position.copy(HP);
-  hutG.add(Object.assign(box(6, .2, 5, MM.plank), { position: new THREE.Vector3(0, -.2, 0) }));
+  { const fl = box(6, .2, 5, MM.plank); fl.position.y = -.2; hutG.add(fl); }
   const wallM = MM.wall2;
   { const b = box(6, 3, .2, wallM); b.position.set(0, 0, -2.4); hutG.add(b); const l = box(.2, 3, 5, wallM); l.position.set(-2.9, 0, 0); hutG.add(l); const r = box(.2, 3, 5, wallM); r.position.set(2.9, 0, 0); hutG.add(r); const bx = box(6, .2, .25, MM.beam); bx.position.set(0, 2.75, -1); hutG.add(bx); }
   // window in the back wall: dawn sky behind; it swings open for the gull
@@ -212,12 +212,12 @@ export function buildSets() {
   // ═══════════════ cameras ═══════════════
   const tk = (a, keys) => track(keys.map(([x, v]) => [a + x, v]));
   const D = S.dawn, G = S.gull, R_ = S.read, RA = S.radio;
-  const camDawn = track([[D.a, [-.2, 1.7, 2.9]], [T.clock - .3, [-.4, 1.8, 2.6]], [T.clock + .8, [.2, 1.85, .6]], [T.cups - .2, [.2, 1.85, .6]], [T.cups + .9, [-.2, 1.75, .9]], [D.b, [-.25, 1.7, .8]]]);
-  const lookDawn = track([[D.a, [-2.0, .7, .7]], [T.clock - .3, [-1.9, .8, .6]], [T.clock + .8, [.35, 1.95, -2.28]], [T.cups - .2, [.35, 1.9, -2.2]], [T.cups + .9, [-.35, .9, -.6]], [D.b, [-.35, .9, -.62]]]);
-  const camGull = track([[G.a, [.3, 1.9, 1.6]], [T.capGrab - 1.2, [.6, 1.9, 1.9]], [T.pan - .2, [.7, 1.85, 2.0]], [T.pan + 1.6, [.9, 1.5, 2.1]], [G.b, [1.0, 1.45, 2.0]]]);
+  const camDawn = track([[D.a, [.9, 2.6, 3.4]], [T.clock - .3, [.6, 2.5, 3.1]], [T.clock + .8, [.5, 2.15, 1.0]], [T.cups - .2, [.5, 2.15, 1.0]], [T.cups + .9, [.5, 2.5, 1.5]], [D.b, [.45, 2.45, 1.4]]]);
+  const lookDawn = track([[D.a, [-2.0, .6, .6]], [T.clock - .3, [-1.9, .7, .6]], [T.clock + .8, [.35, 1.95, -2.28]], [T.cups - .2, [.35, 1.9, -2.2]], [T.cups + .9, [-.35, .9, -.6]], [D.b, [-.35, .9, -.62]]]);
+  const camGull = track([[G.a, [-.1, 2.5, 3.2]], [T.capGrab - 1.2, [.2, 2.6, 3.5]], [T.pan - .2, [.3, 2.5, 3.5]], [T.pan + 1.6, [.6, 2.1, 3.0]], [G.b, [.7, 2.0, 2.9]]]);
   const lookGull = track([[G.a, [1.5, 1.6, -2.2]], [T.gullIn, [1.6, 1.6, -1.6]], [T.capGrab, [2.4, 1.9, .2]], [T.capOn + .2, [1.8, 1.5, -1.4]], [T.pan - .2, [1.7, 1.4, -1.6]], [T.pan + 1.6, [2.7, 1.3, .5]], [G.b, [2.7, 1.2, .5]]]);
   const camRead = tk(R_.a, [[0, [.6, 3.2, 1.1]], [R_.b - R_.a, [.4, 2.85, .7]]]);
-  const camRadio = tk(RA.a, [[0, [.6, 1.9, 1.5]], [RA.b - RA.a, [1.05, 1.65, .75]]]);
+  const camRadio = tk(RA.a, [[0, [-.2, 2.4, 2.8]], [RA.b - RA.a, [.4, 2.1, 2.1]]]);
 
   function update(t, shot, cam, post, renderer) {
     const V = post.vig.uniforms, id = shot.id;
@@ -231,10 +231,10 @@ export function buildSets() {
       bowK = ss(seg(t, S.lamp.a, S.lamp.a + 1.2));
       motes.userData.update(t); bows.userData.update(t);
       // you, wiping the lens in circles
-      const hp = new THREE.Vector3(-1.1, 0, .55); hero2.root.position.copy(hp);
+      const hp = new THREE.Vector3(.5, 0, -1.05); hero2.root.position.copy(hp);
       hero2.frame(Math.floor(t * 3.2) % 2 ? 'up' : 'idle1');
-      const ca = -1.2 + lt * .09, cr = 4.9, ch = 8.6 - lt * .25;
-      cam.position.set(LP.x + Math.cos(ca) * cr, ch, Math.sin(ca) * cr); cam.fov = 40; cam.lookAt(LP.x - .45, .5, .25);
+      const ca = -1.0 + lt * .07, cr = 5.4, ch = 8.8 - lt * .2;
+      cam.position.set(LP.x + Math.cos(ca) * cr, ch, Math.sin(ca) * cr); cam.fov = 40; cam.lookAt(LP.x + .25, .3, -.7);
       hero2.face(cam, false, .5);
       lensSheen.material.opacity = .55 + .25 * Math.sin(t * 1.3);
       SK2.u.k.value = 1; SEA2.u.t.value = t; SEA2.u.camPos.value.copy(cam.position); SEA2.u.fogColor.value.copy(scene.fog.color); SEA2.u.fogDensity.value = .003;
@@ -249,9 +249,9 @@ export function buildSets() {
       cFire.userData.update(t, cam, flick(t, 1)); cG.material.opacity = .8;
       // dawn: blue-grey light through the window, warmer by the time of the radio call
       const day = id === 'radio' ? 1 : id === 'read' ? .6 : id === 'gull' ? .35 : 0;
-      winQ.material.color.set(new THREE.Color('#5a6a8a').lerp(new THREE.Color('#c8d4e0'), day));
+      winQ.material.color.set(new THREE.Color('#3a4862').lerp(new THREE.Color('#6a7a92'), day));
       winLight.intensity = 4 + day * 4; winLight.color.set(new THREE.Color('#7a8ab8').lerp(new THREE.Color('#e8e4d8'), day));
-      hHemi.intensity = .45 + day * .3;
+      hHemi.intensity = .75 + day * .3;
       // the window swings open on T.open (gull shot onward)
       sash.rotation.y = id === 'gull' ? -1.9 * ss(seg(t, T.open, T.open + .5)) : id === 'dawn' ? 0 : -1.9;
       // the cap: on the hook until the gull takes it
@@ -286,8 +286,8 @@ export function buildSets() {
       if (id === 'read') { cam.position.copy(V3(camRead(t)).add(HP)); cam.fov = 40; cam.lookAt(new THREE.Vector3(-.5, 1.0, -.6).add(HP)); focusTarget = new THREE.Vector3(-.4, .9, -.5).add(HP); }
       if (id === 'radio') { cam.position.copy(V3(camRadio(t)).add(HP)); cam.fov = 40; cam.lookAt(new THREE.Vector3(2.15, 1.15, -.45).add(HP)); focusTarget = new THREE.Vector3(1.9, 1.2, -.4).add(HP); tiltC = .5; }
       hero3.face(cam, flip);
-      hFill.position.copy(hp).add(new THREE.Vector3(.8, 1.6, 1.4)); hFill.intensity = .8;
-      renderer.toneMappingExposure = 1.15; V.warm.value = id === 'read' ? .25 : id === 'radio' ? .05 : -.08; V.sat.value = .95; V.amt.value = .72;
+      hFill.position.copy(hp).add(new THREE.Vector3(.8, 1.6, 1.4)); hFill.intensity = id === 'dawn' ? 1.8 : 1.1;
+      renderer.toneMappingExposure = id === 'dawn' ? 1.35 : 1.2; V.warm.value = id === 'read' ? .25 : id === 'radio' ? .05 : -.08; V.sat.value = .95; V.amt.value = .72;
       heroR = hero3;
     }
     if (id === 'stairs') {
@@ -306,9 +306,9 @@ export function buildSets() {
       tin.visible = t > T.lift;
       // camera: follows down the spiral, ends low beside the bottom step
       const ha = Math.atan2(-hp.z, hp.x), endK = ss(seg(t, T.bottom - .6, T.bottom + 1.2));
-      const ca = ha + .75 * (1 - endK) + 1.3 * endK, rad = lerp(6.6, 4.2, endK), cy = lerp(hp.y + 3.4, 1.9, endK);
-      cam.position.set(SP.x + Math.cos(ca) * rad, cy, SP.z - Math.sin(ca) * rad); cam.fov = 40;
-      const lk = new THREE.Vector3(hp.x * .55, hp.y + .9, hp.z * .55).lerp(new THREE.Vector3(1.1, .2, 0), endK).add(SP); cam.lookAt(lk);
+      const ca = ha + .75, cf = new THREE.Vector3(Math.cos(ca) * 6.6, hp.y + 3.4, -Math.sin(ca) * 6.6);
+      cam.position.copy(cf.lerp(new THREE.Vector3(3.3, 3.1, -3.0), endK).add(SP)); cam.fov = 40;
+      const lk = new THREE.Vector3(hp.x * .55, hp.y + .9, hp.z * .55).lerp(new THREE.Vector3(1.0, .35, .45), endK).add(SP); cam.lookAt(lk);
       wallG.rotation.y = Math.atan2(cam.position.x - SP.x, cam.position.z - SP.z);
       hero4.face(cam, false);
       stSun.position.copy(hp).add(new THREE.Vector3(-6, 6, -3)); stSun.target.position.copy(hp);
