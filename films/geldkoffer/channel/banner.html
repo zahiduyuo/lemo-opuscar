@@ -1,0 +1,31 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>@font-face{font-family:Jost;src:url(../fonts/Jost.ttf);font-weight:100 900}html,body{margin:0;overflow:hidden;background:#2F3646}canvas{display:block}</style>
+</head><body><canvas id="c"></canvas>
+<script src="../lib/figures.js"></script>
+<script>
+// YouTube banner 2560x1440. Everything that matters sits in the 1546x423 safe band (x 507-2053, y 508-931). ?guide=1 shows it.
+const W=innerWidth,H=innerHeight,cv=document.getElementById('c');cv.width=W;cv.height=H;const g=cv.getContext('2d');
+const S=W/2560,Q=new URLSearchParams(location.search);window.DUR=1;
+window.render=()=>{
+  g.setTransform(S,0,0,S,0,0);
+  g.fillStyle='#2F3646';g.fillRect(0,0,2560,1440);
+  // soft light behind the hero, faint ground line
+  const rg=g.createRadialGradient(800,700,40,800,720,700);rg.addColorStop(0,'rgba(255,241,204,.20)');rg.addColorStop(1,'rgba(255,241,204,0)');g.fillStyle=rg;g.fillRect(0,0,2560,1440);
+  // background cast, small and dim, the rules that are always watching
+  g.globalAlpha=.30;
+  [['polizei',150],['bank',330],['zoll',2230],['pruefer',2410]].forEach(([r,x])=>FIG.draw(g,x,1120,560,'stand',r,{face:'neutral'}));
+  g.globalAlpha=1;
+  // hero: head and beanie inside the safe band, body runs down out of frame
+  FIG.draw(g,818,1745,1100,'stand','du',{face:'neutral',lw:.9});
+  // name on one line, the promise under it
+  g.textBaseline='alphabetic';g.font='700 132px Jost';
+  g.fillStyle='#F3F0EA';g.fillText('Yellow',1005,735);const w=g.measureText('Yellow ').width;
+  g.fillStyle='#F2B62C';g.fillText('Beanie',1005+w,735);
+  g.fillStyle='#C9CEDA';g.font='500 44px Jost';g.letterSpacing='4px';g.fillText('YOU.  A BAD IDEA.  A REAL RULE.',1016,820);
+  g.fillStyle='#8790A3';g.font='500 33px Jost';g.letterSpacing='3px';g.fillText('STORIES IN ~10 PARTS  ·  NOW: THE FREEZER',1018,885);
+  g.letterSpacing='0px';
+  if(Q.get('guide')){g.strokeStyle='#f0f';g.lineWidth=4;g.strokeRect(507,508,1546,423);g.strokeRect(0,0,2560,1440);g.strokeRect(1280-1235/2,508,1235,423);}
+};
+document.fonts.load('700 40px Jost').then(()=>{render(0);window.READY=true;});
+</script></body></html>

@@ -35,7 +35,7 @@ Bu dosya projenin özeti. Yeni bir sohbette devam edilecekse önce bu dosya okun
 | `sample/` | Stil örnek sahnesi (`ornek_sahne.jpg`). Para henüz kırmızı, yeşile çevrilecek |
 | `tools/qvoice.py`, `tools/pick.py` | Ses üretimi ve kontrolü |
 | `fonts/Jost.ttf` | Yazı tipi (OFL) |
-| `channel/` | Kanal: **Yellow Beanie** (`CHANNEL.md`). Profil fotoğrafı `channel/avatar.jpg` (lacivert zemin, sarı bereli kahraman), alternatif `channel/avatar_wall.jpg` |
+| `channel/` | Kanal: **Yellow Beanie** (`CHANNEL.md`). Profil fotoğrafı `channel/avatar.jpg` (lacivert zemin, sarı bereli kahraman), alternatif `channel/avatar_wall.jpg`. Kapak `channel/banner_2560x1440.jpg`, profil metinleri `channel/PROFIL.md` |
 | `freezer_cover.jpg`, `avatar/` | "The Freezer" hikâye görseli (dondurucu ve yeşil para), daire kırpmaya uygun; oynatma listesi kapağı / 1. bölüm küçük resmi için |
 
 ## Kurulum (yeni oturumda)
