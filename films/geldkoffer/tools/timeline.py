@@ -31,7 +31,7 @@ def chunks(text, maxc=32):
 
 t = S.get('head', .4); placed = []; scenes = []; subs = []
 for si, sc in enumerate(S['scenes']):
-    t += sc.get('pre', 0 if si == 0 else .4)
+    t += sc.get('pre', 0 if si == 0 else S.get('pre', .4))
     s0 = 0 if si == 0 else t - .35
     for li, lid in enumerate(sc['lines']):
         if li: t += LI[lid].get('gap', sc.get('gap', .3))

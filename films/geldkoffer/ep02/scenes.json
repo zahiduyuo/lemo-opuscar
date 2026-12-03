@@ -1,0 +1,85 @@
+{
+ "instruct": "An energetic, playful storyteller with a quick, punchy rhythm, like a fast-paced explainer video: lively, confident, a grin in the voice, brisk tempo, short tight pauses, punchlines snapped off quickly.",
+ "head": 0.25,
+ "pre": 0.18,
+ "tail": 2.4,
+ "scenes": [
+  {
+   "id": "recap",
+   "lines": [
+    "l01",
+    "l02"
+   ],
+   "gap": 0,
+   "post": 0.15
+  },
+  {
+   "id": "bank",
+   "lines": [
+    "l03"
+   ],
+   "gap": 0
+  },
+  {
+   "id": "bag",
+   "lines": [
+    "l04"
+   ],
+   "gap": 0
+  },
+  {
+   "id": "teller",
+   "lines": [
+    "l05"
+   ],
+   "gap": 0
+  },
+  {
+   "id": "rule",
+   "lines": [
+    "l06",
+    "l07"
+   ],
+   "gap": 0
+  },
+  {
+   "id": "question",
+   "lines": [
+    "l08",
+    "l09"
+   ],
+   "gap": 0
+  },
+  {
+   "id": "mattress",
+   "lines": [
+    "l10"
+   ],
+   "gap": 0
+  },
+  {
+   "id": "backout",
+   "lines": [
+    "l11"
+   ],
+   "gap": 0,
+   "post": 0.3
+  },
+  {
+   "id": "typing",
+   "lines": [
+    "l12"
+   ],
+   "gap": 0,
+   "post": 0.2
+  },
+  {
+   "id": "choice",
+   "lines": [
+    "l13"
+   ],
+   "pre": 0.35,
+   "gap": 0
+  }
+ ]
+}

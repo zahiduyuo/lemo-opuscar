@@ -6,7 +6,7 @@ Bu dosya projenin özeti. Yeni bir sohbette devam edilecekse önce bu dosya okun
 
 - **Kanal:** "Yellow Beanie Stories" (@yellowbeanie.stories). Her hikâye ~10 bölüm, sonra yeni hikâye; "The Freezer" ilk hikâye (kanal adı değil).
 
-- **Seri:** "The Freezer", 10 bölüm, her biri yaklaşık 85–95 sn, 60 fps.
+- **Seri:** "The Freezer", 10 bölüm, her biri **yaklaşık 70 sn** (kullanıcı kararı, 2. bölümden itibaren: hızlı ve canlı), 60 fps.
 - **Format (kullanıcı kararı, 2. bölümden itibaren):** ana video **doğrudan yatay 1920×1080** çiziliyor (normal YouTube videosu). Sahneler, HUD ve altyazı 16:9 için kurulur; dikey bir düzeni yataya çevirmek YOK.
   - Shorts/TikTok sürümü yatay videodan türetilir: `sh tools/to_vertical.sh <ep>/<ad>_16x9.mp4 <ep>/<ad>_9x16.mp4 <N> "THE FREEZER"`. Yatay video dikey karenin ortasında; üstteki siyah boşlukta sarı "PART N" ve seri adı, alttakinde @yellowbeanie.stories.
   - Bu yüzden yatay sahnede önemli şeyler (yüzler, para, kartlar) kadrajın ortasında ve büyük olsun; altyazı en az 64 px, telefonda dikey sürümde de okunsun.
@@ -78,19 +78,26 @@ Not: torch 2.15 ile torchaudio uyumsuz, 2.9.1 çifti çalışıyor. 1.7B modeli 
 - Şablon: `ep01/index.html`, `ep01/scenes.json`, `ep01/mix.py`, `ep01/build.sh`, `tools/qscene.py`, `tools/split.py`, `tools/timeline.py`, `tools/to_vertical.sh`.
 - **Dikkat:**
   - `core/tts/asr_check.py` aracını `voice/` klasöründe çalıştırma, `words.json` dosyasının üzerine yazıyor.
-  - Hızlandırma olmadığı için 1. bölüm ~125 sn. Sonraki bölümlerde metni ~170–190 kelimede tut, ~85–95 sn olsun.
+  - Hızlandırma olmadığı için 1. bölüm ~125 sn. Sonraki bölümlerde metni ~150 kelimede tut, ~70 sn olsun (2. bölüm şablonu).
 
-## 2. bölüm için talimat (yeni sohbet)
+## 2. bölümün durumu: TAMAM ("The Bank", ~67 sn, daha hızlı)
 
-Yeni sohbette şunu yaz: **"films/geldkoffer/PROJE_DURUMU.md dosyasını oku ve The Freezer 2. bölümünü yap."**
+**Kullanıcı notu (1. bölüm sonrası):** anlatıcı yavaş ve sıkıcı, video uzun. Bundan sonra **~70 sn, canlı ve hızlı**.
 
-- Dalı çek: `git fetch origin claude/zen-hamilton-hm2j98 && git checkout claude/zen-hamilton-hm2j98`. Proje `films/geldkoffer/` klasöründe. `films/` gitignore'da, yeni dosyaları `git add -f` ile ekle.
-- Yeni oturumda kurulum gerekiyor (yukarıdaki "Kurulum" bölümü). Müzik için: `setup.sh deps music` ve `sh tools/fetch.sh instruments vcsl`.
-- **Bölüm 2: "The Bank"** (TREATMENT.md, Serie planı):
-  - DAYS LEFT 11, SUSPICION 0 % → 10 %.
-  - Kural: bankaya 10.000 $ üstü nakit yatırınca banka otomatik olarak Currency Transaction Report (CTR) gönderir. Bu yasadışı değil, ama kayıt oluşur. Gişe memuru (`bank`) paranın nereden geldiğini sorar.
-  - Akış önerisi: 50.000 $ ile bankaya git → gişe memuru: "Over ten thousand, we file a report" → bahane ("Grandma's mattress" esprisi) → vazgeç, sadece 9.500 $ yatır. Bu, 3. bölümdeki "structuring" suçunun tohumunu atar: izleyici "akıllıca" sanır, 3. bölüm bunun suç olduğunu gösterir.
-  - Bölüm sonu HUD: CASH $1,790,500 · IN THE BANK $9,500 · SUSPICION 10 % · DAYS LEFT 11. Son soru: "Would you split it up? Tell me in the comments."
-  - Açılış: kısa hatırlatma ("Previously: $1.8 million in a freezer…"), sonra kanca.
-- Aynı kurallar: "you" anlatımı, her sahnede kuru bir espri, gerçek kişi/şirket/marka adı yok, yeşil sadece para, ~80 sn, 1080×1920, 60 fps, Qwen Ryan 1.7B, sahne sahne (`tools/qscene.py` + `tools/split.py`). **Yatay 1920×1080 olarak çiz** (`ep01/index.html` yalnızca teknik şablon: sahne dünyasını W=1920, H=1080 olarak yeniden kur), sonra `tools/to_vertical.sh` ile dikey kopya.
-- Önce kullanıcıya `BOLUM_2_INCELEME.md` gönder (İngilizce metin ve Türkçesi), onay gelince üret.
+- Metin 154 kelime (`BOLUM_2_INCELEME.md`, İngilizce + Türkçe). 10 kısa sahne (4–8 sn).
+- **Ses:** Qwen Ryan 1.7B, sahne sahne, ama talimat **enerjik** (`ep02/scenes.json` → `instruct`; `tools/qscene.py` artık bunu okuyor). Sahneler arası boşluk 0,18 sn (`scenes.json` → `pre`). Hızlandırma yok.
+- **Ses kontrolü:** her sahne 3 tohumla (0, 1, 2) denendi gerekirse; Whisper benzerliği, kelime/sn, en uzun duraklama ve kelime dışı ses ölçüldü. Tohum 0'da iki hata vardı: "typing" sahnesinde uzun bir gülme ("heh heh…"), "bag" sahnesinde kısık, bozuk okuma. Seçilenler: bank/bag/typing/choice = tohum 1, teller = tohum 2, diğerleri tohum 0. Adaylar `ep02/takes_s0..2/` (git'te değil).
+- **Görüntü:** doğrudan 1920×1080 (`ep02/index.html`). Anahtar kelimede "punch-in" yakınlaşma, her sahne girişinde küçük oturma zoom'u, damgalarda sarsıntı. HUD 1,2× büyük (dikey kopyada okunsun).
+- **Müzik:** 116 BPM (1. bölüm 92), her vuruşta pizzicato bas, marimba off-beat.
+- Teslim: `ep02/the-freezer-ep02.mp4` (yatay), `ep02/the-freezer-ep02_vertical.mp4`, `poster.jpg`, `subtitles_en.srt`, `CREDITS`, `build.sh`.
+
+## 3. bölüm için talimat (yeni sohbet)
+
+Yeni sohbette şunu yaz: **"films/geldkoffer/PROJE_DURUMU.md dosyasını oku ve The Freezer 3. bölümünü yap."**
+
+- Dal: `claude/cool-galileo-88kwrm` (2. bölüm burada). `films/` gitignore'da, yeni dosyaları `git add -f` ile ekle.
+- Kurulum yukarıda; müzik için `setup.sh deps music` ve `sh tools/fetch.sh instruments vcsl`.
+- **Şablon: `ep02/`** (ep01 değil): `index.html`, `scenes.json` (instruct + pre), `mix.py`, `build.sh`. Tempo kuralı: ~150 kelime, ~70 sn, kısa cümle, her sahnede bir espri.
+- **Bölüm 3: "Small Deposits"**: DAYS LEFT 10, SUSPICION 10 % → 35 %. Kural: raporu atlatmak için parayı bölmek ("structuring") başlı başına federal suçtur; banka şüpheli işlem raporu (SAR) gönderir ve müşteriye söylemez. 2. bölümün sonundaki "dâhice" fikir burada çöküyor (memurun yazdığı not = SAR).
+- Ses: her sahneyi üret, `tools/split.py` + Whisper ile kontrol et; gülme/kısık/bozuk sahneyi başka tohumla yeniden üret, adayları karşılaştır.
+- Önce kullanıcıya `BOLUM_3_INCELEME.md` gönder (İngilizce metin ve Türkçesi).
