@@ -60,15 +60,19 @@ Not: torch 2.15 ile torchaudio uyumsuz, 2.9.1 çifti çalışıyor. 1.7B modeli 
 5. Teslim: `the-freezer-ep01.mp4`, `poster.jpg`, `subtitles_en.srt`, `CREDITS`, `build.sh`.
 
 
-## 1. bölümün durumu (bu sohbette devam ediyor)
+## 1. bölümün durumu: TAMAM
 
-- Ses üretildi (Ryan, büyük model, her cümleden tek versiyon). `tools/pick.py` kontrolü sürüyor. `.wav` dosyaları git'te değil.
-- Taslak hâlde, henüz render edilmedi ve doğrulanmadı:
-  - `ep01/index.html`: sahneler, HUD, altyazı, kamera, `window.EV`.
-  - `ep01/scenes.json`: sahne ve cümle eşleşmesi.
-  - `tools/timeline.py`: `words.json` dosyasından `timeline.json` ve `cues.json` üretir.
-  - `ep01/mix.py`: müzik (kalimba, marimba, pizz bas, glock, vibrafon), efektler, ducking.
-- 2. bölüm, 1. bölüm bittikten sonra bu dosyaları şablon olarak kopyalamalı. 1. bölüm bitince güncel hâli aynı dala (`claude/zen-hamilton-hm2j98`) gönderilecek.
+- `ep01/the-freezer-ep01.mp4` (1080×1920, 60 fps, 113,5 sn, −14,3 LUFS) ve `poster.jpg`, `subtitles_en.srt`, `CREDITS`, `build.sh`. Video git'te değil, kullanıcıya gönderildi.
+- Doğrulanmış şablon. 2. bölüm bunları kopyalayıp uyarlamalı:
+  - `ep01/index.html`: sahne fonksiyonları `S.<id>(t, s0, s1)`, HUD, altyazı, `window.EV`.
+  - `ep01/scenes.json`: sahne ve cümle eşleşmesi, boşluklar.
+  - `ep01/mix.py`: müzik ve efektler. Olay türleri `index.html` içindeki `EV` ile eşleşiyor.
+  - `ep01/build.sh`
+  - `tools/timeline.py`, `tools/tempo.py`
+- Ses akışı: `qvoice.py` (her cümleden 1 versiyon) → `pick.py` (Whisper kontrolü ve temizlik) → `tempo.py ... 1.12` (ses %12 hızlandırılıyor, perde korunuyor) → `timeline.py` → render.
+- **Dikkat:**
+  - `core/tts/asr_check.py` aracını `voice/` klasöründe çalıştırma, `words.json` dosyasının üzerine yazıyor. Kontrol için başka bir klasör kullan.
+  - 1. bölüm uzun çıktı (113 sn). Sonraki bölümlerde metni ~200–220 kelimede tut, ~85–90 sn olsun.
 
 ## 2. bölüm için talimat (yeni sohbet)
 

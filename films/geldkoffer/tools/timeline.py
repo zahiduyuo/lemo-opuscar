@@ -7,23 +7,34 @@ S = json.load(open(f'{ep}/scenes.json'))          # {"scenes":[{"id","lines":[..
 W = json.load(open(f'{ep}/voice/words.json'))
 LI = {L['id']: L for L in lines}
 
-def chunks(text, maxc=30):
-    """split a subtitle line into short chunks at word boundaries, preferring punctuation"""
-    words = text.split(); out = []; cur = ''
+WEAK = {'the', 'a', 'an', 'to', 'of', 'in', 'and', 'you', 'your', 'for', 'into', 'with', 'or', 'some', 'it', 'is', 'at', 'like'}
+def chunks(text, maxc=32):
+    """split a subtitle line into short chunks: break after punctuation, never end a chunk on a weak word"""
+    words = text.split(); out = []; cur = []
+    def flush():
+        nonlocal cur
+        while len(cur) > 1 and (cur[-1].lower().strip(',') in WEAK or cur[-1].isdigit()) and not re.search(r'[.,?!:]$', cur[-1]):
+            pass_on = cur.pop(); out.append(' '.join(cur)); cur = [pass_on]; return
+        out.append(' '.join(cur)); cur = []
     for w in words:
-        nxt = (cur + ' ' + w).strip()
-        if len(nxt) > maxc and cur: out.append(cur); cur = w
-        else: cur = nxt
-        if re.search(r'[.?!:]$', cur) and len(cur) >= 12: out.append(cur); cur = ''
-    if cur: out.append(cur)
-    return out
+        if cur and len(' '.join(cur + [w])) > maxc: flush()
+        cur.append(w)
+        s = ' '.join(cur)
+        if re.search(r'[.?!:]$', w) and len(s) >= 10: flush()
+        elif re.search(r',$', w) and len(s) >= 18: flush()
+    if cur: out.append(' '.join(cur))
+    out = [c for c in out if c]; res = []
+    for c in out:   # a lone word left after a break joins the chunk before it
+        if res and len(c.split()) == 1 and not re.search(r'[.,?!:]$', res[-1]) and len(res[-1] + c) <= maxc + 10: res[-1] += ' ' + c
+        else: res.append(c)
+    return res
 
 t = S.get('head', .4); placed = []; scenes = []; subs = []
 for si, sc in enumerate(S['scenes']):
-    t += sc.get('pre', 0 if si == 0 else .55)
+    t += sc.get('pre', 0 if si == 0 else .4)
     s0 = 0 if si == 0 else t - .35
     for li, lid in enumerate(sc['lines']):
-        if li: t += LI[lid].get('gap', sc.get('gap', .45))
+        if li: t += LI[lid].get('gap', sc.get('gap', .3))
         else: t += LI[lid].get('gap', 0)
         d = W[lid]['dur']; ws = W[lid]['words']
         placed.append(dict(id=lid, t0=round(t, 3), t1=round(t + d, 3)))

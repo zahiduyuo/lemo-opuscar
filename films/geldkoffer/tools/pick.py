@@ -38,7 +38,7 @@ for L in lines:
         y, sr = sf.read(p, dtype='float32')
         if y.ndim > 1: y = y.mean(1)
         y = soxr.resample(y, sr, SR)
-        segs, _ = m.transcribe(y, language='en', beam_size=5, word_timestamps=True, vad_filter=False)
+        segs, _ = m.transcribe(soxr.resample(y, SR, 16000), language='en', beam_size=5, word_timestamps=True, vad_filter=False)
         words = [dict(w=x.word.strip(), s=x.start, e=x.end) for sg in segs for x in sg.words]
         got = norm_en(' '.join(w['w'] for w in words))
         sim = difflib.SequenceMatcher(None, want, got).ratio()
