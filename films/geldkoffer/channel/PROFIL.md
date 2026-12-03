@@ -1,4 +1,4 @@
-# Yellow Beanie: kanal profili
+# Yellow Beanie Stories: kanal profili
 
 Profil metinleri İngilizce (kanalın dili). Her hikâye değişince yalnızca **"Now playing"** satırı güncellenir.
 
@@ -12,16 +12,15 @@ Profil metinleri İngilizce (kanalın dili). Her hikâye değişince yalnızca *
 
 ## Ad ve tutamak
 
-- **Ad:** Yellow Beanie
-- **Tutamak:** `@yellowbeanie` · alınmışsa sırayla: `@yellowbeaniestories`, `@youinayellowbeanie`, `@yellowbeanietv`
-- Tüm platformlarda aynı tutamak kullanılmalı.
+- **Ad:** Yellow Beanie Stories
+- **Tutamak:** `@yellowbeaniestories` (kesin). Tüm platformlarda aynısı.
 
 ## YouTube: kanal açıklaması
 
 ```
 You find $1.8 million in a freezer. What happens next is real law.
 
-Yellow Beanie is a series of short stories where YOU are the main character. Every bright idea you have runs into a real rule: banks, cash, taxes, airports, the fine print nobody reads.
+Yellow Beanie Stories is a series of short stories where YOU are the main character. Every bright idea you have runs into a real rule: banks, cash, taxes, airports, the fine print nobody reads.
 
 Each story runs about 10 episodes. Then a new one begins.
 
@@ -35,7 +34,7 @@ Not legal advice. Rules shown are US rules and can change; check the law where y
 ## YouTube: kanal anahtar kelimeleri
 
 ```
-yellow beanie, stick figure stories, second person story, real law explained, money rules, cash rules, what would you do, animated explainer, shorts series
+yellow beanie stories, yellow beanie, stick figure stories, second person story, real law explained, money rules, cash rules, what would you do, animated explainer, shorts series
 ```
 
 ## TikTok: bio (en fazla 80 karakter)

@@ -19,11 +19,16 @@ window.render=()=>{
   // hero: head and beanie inside the safe band, body runs down out of frame
   FIG.draw(g,818,1745,1100,'stand','du',{face:'neutral',lw:.9});
   // name on one line, the promise under it
-  g.textBaseline='alphabetic';g.font='700 132px Jost';
-  g.fillStyle='#F3F0EA';g.fillText('Yellow',1005,735);const w=g.measureText('Yellow ').width;
-  g.fillStyle='#F2B62C';g.fillText('Beanie',1005+w,735);
-  g.fillStyle='#C9CEDA';g.font='500 44px Jost';g.letterSpacing='4px';g.fillText('YOU.  A BAD IDEA.  A REAL RULE.',1016,820);
-  g.fillStyle='#8790A3';g.font='500 33px Jost';g.letterSpacing='3px';g.fillText('STORIES IN ~10 PARTS  ·  NOW: THE FREEZER',1018,885);
+  g.textBaseline='alphabetic';
+  // "Yellow Beanie" big; "STORIES" as a spaced label on the line under it, the handle last
+  g.font='700 132px Jost';
+  g.fillStyle='#F3F0EA';g.fillText('Yellow',1005,705);const w=g.measureText('Yellow ').width;
+  g.fillStyle='#F2B62C';g.fillText('Beanie',1005+w,705);const tw=w+g.measureText('Beanie').width;
+  g.font='600 50px Jost';g.letterSpacing='38px';g.fillStyle='#F3F0EA';
+  const sw=g.measureText('STORIES').width-38;g.fillText('STORIES',1005+tw-sw,775);
+  g.fillStyle='#F2B62C';g.fillRect(1012,756,tw-sw-60,5);
+  g.fillStyle='#C9CEDA';g.font='500 42px Jost';g.letterSpacing='4px';g.fillText('YOU.  A BAD IDEA.  A REAL RULE.',1014,850);
+  g.fillStyle='#8790A3';g.font='500 32px Jost';g.letterSpacing='3px';g.fillText('@YELLOWBEANIESTORIES  ·  NOW: THE FREEZER',1016,905);
   g.letterSpacing='0px';
   if(Q.get('guide')){g.strokeStyle='#f0f';g.lineWidth=4;g.strokeRect(507,508,1546,423);g.strokeRect(0,0,2560,1440);g.strokeRect(1280-1235/2,508,1235,423);}
 };
