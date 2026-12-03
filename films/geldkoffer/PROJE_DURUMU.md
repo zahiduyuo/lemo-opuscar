@@ -33,6 +33,7 @@ Bu dosya projenin özeti. Yeni bir sohbette devam edilecekse önce bu dosya okun
 | `sample/` | Stil örnek sahnesi (`ornek_sahne.jpg`). Para henüz kırmızı, yeşile çevrilecek |
 | `tools/qvoice.py`, `tools/pick.py` | Ses üretimi ve kontrolü |
 | `fonts/Jost.ttf` | Yazı tipi (OFL) |
+| `avatar.jpg`, `avatar/` | Kanal profil fotoğrafı (1080×1080): sarı bereli "sen", açık dondurucu, yeşil para desteleri, önde kar tanesi. Daire kırpmaya göre ayarlı. Önizleme: `avatar/stills/avatar_circle.png`, `avatar/stills/sizes.png` |
 
 ## Kurulum (yeni oturumda)
 
