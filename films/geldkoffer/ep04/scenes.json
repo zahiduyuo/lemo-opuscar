@@ -1,0 +1,81 @@
+{
+ "instruct": "An energetic, playful storyteller with a quick, punchy rhythm, like a fast-paced explainer video: lively, confident, a grin in the voice, brisk tempo, short tight pauses, punchlines snapped off quickly.",
+ "head": 0.15,
+ "pre": 0.2,
+ "tail": 1.8,
+ "scenes": [
+  {
+   "id": "recap",
+   "lines": [
+    "l01",
+    "l02"
+   ],
+   "gap": 0
+  },
+  {
+   "id": "idea",
+   "lines": [
+    "l03"
+   ],
+   "gap": 0,
+   "post": 0.3
+  },
+  {
+   "id": "dealer",
+   "lines": [
+    "l04"
+   ],
+   "gap": 0,
+   "post": 0.35
+  },
+  {
+   "id": "form",
+   "lines": [
+    "l05"
+   ],
+   "gap": 0,
+   "post": 0.1
+  },
+  {
+   "id": "rule",
+   "lines": [
+    "l06",
+    "l07"
+   ],
+   "gap": 0,
+   "post": 0.4
+  },
+  {
+   "id": "split",
+   "lines": [
+    "l08"
+   ],
+   "gap": 0,
+   "post": 0.45
+  },
+  {
+   "id": "added",
+   "lines": [
+    "l09"
+   ],
+   "gap": 0,
+   "post": 0.4
+  },
+  {
+   "id": "box",
+   "lines": [
+    "l10"
+   ],
+   "gap": 0,
+   "post": 0.25
+  },
+  {
+   "id": "choice",
+   "lines": [
+    "l11"
+   ],
+   "gap": 0,
+   "pre": 0.25
+  }
+ ]
+}

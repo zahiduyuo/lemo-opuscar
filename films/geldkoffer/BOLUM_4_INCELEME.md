@@ -1,0 +1,19 @@
+# The Freezer — 4. Bölüm: "Shiny Things" (inceleme)
+
+Tempo ve yöntem 3. bölümle aynı: tam 70 sn, 158 kelime, 9 kısa sahne, enerjik Qwen Ryan okuması, 116 BPM müzik, doğrudan yatay 1920×1080.
+
+**Gerçek kural:** Bir işletme (araba galerisi, kuyumcu, saatçi, tekne satıcısı…) tek seferde ya da birbiriyle bağlantılı ödemelerde 10.000 $'ın üstünde nakit alırsa, 15 gün içinde IRS'e **Form 8300** gönderir: alıcının adı, adresi ve vergi/sosyal güvenlik numarasıyla (26 U.S.C. § 6050I, 31 U.S.C. § 5331). Bağlantılı ödemeler toplanır (24 saat içinde, ya da bir dizi olduğu biliniyorsa 12 aya kadar). Satıcıdan ödemeyi bölmesini istemek de structuring'dir (31 U.S.C. § 5324(b)). Formda bir "şüpheli işlem" kutusu var; satıcı 10.000 $'ın altındaki şüpheli nakit ödemeyi de bildirebilir.
+
+| Sahne | Görüntü | İngilizce (seslendirme) | Türkçesi |
+|---|---|---|---|
+| 1 recap | PREVIOUSLY: $10,000 çizgisinin altında bölünmüş çubuklar → SAR belgesi, FILED → CASE #0047 etiketi; DAYS LEFT 10 → 9 | Previously: you split your deposits. The bank filed a secret report. You're case forty-seven. Nine days left. | Önceki bölümde: yatırımlarını böldün. Banka gizli bir rapor gönderdi. Sen 47 numaralı dosyasın. 9 gün kaldı. |
+| 2 idea | Sen ve çanta; BANK tabelasının üstü çiziliyor; "SPEND IT" oku; araba, altın külçe, saat parıldayarak beliriyor; "SHINY THINGS DON'T FILE REPORTS ✓" | So, new plan: skip the bank. Spend it. Shiny things don't file reports. | Yeni plan: bankayı atla. Harca. Parlak şeyler rapor vermez. |
+| 3 dealer | Araba galerisi (bayrak süsleri, parlak araba); çanta açılıyor, yeşil para; galerici kocaman gülümsüyor, başına doğum günü şapkası ve konfeti; sonra elinde bir form | The car lot. You open the bag. The dealer smiles like it's his birthday. Then: a form. | Araba galerisi. Çantayı açıyorsun. Galerici doğum günüymüş gibi gülümsüyor. Sonra: bir form. |
+| 4 form | Büyük "FORM 8300" kartı: NAME / ADDRESS / SSN alanları dolarak; zarf IRS'e uçuyor, "15 DAYS" | Form eighty-three hundred. Your name. Your address. Your Social Security number. Off to the IRS within fifteen days. | Form 8300. Adın. Adresin. Sosyal güvenlik numaran. 15 gün içinde IRS'e gidiyor. |
+| 5 rule | Kural kartı: CASH OVER $10,000 → FORM 8300; araba, altın, saat simgeleri; "DON'T FILE REPORTS" çiziliyor → "FILE REPORTS" damgası | Here's the rule: a business that takes over ten thousand in cash has to report it. Cars. Gold. Watches. Turns out, shiny things file reports. | Kural şu: 10.000 $'ın üstünde nakit alan bir işletme bunu bildirmek zorunda. Arabalar. Altın. Saatler. Meğer parlak şeyler de rapor veriyormuş. |
+| 6 split | Galeride sen öne eğilip fısıldıyorsun: "$9,000 today + $9,000 tomorrow?"; galericinin gülümsemesi siliniyor, doğum günü şapkası düşüyor | So you lean in. "What if I pay nine thousand today, and nine thousand tomorrow?" The dealer stops smiling. | Öne eğiliyorsun. "Bugün 9.000, yarın 9.000 ödesem?" Galerici gülümsemeyi kesiyor. |
+| 7 added | 12 aylık takvim; iki $9,000 çubuğu üst üste binip $18,000 oluyor, çizginin üstüne çıkıyor: ADDED UP; "STRUCTURING. AGAIN." damgası | Related payments get added up, for up to a year. And asking him to split it? That's structuring. Again. | Bağlantılı ödemeler toplanır, bir yıla kadar. Ve ondan bölmesini istemek mi? Bu da structuring. Yine. |
+| 8 box | Formun yakın çekimi: "☐ Suspicious transaction" kutusuna kalem ✓ atıyor; SUSPICION 35 % → 45 % | He files anyway. There's a box on the form. It says: suspicious. Suspicion: forty-five percent. | Yine de gönderiyor. Formda bir kutu var. Üstünde "şüpheli" yazıyor. Şüphe: %45. |
+| 9 choice | Kart: BUY & SIGN / WALK AWAY. "NEXT · PART 5: THE LAUNDROMAT" | Buy the car and sign the form, or walk away? Tell me in the comments. | Arabayı alıp formu imzala mı, yoksa çekip git mi? Yorumlara yaz. |
+
+**HUD sonu:** CASH $1,752,500 · IN THE BANK $47,500 · SUSPICION 45 % · DAYS LEFT 9. (Araba alınmadı; para hâlâ nakit.)

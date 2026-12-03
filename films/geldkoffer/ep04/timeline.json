@@ -1,0 +1,361 @@
+{
+ "dur": 70.0,
+ "lines": [
+  {
+   "id": "l01",
+   "t0": 0.15,
+   "t1": 7.03
+  },
+  {
+   "id": "l02",
+   "t0": 7.03,
+   "t1": 8.55
+  },
+  {
+   "id": "l03",
+   "t0": 8.75,
+   "t1": 14.64
+  },
+  {
+   "id": "l04",
+   "t0": 15.14,
+   "t1": 21.46
+  },
+  {
+   "id": "l05",
+   "t0": 22.01,
+   "t1": 29.86
+  },
+  {
+   "id": "l06",
+   "t0": 30.16,
+   "t1": 37.49
+  },
+  {
+   "id": "l07",
+   "t0": 37.49,
+   "t1": 40.71
+  },
+  {
+   "id": "l08",
+   "t0": 41.31,
+   "t1": 47.86
+  },
+  {
+   "id": "l09",
+   "t0": 48.51,
+   "t1": 55.23
+  },
+  {
+   "id": "l10",
+   "t0": 55.83,
+   "t1": 62.55
+  },
+  {
+   "id": "l11",
+   "t0": 63.05,
+   "t1": 68.2
+  }
+ ],
+ "scenes": [
+  {
+   "id": "recap",
+   "t0": 0,
+   "t1": 8.4
+  },
+  {
+   "id": "idea",
+   "t0": 8.4,
+   "t1": 14.79
+  },
+  {
+   "id": "dealer",
+   "t0": 14.79,
+   "t1": 21.66
+  },
+  {
+   "id": "form",
+   "t0": 21.66,
+   "t1": 29.81
+  },
+  {
+   "id": "rule",
+   "t0": 29.81,
+   "t1": 40.96
+  },
+  {
+   "id": "split",
+   "t0": 40.96,
+   "t1": 48.16
+  },
+  {
+   "id": "added",
+   "t0": 48.16,
+   "t1": 55.48
+  },
+  {
+   "id": "box",
+   "t0": 55.48,
+   "t1": 62.7
+  },
+  {
+   "id": "choice",
+   "t0": 62.7,
+   "t1": 70.0
+  }
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 0.91,
+   "text": "Previously:",
+   "line": "l01"
+  },
+  {
+   "t0": 0.93,
+   "t1": 2.63,
+   "text": "you split your deposits.",
+   "line": "l01"
+  },
+  {
+   "t0": 2.65,
+   "t1": 5.05,
+   "text": "The bank filed a secret report.",
+   "line": "l01"
+  },
+  {
+   "t0": 5.07,
+   "t1": 7.24,
+   "text": "You're case #0047.",
+   "line": "l01"
+  },
+  {
+   "t0": 7.26,
+   "t1": 8.73,
+   "text": "9 days left.",
+   "line": "l02"
+  },
+  {
+   "t0": 8.75,
+   "t1": 10.95,
+   "text": "So, new plan:",
+   "line": "l03"
+  },
+  {
+   "t0": 10.97,
+   "t1": 11.99,
+   "text": "skip the bank.",
+   "line": "l03"
+  },
+  {
+   "t0": 12.01,
+   "t1": 13.93,
+   "text": "Spend it. Shiny things don't",
+   "line": "l03"
+  },
+  {
+   "t0": 13.95,
+   "t1": 15.12,
+   "text": "file reports.",
+   "line": "l03"
+  },
+  {
+   "t0": 15.14,
+   "t1": 16.4,
+   "text": "The car lot.",
+   "line": "l04"
+  },
+  {
+   "t0": 16.42,
+   "t1": 17.6,
+   "text": "You open the bag.",
+   "line": "l04"
+  },
+  {
+   "t0": 17.62,
+   "t1": 19.62,
+   "text": "The dealer smiles like it's his",
+   "line": "l04"
+  },
+  {
+   "t0": 19.64,
+   "t1": 20.96,
+   "text": "birthday. Then:",
+   "line": "l04"
+  },
+  {
+   "t0": 20.98,
+   "t1": 21.99,
+   "text": "a form.",
+   "line": "l04"
+  },
+  {
+   "t0": 22.01,
+   "t1": 23.37,
+   "text": "Form 8300.",
+   "line": "l05"
+  },
+  {
+   "t0": 23.39,
+   "t1": 24.37,
+   "text": "Your name.",
+   "line": "l05"
+  },
+  {
+   "t0": 24.39,
+   "t1": 25.31,
+   "text": "Your address.",
+   "line": "l05"
+  },
+  {
+   "t0": 25.33,
+   "t1": 26.97,
+   "text": "Your Social Security number.",
+   "line": "l05"
+  },
+  {
+   "t0": 26.99,
+   "t1": 30.14,
+   "text": "Off to the IRS within 15 days.",
+   "line": "l05"
+  },
+  {
+   "t0": 30.16,
+   "t1": 30.98,
+   "text": "Here's the rule:",
+   "line": "l06"
+  },
+  {
+   "t0": 31.0,
+   "t1": 33.02,
+   "text": "a business that takes over",
+   "line": "l06"
+  },
+  {
+   "t0": 33.04,
+   "t1": 35.22,
+   "text": "$10,000 in cash has to report",
+   "line": "l06"
+  },
+  {
+   "t0": 35.24,
+   "t1": 37.2,
+   "text": "it. Cars. Gold.",
+   "line": "l06"
+  },
+  {
+   "t0": 37.22,
+   "t1": 37.71,
+   "text": "Watches.",
+   "line": "l06"
+  },
+  {
+   "t0": 37.73,
+   "t1": 41.29,
+   "text": "Turns out, shiny things file reports.",
+   "line": "l07"
+  },
+  {
+   "t0": 41.31,
+   "t1": 42.29,
+   "text": "So you lean in.",
+   "line": "l08"
+  },
+  {
+   "t0": 42.31,
+   "t1": 44.91,
+   "text": "\"What if I pay $9,000 today,",
+   "line": "l08"
+  },
+  {
+   "t0": 44.93,
+   "t1": 47.19,
+   "text": "and $9,000 tomorrow?\" The dealer",
+   "line": "l08"
+  },
+  {
+   "t0": 47.21,
+   "t1": 48.49,
+   "text": "stops smiling.",
+   "line": "l08"
+  },
+  {
+   "t0": 48.51,
+   "t1": 50.55,
+   "text": "Related payments get added up,",
+   "line": "l09"
+  },
+  {
+   "t0": 50.57,
+   "t1": 51.75,
+   "text": "for up to a year.",
+   "line": "l09"
+  },
+  {
+   "t0": 51.77,
+   "t1": 53.73,
+   "text": "And asking him to split it?",
+   "line": "l09"
+  },
+  {
+   "t0": 53.75,
+   "t1": 55.09,
+   "text": "That's structuring.",
+   "line": "l09"
+  },
+  {
+   "t0": 55.11,
+   "t1": 55.81,
+   "text": "Again.",
+   "line": "l09"
+  },
+  {
+   "t0": 55.83,
+   "t1": 56.83,
+   "text": "He files anyway.",
+   "line": "l10"
+  },
+  {
+   "t0": 56.85,
+   "t1": 58.49,
+   "text": "There's a box on the form.",
+   "line": "l10"
+  },
+  {
+   "t0": 58.51,
+   "t1": 61.13,
+   "text": "It says: suspicious.",
+   "line": "l10"
+  },
+  {
+   "t0": 61.15,
+   "t1": 61.13,
+   "text": "Suspicion:",
+   "line": "l10"
+  },
+  {
+   "t0": 61.15,
+   "t1": 63.03,
+   "text": "45%.",
+   "line": "l10"
+  },
+  {
+   "t0": 63.05,
+   "t1": 65.35,
+   "text": "Buy the car and sign the form,",
+   "line": "l11"
+  },
+  {
+   "t0": 65.37,
+   "t1": 67.11,
+   "text": "or walk away?",
+   "line": "l11"
+  },
+  {
+   "t0": 67.13,
+   "t1": 69.1,
+   "text": "Tell me in the comments.",
+   "line": "l11"
+  }
+ ]
+}

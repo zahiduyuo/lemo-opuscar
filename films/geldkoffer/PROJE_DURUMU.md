@@ -144,7 +144,7 @@ Yeni sohbette şunu yaz: **"films/geldkoffer/PROJE_DURUMU.md dosyasını oku ve 
 
 ## 4. bölüm için talimat (yeni sohbet)
 
-Yeni sohbete yazılacak: **"Önce `git fetch origin claude/eloquent-mayer-lue9pg` yapıp bu dalı birleştir. Sonra films/geldkoffer/PROJE_DURUMU.md dosyasını oku ve The Freezer 4. bölümünü yap. 3. bölümdeki gibi hızlı ve canlı olsun, sesleri iyi kontrol et, toplam süre 1 dakika 10 sn olsun. Sonunda TikTok ve YouTube Shorts açıklamalarını da ver."**
+(4. bölüm yapıldı, aşağıya bak.) Eski talimat: **"Önce `git fetch origin claude/eloquent-mayer-lue9pg` yapıp bu dalı birleştir. Sonra films/geldkoffer/PROJE_DURUMU.md dosyasını oku ve The Freezer 4. bölümünü yap. 3. bölümdeki gibi hızlı ve canlı olsun, sesleri iyi kontrol et, toplam süre 1 dakika 10 sn olsun. Sonunda TikTok ve YouTube Shorts açıklamalarını da ver."**
 
 - **En güncel dal:** `claude/eloquent-mayer-lue9pg` (1–3. bölüm burada). Yeni oturum kendi dalına `git merge FETCH_HEAD` ile alır. Videolar (mp4, wav) git'te yok; ses `.qvenv` ile yeniden üretilir.
 - Kurulum ve "Başlarken" adımları 3. bölüm talimatındaki gibi; şablon olarak **`ep03/`** kopyalanır (`ep03`→`ep04`, PART 3→4, `EPN = 4`, `check_wt.py`, `asr_final.py` dahil).
@@ -158,4 +158,26 @@ Yeni sohbete yazılacak: **"Önce `git fetch origin claude/eloquent-mayer-lue9pg
 
 ## Açıklama metinleri (kullanıcı kararı, 3. bölümden sonra)
 - **Her bölümle birlikte** TikTok ve YouTube Shorts açıklama metni de teslim edilir: `<ep>/ACIKLAMA.md` (TikTok açıklaması; Shorts başlığı ≤ 100 karakter ve açıklaması **en fazla 100 karakter**, hashtagler dahil (kullanıcı kararı, her bölümde böyle; "Not legal advice" sığmazsa kanal açıklamasında zaten var)). İngilizce, kanal dili. Kalıp: bölüm adı + kanca, "Real rule" cümlesi, bölüm sonu sorusu, önceki/sonraki bölüm, "Not legal advice", hashtagler (#thefreezer #partN … , Shorts'ta #shorts). Marka adı yok. Metni sohbete de yapıştırılabilir hâlde yaz.
-- Hazır: `ep02/ACIKLAMA.md`, `ep03/ACIKLAMA.md`.
+- Hazır: `ep02/ACIKLAMA.md`, `ep03/ACIKLAMA.md`, `ep04/ACIKLAMA.md`.
+
+## 4. bölümün durumu: TAMAM ("Shiny Things", tam 70,0 sn)
+
+- Metin 158 kelime, 11 satır, 9 sahne (`BOLUM_4_INCELEME.md`, İngilizce + Türkçe): recap (bölünmüş yatırımlar, SECRET rapor, CASE #0047, DAYS LEFT 10→9) → idea (BANK çiziliyor, araba/altın/saat, "SHINY THINGS DON'T FILE REPORTS") → dealer (galeri, CASH WELCOME tabelası, galericiye doğum günü şapkası, FORM) → form (FORM 8300: NAME / ADDRESS / SSN dolarak, IRS zarfı, 15 DAYS) → rule (BUSINESS + CASH OVER $10,000 = FORM 8300; "DON'T" çiziliyor) → split ("$9,000 today, $9,000 tomorrow?", galerici gülmeyi kesiyor, şapka düşüyor) → added ($9,000+$9,000 = $18,000 ADDED UP, 12 ay, STRUCTURING / AGAIN.) → box ("Suspicious transaction" kutusuna tik, FILED; SUSPICION 35→45 %) → choice (BUY & SIGN / WALK AWAY, NEXT · PART 5: THE LAUNDROMAT).
+- HUD sonu: CASH $1,752,500 · IN THE BANK $47,500 · SUSPICION 45 % (form gidince 40, sonra 45) · DAYS LEFT 9.
+- **Ses:** 5 tohum denendi (0–4; adaylar `ep04/takes_s*/`, git'te değil). Seçilenler: recap 3, idea 0, dealer 0, form 2, rule 2, split 1, added 1, box 2, choice 2. Elenenler: recap s0 kısık (−29 dB), s1/s2 duraksız; split s0'da 1,06 sn duraklama; added s0/s2 "structuring again" nefessiz; box s4 "suspicion" yerine iki kez "suspicious".
+- **Ses kontrolü:** split.py tüm satırlar sim ≥ 0,89 (farklar yalnızca "47", "8300", "9,000" yazımı). Bitmiş video medium.en: 0,94; tüm kelimeler duyuluyor, efekt altında kalan yok. −14,0 LUFS, tepe −1,5 dBFS, siyah kare 0.
+- `wt()` artık alternatif kabul ediyor: `wt('l02','nine|9')` (Whisper sayıyı bazen rakamla yazıyor). `check_wt.py` da `|` anlıyor.
+- Süre: `pre` 0,2, `tail` 1,8, birkaç sahneye `post` → 70,0 sn.
+- Teslim: `ep04/the-freezer-ep04.mp4`, `ep04/the-freezer-ep04_vertical.mp4`, `poster.jpg`, `subtitles_en.srt`, `CREDITS`, `build.sh`, `ACIKLAMA.md`.
+
+## 5. bölüm için talimat (yeni sohbet)
+
+Yeni sohbete yazılacak: **"Önce `git fetch origin claude/admiring-galileo-8yzylp` yapıp bu dalı birleştir. Sonra films/geldkoffer/PROJE_DURUMU.md dosyasını oku ve The Freezer 5. bölümünü yap. 4. bölümdeki gibi hızlı ve canlı olsun, sesleri iyi kontrol et, toplam süre 1 dakika 10 sn olsun. Sonunda TikTok ve YouTube Shorts açıklamalarını da ver."**
+
+- **En güncel dal:** `claude/admiring-galileo-8yzylp` (1–4. bölüm). Şablon: **`ep04/`** (`ep04`→`ep05`, PART 4→5, `EPN = 5`, `check_wt.py`, `asr_final.py`, `mix.py` dahil; mix.py'deki sahne adlarını yeni sahnelere göre değiştir).
+- **Bölüm 5: "The Laundromat".** DAYS LEFT 8 (açılışta 9→8) · SUSPICION 45 % → 55 % · başlangıç HUD: CASH $1,752,500 · IN THE BANK $47,500.
+  - Kural: nakdi bir işletmenin cirosuna karıştırmak (çamaşırhane) kara para aklamanın klasik yolu; ama ciro, makine kapasitesi, deterjan/su/elektrik faturalarıyla uyuşmak zorunda ("deterjan matematiği"). Gerçekte olmayan satışları kayda geçirmek money laundering (18 U.S.C. § 1956) ve vergi beyanı da tutmaz.
+  - Kuzen Dee (`cousin` rolü, kâğıt şapka, önlük) çamaşırhaneyi işletiyor. Espri: günde 40 yıkama yapan makineler kâğıtta 4.000 yıkama yapıyor; deterjan faturası 3 kutu.
+  - Açılış: kısa "Previously" (Form 8300, galerici, "suspicious" kutusu).
+  - Marka adı yok. Yeşil sadece para.
+- Süre, tempo, ses kontrolü 4. bölümdeki gibi: 3 tohum üret, `tools/cand.py` ile karşılaştır, kısık (< −28 dB), uzun duraklama (> 0,7 sn), nefessiz okuma ve yanlış kelimeye bak; gerekirse 2 tohum daha. Bitince `ep05/ACIKLAMA.md` ve bu dosyaya durum + 6. bölüm ("The Visitor") talimatı.
