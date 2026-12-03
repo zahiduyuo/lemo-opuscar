@@ -19,7 +19,7 @@ Would you split it up? 👇
 You Deposit $50,000 Cash. The Bank Smiles. | The Freezer Part 2
 ```
 
-**Açıklama (en fazla 150 karakter):**
+**Açıklama (en fazla 100 karakter):**
 ```
-Over $10,000 in cash? The bank files a report. Automatically. Would you split it up? Part 2/10. Not legal advice. #shorts #thefreezer #money
+Over $10,000 in cash? The bank files a report. Automatically. Part 2/10 #shorts #thefreezer
 ```

@@ -19,7 +19,7 @@ Keep depositing, or stop right now? 👇
 $9,500 at a Time. Genius? No. A Federal Crime. | The Freezer Part 3
 ```
 
-**Açıklama (en fazla 150 karakter):**
+**Açıklama (en fazla 100 karakter):**
 ```
-Splitting cash to dodge the $10,000 report is a federal crime, even with clean money. Part 3/10. Not legal advice. #shorts #thefreezer #money
+Splitting cash to dodge the $10,000 report is a federal crime. Part 3/10 #shorts #thefreezer
 ```
