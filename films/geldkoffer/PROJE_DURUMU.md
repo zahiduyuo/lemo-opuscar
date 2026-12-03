@@ -66,17 +66,16 @@ Not: torch 2.15 ile torchaudio uyumsuz, 2.9.1 çifti çalışıyor. 1.7B modeli 
 5. Teslim: `the-freezer-ep01.mp4`, `poster.jpg`, `subtitles_en.srt`, `CREDITS`, `build.sh`.
 
 
-## 1. bölümün durumu: TAMAM (ses yenilendi)
+## 1. bölümün durumu: TAMAM (yeni ses, yatay ana video)
 
-- Not: 1. bölüm, yatay karar verilmeden önce dikey çizildi. Bu yüzden onun yatay sürümü bir yan yana düzen (sahne solda). 2. bölümden itibaren ana video yatay.
-
-- İki sürüm, aynı ses ve müzik:
-  - `ep01/the-freezer-ep01.mp4`: dikey 1080×1920 (Shorts/TikTok). Alt boşlukta "PART 1 · THE FREEZER" etiketi.
-  - `ep01/the-freezer-ep01_16x9.mp4`: yatay 1920×1080 (normal YouTube videosu). Sahne solda, sağda PART etiketi, sayaçlar, büyük altyazı.
-  - Ayrıca `poster.jpg`, `subtitles_en.srt`, `CREDITS`, `build.sh`. Videolar git'te değil.
-- `ep01/index.html` iki düzeni de çiziyor: pencere yataysa yatay düzen. Bölüm numarası `EPN`, seri adı `SERIES` sabitleri. Sahneler 1080×1440'lık bir dünyada çiziliyor; yatayda 0,75 ölçekle solda.
-- `ep01/build.sh` ikisini de üretiyor (timeline → events → dikey render → yatay render → mix → mux ×2 → srt).
-- Doğrulanmış şablon. 2. bölüm bunları kopyalayıp uyarlamalı: `ep01/index.html` (sahneler `S.<id>(t, s0, s1)`, HUD, altyazı, `EV`), `ep01/scenes.json`, `ep01/mix.py` (olay türleri `EV` ile eşleşir), `ep01/build.sh`, `tools/qscene.py`, `tools/split.py`, `tools/timeline.py`.
+- `ep01/the-freezer-ep01.mp4`: **yatay ana video**, 1920×1080, 60 fps, 125 sn, −14,2 LUFS (normal YouTube).
+- `ep01/the-freezer-ep01_vertical.mp4`: dikey 1080×1920, yatay videodan `tools/to_vertical.sh` ile (Shorts/TikTok). Üstte sarı "PART 1" ve "THE FREEZER", altta @yellowbeanie.stories.
+- Ayrıca `poster.jpg`, `subtitles_en.srt`, `CREDITS`, `build.sh`. Videolar git'te değil.
+- Kontroller: siyah kare 0, Whisper ile 19 cümlenin hepsi doğru (yalnızca sayı yazımı farkları).
+- `ep01/index.html`: sahneler 1080×1440'lık bir dünyada çiziliyor. Yatay ana video bu dünyayı ortadan 0,86 ölçekle geniş kadrajda gösteriyor; arka planlar sağa sola uzatıldı. Sayaçlar sol üstte, DAYS LEFT sağ üstte, altyazı altta ortalı (66 px, açık kutu içinde). `EPN` ve `SERIES` sabitleri.
+  - **2. bölüm için daha iyisi:** sahneleri doğrudan 16:9 düşün (geniş mekânlar, karakterler yan yana, yazılar yanlarda).
+- `ep01/build.sh`: timeline → events → yatay render → mix → mux → to_vertical → srt.
+- Şablon: `ep01/index.html`, `ep01/scenes.json`, `ep01/mix.py`, `ep01/build.sh`, `tools/qscene.py`, `tools/split.py`, `tools/timeline.py`, `tools/to_vertical.sh`.
 - **Dikkat:**
   - `core/tts/asr_check.py` aracını `voice/` klasöründe çalıştırma, `words.json` dosyasının üzerine yazıyor.
   - Hızlandırma olmadığı için 1. bölüm ~125 sn. Sonraki bölümlerde metni ~170–190 kelimede tut, ~85–95 sn olsun.
