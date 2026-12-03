@@ -60,8 +60,8 @@
   - **Brodersen** (1961), Tag 19: *„Es klopft. Von unten. Aber im Turm gibt es kein Unten."*
   - **Petersen** (1984), Tag 23: *„Der Nebel ruft meinen Namen."*
   - 30 günü sadece **Henrik** geçmiş, 41 yıl kalmış.
-- **Ana gizem:** Kâğıtta *„Steig an Tag 30 nicht aufs Boot."* yazıyor. Arkasında Henrik: *„Ich hab's bis Tag 30 geschafft. Das Boot kam. Am Steuer saß niemand."* Yön: **doğaüstü**.
-- **İkinci gizem, "Henrik kim?":** Tuhaf şeyleri o mu yaratıyor? Asla düpedüz kötü değil. Soru açık kalır: Seni koruyor mu, yoksa yerine birini mi arıyor?
+- **Ana gizem:** Kâğıtta *„Steig an Tag 30 nicht aufs Boot."* yazıyor. Arkasında Henrik: *„Ich hab's bis Tag 30 geschafft. Das Boot kam. Am Steuer saß niemand."* Yön: **doğaüstü gibi görünür, ama asıl kötü insan: Jens** (kullanıcı kararı, 3 Aralık 2026; bkz. `SERIE.md` „Gizli gerçek").
+- **İkinci gizem, "Henrik kim?" (yanlış iz):** İzleyici Henrik'i katil sanmalı: her şeyi biliyor, geceleri dolaşıyor, seni izliyor gibi. **Ama Henrik masum, seni koruyor.** Her şüpheli ipucunun masum bir okuması ve Jens'e giden küçük, dürüst bir ipucu var (`SERIE.md`).
 - **Her bölümün yapısı:** hook (0–5 sn) → *„… Stunden vorher"* → mizah ve günlük hayat → Henrik'in kuralı → ~1:00'de ters köşe → **her bölüm farklı bir gizemle cliffhanger** → izleyiciye soru (*„Würdest du…?"*). Hiçbir bölüm sadece "fener yandı" diye bitmez.
 - **Ton:** Anlatıcı her şeyi açıkça anlatır (sessizde, sadece altyazıyla da anlaşılmalı). Her 15–20 saniyede bir mizah ya da merak anı. Para sayacı: `TAG X / 30 · X.000 €`.
 - İlk 8 bölümün planı: `SERIE.md`.
@@ -75,7 +75,7 @@
 | ✅ Bölüm 1 videosu | `tag-01/der-leuchtturm-tag-01.mp4` (2:50, 1080×1920, 30 fps, −14 LUFS) + `tag-01/der-leuchtturm-tag-01_de.srt`. Kod: `tag-01/src/` (render ~63 dk, 3 worker, GPU yok). **Sonraki bölümler ~2:00, render 4 worker.** |
 | ✅ Bölüm 1 senaryosu | `tag-01/SKRIPT.md` (v4, eskisi `SKRIPT_v3.md`; v3: ilan, 30.000 €, kaybolan bekçiler, Henrik'in kâğıdı) |
 | ✅ Dizi kitabı | `SERIE.md` |
-| ⏳ Bölüm 2 senaryosu | `tag-02/SKRIPT.md` **v2** (eski: `SKRIPT_v1.md`): Tag 1 v4 yapısında (hook „132" → *Drei Stunden vorher*, sayaç 1.000 → 2.000 €, izleyiciye soru), 20 satır, ~212 kelime, ~1.800 karakter. **Kullanıcı onayı bekleniyor.** Küstenfunk ses adayları (telsiz filtreli ücretsiz örnekler): `stimmproben/kuestenfunk/` → Alina `QR3u6NImjjOZiLeMunRk`, Melissa `paJLeKT4SGdqKEMFGc6U`, Mone `9MLJqrJovoHNO3qBlSfy`. |
+| ⏳ Bölüm 2 senaryosu | `tag-02/SKRIPT.md` **v3 „03:12"** (kullanıcı v2'yi düz buldu; v3: hook telsizde „Henrik 3:12'de aradı", durmuş saat, ıslak yağmurluk, camda ıslak el izleri, polaroid: uyuyan sen. Henrik yanlış iz, Jens gerçek kötü. Gerçek olaylardan ilham: Flannan Adaları 1900, Smalls 1801, Rungholt). **Kullanıcı onayı bekleniyor.** Eski: `SKRIPT_v2.md`: Tag 1 v4 yapısında (hook „132" → *Drei Stunden vorher*, sayaç 1.000 → 2.000 €, izleyiciye soru), 20 satır, ~212 kelime, ~1.800 karakter. **Kullanıcı onayı bekleniyor.** Küstenfunk ses adayları (telsiz filtreli ücretsiz örnekler): `stimmproben/kuestenfunk/` → Alina `QR3u6NImjjOZiLeMunRk`, Melissa `paJLeKT4SGdqKEMFGc6U`, Mone `9MLJqrJovoHNO3qBlSfy`. |
 | ✅ Jens'in sesi | Willy Lübke (A) |
 | ✅ Karakter sayfası | `karakterler/sheet_0.jpg` (Tag 1'deki bütün sprite'lar) |
 | ▶️ Sıradaki adım | **Bölüm 2:** senaryoyu kesinleştir → kullanıcıya göster → sesler Chatterbox ile (`tools/stimme.py`; Stefan, Cornelius; Küstenfunk için kadın referans klibi gerekiyor) → `tag-01/src`'yi `tag-02/src`'ye kopyalayıp yeni setler → render → mix → teslim |

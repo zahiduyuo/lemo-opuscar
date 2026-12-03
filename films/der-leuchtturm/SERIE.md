@@ -38,10 +38,10 @@ Adaya gidiyorsun. Senden önceki bekçi Henrik sana kuralların yazılı olduğu
 | Gün | Henrik'in kuralı (öğretici) | Olay | Cliffhanger |
 |---|---|---|---|
 | **1** | Işık gün batımında yanar: fitil, cam, ateş | Varış, defter, seyir defterindeki desen | Merceğin arkasındaki kâğıt: *„Steig an Tag 30 nicht aufs Boot."* Arkasında: *„Das Boot kam. Am Steuer saß niemand."* |
-| **2** | Merceği her sabah temizle | Telsiz: *„Grüßen Sie Henrik"*; buğudaki "132" | Basamağın altında senin polaroidin, fenerin tepesinden çekilmiş |
-| **3** | Saat mekanizmasını her 4 saatte bir kur | Mekanizma gece kendi kendine kurulmuş | Seyir defterinde **senin el yazınla** bir kayıt var, ama sen yazmadın |
+| **2** | Merceği her sabah temizle | Saat 3:12'de durmuş; Henrik'in yağmurluğu ıslak; camın içinde ıslak el izleri; telsiz: *„Henrik hat sich heute Nacht gemeldet. Um 3 Uhr 12."* | 132. basamağın altında polaroid: **sen, bu gece uyurken**, kapıda yağmurluklu biri. Arkasında Henrik'in yazısıyla „3:12" |
+| **3** | Saat mekanizmasını her 4 saatte bir kur | 3:12'de uyanık kalıyorsun; sen bakmazken mekanizma kurulmuş | Seyir defterinde **senin el yazınla** bir kayıt var, ama sen yazmadın |
 | **4** | Sis gelince sis düdüğünü her 30 saniyede bir çal | Yoğun sis, Petersen'in son günü | Düdüğe biri cevap veriyor, ama ses **adanın içinden** geliyor |
-| **5** | Telsizle her sabah 8'de bildirim yap | Telsizde parazit | Telsizde bir ses: *„Hier Hansen, Leuchtturm Kaltensand… das Licht ist aus…"* (1923) |
+| **5** | Gece telsize cevap verme (sabah 8 bildirimi Tag 2'de zaten görüldü) | Gece telsiz çalıyor | Telsizde bir ses: *„Hier Hansen, Leuchtturm Kaltensand… das Licht ist aus…"* (1923) |
 | **6** | Bodrum kapısı kilitli kalır | Martı bir anahtar getiriyor | Kapının arkasından vuruluyor. *Im Turm gibt es kein Unten.* |
 | **7** | Fırtınada ışığın başından ayrılma | Fırtına, ışık 1 dakika sönüyor (Hansen gibi) | Işık geri geldiğinde iskelede ıslak ayak izleri, denizden adaya doğru |
 | **8** | Gece kulübeden çıkma (Paulsen'in kuralı) | 8. gece, kayıp ilk bekçinin günü | Denizin altından bir gemi çanı çalıyor, tam 8 kez |
@@ -51,24 +51,37 @@ Adaya gidiyorsun. Senden önceki bekçi Henrik sana kuralların yazılı olduğu
 - **Mizah her bölümde:** martı Käpt'n (Tag 2'de Henrik'in kaptan kepini çalar ve kanalın maskotu Käpt'n Möwe olur; ondan sonra hep kepli), kahramanın kuru iç sesi, para sayacı (*„Noch 27.000 Euro. Und eine Möwe."*).
 - **Anlatıcı (Stefan) her şeyi açıkça anlatır:** tarihler, isimler, kurallar. Görüntü sadece onu destekler.
 - **Henrik sıcak, ama giderek daha ciddi.** Her bölümün kuralı biraz daha kişisel.
-- **Doğaüstü yavaş yavaş artar:** Bölüm 1–3'te sadece tuhaflıklar var, 4'ten sonra açıkça doğaüstü.
+- **Doğaüstü gibi görünür, ama değildir:** Bölüm 1–3'te sadece tuhaflıklar var, 4'ten sonra açıkça doğaüstü *görünür*. Her tuhaflığın arkasında insanlar var (bkz. „Gizli gerçek"). Doğaüstü hava, Jens'in ailesinin bilerek yaydığı efsanelerden geliyor.
 
-## Henrik kim? (ikinci gizem)
+## Henrik kim? (yanlış iz, kullanıcı kararı 3 Aralık 2026)
 
-Henrik bütün kuralları tutmuş, 41 yıl hayatta kalmış. **Ama nasıl?** İzleyici zamanla şunu sormaya başlamalı: *Bu tuhaf şeyleri yaratan Henrik olabilir mi?*
+**İzleyici Henrik'i katil sanmalı. Ama Henrik masum: seni koruyor.** Henrik her şeyi biliyor, geceleri dolaşıyor, seni izliyor *gibi* görünür. Asıl kötü **Jens**.
 
-| Bölüm | İpucu |
-|---|---|
-| 1 | Fotoğrafı var, kendisi yok. Kâğıtta: *„Am Steuer saß niemand."* (Henrik o gün oradaydı ve gördü.) |
-| 2 | Telsiz: *„Grüßen Sie Henrik"* → karadakiler hâlâ adada olduğunu sanıyor. Polaroid fenerin tepesinden çekilmiş. |
-| 3 | Seyir defterindeki "senin" kaydın el yazısı Henrik'inkine çok benziyor. |
-| 5 | Hansen'in 1923'ten gelen telsiz sesi Henrik'in adını söylüyor. Ama Henrik 1985'te geldi. |
-| 6 | Bodrum kapısının anahtarı Henrik'in pipo kutusunda. *Kilidi kim kilitledi?* |
-| ~15 | Kaybolan bekçilerin son kayıtlarının hepsinin altında aynı küçük işaret var: Henrik'in imzasındaki çapa. |
-| ~25 | Henrik'in kendi ilk kaydı (1985, Tag 1) senin ilk kaydınla **birebir aynı**. |
-| 30 | Cevap. |
+**Dürüstlük kuralı:** Henrik'i suçlu gösteren her ipucunun masum bir ikinci okuması olmalı, ve gerçeğe giden küçük, dürüst bir ipucu hep ekranda olmalı. Final gelince izleyici „Aaa!" deyip baştan izlemek istemeli, „Kandırıldık" dememeli.
 
-**Kural:** Henrik asla düpedüz "kötü" çıkmamalı. Sorunun cevabı belirsiz kalmalı: *Seni korumaya mı çalışıyor, yoksa yerine geçecek birini mi?*
+| Bölüm | İzleyiciye görünen (Henrik şüpheli) | Gerçek | Jens'e giden dürüst ipucu |
+|---|---|---|---|
+| 1 | Fotoğrafı var, kendisi yok. Kâğıtta: *„Am Steuer saß niemand."* | Henrik 30. gün tekneye binmedi; dümende kimse yoktu çünkü Jens kamarada saklanıyordu. | Jens bavulunu götürüyor; *„Mach das Licht an. Jeden Abend."* |
+| 2 | Telsizde 3:12'de „Henrik" aramış; ıslak yağmurluk; kural izleri önceden biliyor; polaroid: uyuyan sen, kapıda yağmurluklu biri | Telsizdeki Jens; yağmurluk ıslak çünkü Henrik gece nöbet tuttu; fotoğrafı Henrik pencereden çekti, kapıdaki Jens | Telsizdeki „**der Neue**" (Henrik hep „**der Nächste**" der); kapıdaki yağmurluk koyu yeşil, Henrik'inki sarı; uzakta tekne motoru |
+| 3 | Seyir defterindeki "senin" kaydının el yazısı Henrik'inkine çok benziyor | Henrik senin yerine kaydı tuttu: sen uyuyakalmıştın ve boş kayıt Jens'e „bekçi kuralı bozdu" demek olurdu | — |
+| 5 | Hansen'in 1923'ten gelen telsiz sesi Henrik'in adını söylüyor | Eski bir kayıt bandı; Jens çalıyor, korkutmak için | Bandın arkasında tekne motoru |
+| 6 | Bodrum kapısının anahtarı Henrik'in pipo kutusunda. *Kilidi kim kilitledi?* | Henrik kilitledi: „Unten" Jens'in ailesinin tüneli | — |
+| ~15 | **Büyük şüphe (Smalls Feneri, 1801'den ilham):** 1985'te Henrik'in yanında ikinci bir bekçi varmış, defterden siliniyor. Henrik'in notu: *„Ich konnte ihn nicht dem Meer geben. Sie hätten gesagt, ich war's."* | Adamı Jens öldürdü; Henrik suçlanmaktan korktu ve cesedi sakladı (Smalls'taki bekçi gibi) | — |
+| ~15 | Kaybolan bekçilerin son kayıtlarının altında aynı küçük işaret: bir çapa. Henrik'in imzasında da çapa var. | Çapa Ketelsen ailesinin (Jens) tekne işareti; Henrik bunu yıllar önce fark edip imzasına koydu ki bir gün biri anlasın. | Jens'in teknesinin pruvasındaki çapa |
+| ~25 | Henrik'in kendi ilk kaydı (1985, Tag 1) senin ilk kaydınla **birebir aynı** | Herkes aynı ilanla, aynı şekilde geldi | — |
+| 30 | Cevap | | |
+
+## Gizli gerçek (izleyiciye söylenmez, finale kadar)
+
+> Seri boyunca ipuçları buna göre yerleştirilir. Ayrıntılar bölüm bölüm kesinleşir.
+
+- **Ketelsen ailesi.** 1890'lardan beri Kaltensand'ın teknecisi. Her kuşağın büyük oğlunun adı **Jens**. Tag 1'deki Jens, babasının ve dedesinin işini sürdürüyor.
+- **İş:** Ada ailenin gizli istasyonu (eskiden enkaz yağmacılığı, sonra kaçakçılık; bugün ne olduğu seride açılır). Fenerin altında eski bir tünel var: „**Unten**" (Brodersen 1961: *„Im Turm gibt es kein Unten."*). Gece teknesi gelgite göre gelir: **3:12**.
+- **Neden bekçi?** Feneri yakan, kurallara uyan, geceleri uyuyan bir bekçi her şeyin „normal" görünmesini sağlar. İlan bilerek cazip: *„30.000 €. Keine Fragen."* Para hiç ödenmez: 30. gün tekneye binen bekçi kıyıya varmaz.
+- **Kayıp bekçiler** bir şey gördükleri gün kayboldu: Paulsen gece dışarı çıktı (çan = Jens'in teknesinin işaret çanı), Hansen ışığı söndürdü ve teknenin işaretini kaçırdı, Brodersen tünelin sesini duydu, Petersen siste adını seslenen kişiye (Jens'in babası) cevap verdi.
+- **Doğaüstü efsaneler** (su altındaki çan, adını çağıran sis) aileden. İnsanları adadan uzak tutar. Gerçek bir efsaneden ilham: Rungholt'un su altından duyulan çanları.
+- **Henrik (1985–):** 30. günü geçti, çünkü bir şey görmedi gibi davrandı; tekneye binmedi. 41 yıl kaldı ki bekçi kulübesi Jens'in getireceği birine kalmasın. **Kurallar doğaüstüne karşı değil, Jens'e karşı:** „Gece çıkma", „Bodrumu açma", „Siste cevap verme" = *Görmediğin şey seni öldüremez.* Yaşlandı, hastalandı; Jens onun gittiğini sanıyor. Henrik adada saklanıyor ve seni koruyor.
+- **Küstenfunk** masum: yıllardır Henrik'in sesi sandığı Jens'le konuşuyor.
 
 ## İleride: izleyicinin seçtiği bölümler
 

@@ -1,162 +1,166 @@
-# DER LEUCHTTURM · Tag 2 / 30 — Senaryo v2 (≈ 2:00)
+# DER LEUCHTTURM · Tag 2 / 30 — Senaryo v3 „03:12" (≈ 2:00)
 
 **Format:** 9:16 dikey · ~2:00 · 2.5D Pixel Art · Almanca ses + altyazı
-**Yapı:** Tag 1 v4 ile aynı: hook → *„… Stunden vorher"* → mizah → Henrik'in kuralı → ~1:00 ters köşe → cliffhanger → izleyiciye soru. Eski taslak: `SKRIPT_v1.md`.
+**Yapı:** hook → *„… Stunden vorher"* → mizah → Henrik'in kuralı → ~1:10 ters köşe → cliffhanger → izleyiciye soru. Eski taslaklar: `SKRIPT_v1.md`, `SKRIPT_v2.md` („132", kullanıcı: düz, merak uyandırmıyor).
+**Fikir:** Bölüm tek bir saate kurulu: **03:12**. Her sahne bu saate bir parça ekliyor (durmuş saat, ıslak yağmurluk, el izleri, telsiz, fotoğraf).
+**Yanlış iz (kullanıcı kararı):** İzleyici Henrik'ten şüphelenmeli: her şeyi biliyor, geceleri dolaşıyor, seni izliyor gibi. **Ama Henrik masum, seni koruyor.** Asıl tehlike Jens (bkz. `../SERIE.md`, „Gizli gerçek"). Henrik'i suçlu gösteren her ipucunun masum bir ikinci okuması var; aşağıdaki „İpuçları" tablosu.
+
 **Karakterler:**
 - *Du*: konuşmaz
-- *Erzähler*: Stefan
+- *Erzähler*: Stefan (Chatterbox klonu)
 - *Henrik*: sadece ses (Cornelius) ve el yazısı
-- *Käpt'n*: martı. **Bu bölümde Henrik'in kaptan kepini çalar ve Käpt'n Möwe olur** (kanalın maskotu); bundan sonra hep kepli.
-- **Yeni:** *Küstenfunk*, telsizdeki kıyı istasyonu. Sakin, resmî bir kadın sesi, telsiz filtresiyle.
+- *Käpt'n*: martı. **Bu bölümde Henrik'in kaptan kepini çalar ve Käpt'n Möwe olur**; bundan sonra hep kepli.
+- *Küstenfunk*: telsizdeki kıyı istasyonu, sakin ve resmî bir kadın sesi, telsiz filtresi.
 
 **Henrik'in dersi:** **Regel 2: Merceği her sabah temizle.**
-**Duygu yayı:** uykusuzluk → martı gag'i → telsizde dış dünyayla ilk temas, ilk tedirginlik → işin güzelliği → buğudaki ipucu → biri seni izliyor
-**Tag 1'den köprü:** Cebinde merceğin arkasından çıkan not (*„Steig an Tag 30 nicht aufs Boot."* / *„Am Steuer saß niemand."*).
+**Duygu yayı:** tedirgin uyanış → martı gag'i → gag'in altından çıkan ürperti → Henrik'in kuralı „biliyor" → güzellik ve hemen ardından el izleri → telsizde ters köşe → fotoğraf.
 
-Köşeli parantezler ElevenLabs ses yönergeleridir (İngilizce kalır, okunmaz). Satır kodları (`e01`…) ses dosyalarının adlarıdır.
+Satır kodları (`e01`…) ses dosyalarının adlarıdır. Parantez içindeki Türkçe notlar sadece yönetmen notu, okunmaz. Chatterbox'ta duygu = referans klip + `ex` ayarı.
 
 ---
 
-## 0:00–0:06 · HOOK
+## 0:00–0:07 · HOOK
 
-**Görüntü:** Fener odası, gündüz ışığı. Yakın çekim: merceğin camına bir nefes. Buğunun içinde, parmakla yazılmış bir sayı beliriyor ve siliniyor: **132**. (Sayıyı hook'ta seçilemeyecek kadar kısa gösteriyoruz; net hâli 1:10'da.)
-**Ses:** Nefes, rüzgâr, tek bir alçak ton.
+**Görüntü:** Siyah. Ortada sadece telsizin turuncu kadranı yanıyor, iğne titriyor.
+**Ses:** Parazit, cızırtı. Müzik yok.
 
-> **e01 · ERZÄHLER** [whispers] Heute Nacht war jemand an deiner Linse. [short pause] Und hat dir eine Nachricht hinterlassen.
+> **k01 · KÜSTENFUNK** *(sakin, olağan)* …und Henrik hat sich heute Nacht gemeldet. Um drei Uhr zwölf.
+> **e01 · ERZÄHLER** *(fısıltı)* Henrik ist seit gestern weg. Einundvierzig Jahre war er hier. Und heute Nacht… hat er gefunkt.
 
 **Ekran:** *Drei Stunden vorher.* · sayaç: `TAG 2 / 30 · 1.000 €`
 
 ---
 
-## 0:06–0:14 · Şafak, kulübe
+## 0:07–0:18 · Şafak, kulübe · *durmuş saat*
 
-**Görüntü:** Mavi-gri şafak. Dar ranzada uyanıyorsun, yastığın yanında Henrik'in katlı notu. *Tık. Tık. Tık.* Pencerenin önünde martı gagasıyla cama vuruyor.
-**Kamera:** Kulübe içi, yüksek 3/4 açı; martıya yakın plan.
-**Ses:** Gaganın cama vuruşları, uzakta dalgalar. Müzik yok.
+**Görüntü:** Mavi-gri şafak. Ranzada uyanıyorsun. Duvardaki mutfak saatine yakın çekim: **3:12'de durmuş.** Masada **iki fincan**; dün akşam sadece birini çıkarmıştın.
+**Kamera:** Kulübe içi, yüksek 3/4 açı; saate ve fincanlara yakın plan.
+**Ses:** Saatin tıkırtısı yok (sessizlik dikkat çeksin), uzakta dalgalar.
 
-> **e02 · ERZÄHLER** [tired] Tag zwei. [short pause] Du hast kaum geschlafen. [short pause] [dry] Und jemand klopft.
+> **e02 · ERZÄHLER** *(yorgun, sonra dikkatli)* Tag zwei. Die Küchenuhr steht. Drei Uhr zwölf.
+> **e03 · ERZÄHLER** *(kuru, ama tedirgin)* Auf dem Tisch: zwei Tassen. Du hast gestern nur eine rausgestellt.
 
----
-
-## 0:14–0:28 · Kep · *mizah: Käpt'n Möwe doğuyor*
-
-**Görüntü:** Pencereyi aralıyorsun. Martı yanından geçip doğruca kapının yanındaki askılığa gidiyor. Orada, Henrik'in fotoğrafındaki **lacivert, altın şeritli kaptan kepi** asılı. Martı kepi gagasıyla kapıyor, kafasına geçiriyor (biraz yamuk), pervaza konup kabarıyor.
-**Kamera:** Yüksek 3/4 açı; kepe yakın plan; duvardaki Henrik fotoğrafından kepli martıya kısa bir rack focus (aynı kep).
-**Ses:** Pencere gıcırtısı, kanat, askılığın tıkırtısı, memnun bir "kek-kek". Kep oturunca arp + glockenspiel ile kanalın dört notalı imzası.
-
-> **e03 · ERZÄHLER** [amused] Kaum ist das Fenster offen, fliegt sie an dir vorbei. [short pause] Direkt zu Henriks alter Kapitänsmütze. [short pause] [dry] Steht ihr besser als ihm.
-> **e04 · ERZÄHLER** [dry] Du nennst sie Käpt'n. [short pause] Sie nennt dich gar nichts.
-
-*(Pencere açılır açılmaz yanından uçup geçiyor. Doğruca Henrik'in eski kaptan kepine. Ona Henrik'ten daha çok yakışıyor. Adını Käpt'n koyuyorsun. O sana hiçbir isim koymuyor.)*
+*(İkinci gün. Mutfak saati durmuş. Üçü on iki geçe. Masada iki fincan. Dün sadece birini çıkarmıştın.)*
 
 ---
 
-## 0:28–0:44 · Regel 2
+## 0:18–0:34 · Kep · *mizah, sonra ürperti*
 
-**Görüntü:** Defter mum ışığında açık. Henrik'in yazısı beliriyor, kenarda merceğin küçük bir çizimi ve minik bir martı. Diyalog kutusu: **HENRIK**.
-**Ses:** Henrik'in sesi, sıcak arp teması.
+**Görüntü:** *Tık. Tık.* Martı gagasıyla cama vuruyor. Pencereyi aralıyorsun; martı yanından geçip kapının yanındaki askılığa gidiyor, Henrik'in **lacivert, altın şeritli kaptan kepini** kapıyor, kafasına geçiriyor (biraz yamuk), pervaza konup kabarıyor. Kep kanalın dört notalı imzasıyla oturuyor.
+Sonra kamera askılığa geri dönüyor: kepin asılı olduğu yerin altında Henrik'in **sarı muşamba yağmurluğu**. Sırılsıklam. Yere damlıyor.
+**Kamera:** Yüksek 3/4 açı; kepli martıya yakın plan; yavaşça askılığa pan, damlalara yakın.
+**Ses:** Cam vuruşu, pencere gıcırtısı, kanat, memnun bir "kek-kek", arp + glockenspiel imzası. Sonra müzik çekiliyor, sadece damlalar.
 
-> **h01 · HENRIK** [warmly] [raspy] Moin. [short pause] Regel zwei: Die Linse wird jeden Morgen geputzt. [short pause] Ein einziger Fingerabdruck… und das Licht reicht nur halb so weit.
-> **h02 · HENRIK** [patiently] Lederlappen. Ein Tropfen Spiritus. Immer im Kreis. [short pause] Und nie mit bloßen Händen ans Glas.
-> **h03 · HENRIK** [chuckles] Und sag der Möwe Guten Morgen. [short pause] Sonst klaut sie.
+> **e04 · ERZÄHLER** *(eğlenmiş)* Kaum ist das Fenster offen, schnappt sich die Möwe Henriks Kapitänsmütze. Steht ihr besser als ihm.
+> **e05 · ERZÄHLER** *(kuru)* Du nennst sie Käpt'n. Sie nennt dich gar nichts.
+> **e06 · ERZÄHLER** *(yavaşlayarak)* Unter der Mütze hängt Henriks Ölzeug. Klatschnass. Gestern war es trocken.
 
-*(Kural iki: Mercek her sabah temizlenir. Tek bir parmak izi… ve ışık sadece yarı yola kadar gider. Deri bez. Bir damla ispirto. Hep daire çizerek. Ve cama asla çıplak elle dokunma. Martıya da günaydın de. Yoksa çalar.)*
-
-**Gag:** Kesme → pervazda kepli Käpt'n, gagasında senin kaşığın.
-
-> **e05 · ERZÄHLER** [sighs] Zu spät.
+*(Pencere açılır açılmaz martı Henrik'in kaptan kepini kapıyor. Ona Henrik'ten daha çok yakışıyor. Adını Käpt'n koyuyorsun. O sana hiçbir isim koymuyor. — Kepin altında Henrik'in yağmurluğu asılı. Sırılsıklam. Dün kuruydu.)*
 
 ---
 
-## 0:44–1:02 · Telsiz · *dış dünya ve ilk tedirginlik*
+## 0:34–0:54 · Regel 2 · *kural „biliyor"*
 
-**Görüntü:** Köşede eski, yeşil bir telsiz. Saat 08:00, günlük bildirim. Mikrofonu alıyorsun, kadran turuncu yanıyor.
-**Kamera:** Kadrana yakın plan, sonra yüzüne.
-**Ses:** Parazit, cızırtı, mikrofon düğmesi. Müzik yok.
+**Görüntü:** Defter mum ışığında açık. Henrik'in yazısı beliriyor, kenarda merceğin küçük bir çizimi. Diyalog kutusu: **HENRIK**. Son satırda el yazısı değişiyor: daha aceleci, daha bastırarak yazılmış.
+**Ses:** Henrik'in sesi, sıcak arp teması. Son cümlede arp susuyor.
 
-> **k01 · KÜSTENFUNK** [calm] Leuchtturm Kaltensand, hier Küstenfunk. Bitte kommen.
-> **e06 · ERZÄHLER** Du meldest dich. Licht: an. Wind: Nordwest. Alles ruhig.
-> **k02 · KÜSTENFUNK** [calm] Verstanden. [short pause] Grüßen Sie Henrik von uns.
+> **h01 · HENRIK** *(sıcak, hırıltılı)* Moin. Regel zwei: Die Linse wird jeden Morgen geputzt. Lederlappen, ein Tropfen Spiritus, immer im Kreis.
+> **h02 · HENRIK** *(sabırlı)* Ein einziger Fingerabdruck… und das Licht reicht nur halb so weit.
+> **h03 · HENRIK** *(alçak, ciddi)* Und wenn du Abdrücke findest, die nicht deine sind… wisch sie weg. Und zähl sie nicht. Zähl lieber die Stufen.
 
-**Görüntü:** Elin düğmenin üzerinde donuyor.
-
-> **e07 · ERZÄHLER** [quietly] [confused] Henrik… ist doch gar nicht mehr hier.
-> **k03 · KÜSTENFUNK** [short pause] Wiederholen Sie?
-
-**Görüntü:** Parazit artıyor, bağlantı kopuyor. Kadranın turuncu ışığı yavaşça sönüyor.
-
-*(Kaltensand Feneri, burası Kıyı Telsizi. Lütfen cevap verin. — Bildirim yapıyorsun. Işık: yanık. Rüzgâr: kuzeybatı. Her şey sakin. — Anlaşıldı. Henrik'e bizden selam söyleyin. — Henrik… artık burada değil ki. — Tekrar eder misiniz?)*
+*(Kural iki: Mercek her sabah temizlenir. Deri bez, bir damla ispirto, hep daire çizerek. Tek bir parmak izi… ve ışık sadece yarı yola kadar gider. — Ve senin olmayan izler bulursan… sil onları. Ve sayma. Basamakları say, daha iyi.)*
 
 ---
 
-## 1:02–1:18 · Fener odası, sabah ışığı · *işin güzelliği*
+## 0:54–1:12 · Fener odası · *güzellik, sonra el izleri*
 
-**Görüntü:** Gökyüzü soluk altın. Güneş merceğin prizmalarında yüzlerce küçük gökkuşağına bölünüyor, duvarlarda dans ediyor. Eldiven giyip deri bezle daireler çizerek siliyorsun; her dairede cam biraz daha parlıyor.
-**Kamera:** Merceğin etrafında yarım tur; prizmalara yakın çekim.
-**Ses:** Bezin camdaki ritmik gıcırtısı, rüzgâr. Müzik: vibrafon ve arp, hafif ve meraklı.
+**Görüntü:** Sabah güneşi merceğin prizmalarında yüzlerce küçük gökkuşağına bölünüyor, duvarlarda dans ediyor (kısa, 5 saniye). Eldivenle daireler çizerek siliyorsun. Son lekeyi silmek için cama hohluyorsun: buğunun içinde **el izleri** beliriyor. Camın **iç** yüzünde, seninkilerden büyük, birkaç tane. Islak; bir tanesinden ince bir su damlası süzülüyor.
+**Gizli detay:** İzler bir an tek tek parlıyor: **beş** tane (dört kayıp bekçi + bir). Anlatıcı saymıyor; dikkatli izleyici sayar.
+**Kamera:** Merceğin etrafında kısa bir yarım tur; sonra buğuya sabit yakın çekim.
+**Ses:** Bezin camdaki ritmik gıcırtısı, vibrafon ve arp. Hohlamada müzik sert kesiliyor.
 
-> **e08 · ERZÄHLER** [curious] [softly] Hunderte kleiner Prismen. [short pause] Jedes biegt das Licht nur ein kleines Stück… [short pause] bis es weit hinaus aufs Meer reicht.
-> **e09 · ERZÄHLER** [warmly] Für einen Moment vergisst du das Funkgerät. [short pause] Zum ersten Mal fühlt sich das hier an wie… deins.
+> **e07 · ERZÄHLER** *(sakin, hayran)* Morgensonne, in hunderten Prismen. Für einen Moment ist es fast schön.
+> **e08 · ERZÄHLER** *(fısıltı)* Dann hauchst du aufs Glas. Handabdrücke. Von innen. Größer als deine. Und sie sind nass.
+> **e09 · ERZÄHLER** *(kuru, kendini kandırarak)* Du zählst nicht. Ganz bestimmt nicht.
 
----
-
-## 1:18–1:28 · Buğu · *ters köşe (hook'a dönüş)*
-
-**Görüntü:** Son bir lekeyi silmek için cama hohluyorsun. Buğu yayılıyor ve içinde, camın **iç yüzüne** parmakla aceleyle yazılmış bir sayı: **132**. Buğu kaybolurken sayı da siliniyor.
-**Kamera:** Sabit yakın çekim (hook'taki çekimin uzun hâli).
-**Ses:** Müzik sert kesiliyor. Sadece nefes ve rüzgâr.
-
-> **e10 · ERZÄHLER** [whispers] Im Hauch auf dem Glas: eine Zahl. [short pause] Von innen geschrieben. [short pause] Mit bloßen Fingern.
+*(Sabah güneşi yüzlerce prizmada. Bir an neredeyse güzel. — Sonra cama hohluyorsun. El izleri. İçeriden. Seninkilerden büyük. Ve ıslaklar. — Saymıyorsun. Kesinlikle saymıyorsun.)*
 
 ---
 
-## 1:28–1:40 · Basamak 132
+## 1:12–1:30 · Telsiz · *ters köşe (hook'un tamamı)*
 
-**Görüntü:** Spiral merdiven, tepeden. Basamakları sayarak iniyorsun; köşede küçük bir sayaç: 1… 2… hızlanarak… 130, 131, 132. Sayaç seni merdivenin dibine getiriyor. Son basamağın tahtası oynuyor. Kaldırıyorsun: altında paslı, yuvarlak bir tütün kutusu.
+**Görüntü:** Saat 08:00. Köşedeki eski yeşil telsiz, kadran turuncu. Mikrofonu alıyorsun. Konuşma ilerledikçe elin düğmenin üstünde donuyor.
+**Kamera:** Kadrana yakın plan, sonra yüzüne yavaş itme.
+**Ses:** Parazit, mikrofon düğmesi. Müzik yok. Son kelimeden sonra uzun bir parazit.
+
+> **e10 · ERZÄHLER** *(olağan)* Acht Uhr. Funkmeldung. Licht an, Wind Nordwest, alles ruhig.
+> **k02 · KÜSTENFUNK** *(sakin)* Verstanden, Kaltensand. Henrik war heute Nacht ja schon dran.
+> **k03 · KÜSTENFUNK** *(sakin, olağan; içeriğin farkında değil)* Er sagte: Der Neue ist da. Er hält sich an die Regeln. Noch.
+> **e11 · ERZÄHLER** *(kısık)* Dann nur noch Rauschen.
+
+*(Saat sekiz. Bildirim. Işık yanık, rüzgâr kuzeybatı, her şey sakin. — Anlaşıldı, Kaltensand. Henrik zaten bu gece aradı. Dedi ki: Yeni gelen burada. Kurallara uyuyor. Şimdilik. — Sonra sadece parazit.)*
+
+---
+
+## 1:30–1:44 · Basamak 132
+
+**Görüntü:** Spiral merdiven, tepeden. Basamakları sayarak iniyorsun; köşede küçük bir sayaç: 1… 2… hızlanarak… 130, 131, **132**. Son basamağın tahtası oynuyor. Kaldırıyorsun: altında paslı, yuvarlak bir tütün kutusu.
 **Kamera:** Tepeden spiral, sonra basamağa dalış.
 **Ses:** Sayaçla senkron, hızlanan ayak sesleri; tahta gıcırtısı; kutunun metal sesi. Alçak yaylılar.
 
-> **e11 · ERZÄHLER** [slowly] Hundertzweiunddreißig Stufen. [short pause] Die letzte ganz unten… [short pause] wackelt.
+> **e12 · ERZÄHLER** *(yavaş)* Du zählst die Stufen. Hundertzweiunddreißig. Die letzte wackelt.
 
 ---
 
-## 1:40–2:00 · CLIFFHANGER
+## 1:44–2:02 · CLIFFHANGER
 
-**Görüntü:** Kutuyu açıyorsun. İçinde bir **polaroid**: **sen**, dün, iskelenin ucunda kırmızı tulumunla tekneye el sallarken. Fotoğraf yukarıdan, fenerin tepesinden çekilmiş. Altında Henrik'in el yazısıyla: **„Tag 1."**
-Yavaşça başını kaldırıyorsun; spiralin ortasından fener odasına. Yukarıda bir an bir gölge kıpırdıyor mu? Kesin değil.
-**Kamera:** Fotoğrafa yavaş itme; sonra merdivenin dibinden yukarıya bakan çekim.
-**Ses:** Neredeyse sessizlik, tek bir alçak vibrafon tonu. Yukarıdan hafif bir gıcırtı.
+**Görüntü:** Kutuyu açıyorsun. İçinde bir **polaroid**: **sen**, bu gece, ranzada uyurken. Fotoğraf pencereden, dışarıdan çekilmiş. Kapı aralığında, karanlıkta, kapüşonlu bir **yağmurluk** içinde biri duruyor; yüzü görünmüyor. Fotoğrafı çeviriyorsun. Arkasında Henrik'in el yazısıyla: **„3:12"**.
+**Gizli detay:** Kapıdaki yağmurluk **koyu yeşil**. Henrik'inki sarı (0:30'da askıda gördük). Fark pixel düzeyinde, sadece dikkatli izleyici görür.
+**Kamera:** Fotoğrafa yavaş itme; kapıdaki figüre; çevirme.
+**Ses:** Neredeyse sessizlik, tek bir alçak vibrafon tonu. Uzakta bir tekne motoru, çok kısa (Jens için gizli ipucu; kimse dikkat etmez).
 
-> **e12 · ERZÄHLER** [nervous] [slowly] Ein Foto von dir. Gestern. [short pause] Von oben, vom Turm. [short pause] Darunter, in Henriks Schrift: Tag eins.
-> **e13 · ERZÄHLER** [whispers] Aber du warst allein auf der Insel.
-> **e14 · ERZÄHLER** [slowly] Bei Sonnenuntergang musst du wieder da hoch. [short pause] Würdest du?
+> **e13 · ERZÄHLER** *(gergin)* Darunter: eine Blechdose. Darin ein Foto. Du. Heute Nacht. Im Schlaf.
+> **e14 · ERZÄHLER** *(fısıltı)* In der Tür steht jemand im Ölzeug. Und hinten drauf, in Henriks Schrift: drei Uhr zwölf.
+> **e15 · ERZÄHLER** *(yavaş, izleyiciye)* Heute Nacht, um drei Uhr zwölf… stellst du dich schlafend? Oder machst du die Augen auf?
 
-*(Senin bir fotoğrafın. Dün. Yukarıdan, fenerden. Altında Henrik'in yazısıyla: Birinci gün. — Ama adada yalnızdın. — Gün batımında yine oraya çıkman gerek. Çıkar mıydın?)*
+*(Altında bir teneke kutu. İçinde bir fotoğraf. Sen. Bu gece. Uyurken. — Kapıda yağmurluklu biri duruyor. Ve arkasında, Henrik'in yazısıyla: üçü on iki geçe. — Bu gece üçü on iki geçe… uyuyor gibi mi yaparsın? Yoksa gözlerini açar mısın?)*
 
 **Ekran:** sayaç `1.000 €` → `2.000 €`: `TAG 2 / 30 · 2.000 €` · martının uzaktan çığlığı.
 **Son kart:** **TAG 3 FOLGT** · küçük yazı: *Schreib's in die Kommentare.*
 
 ---
 
+## İpuçları: izleyicinin okuması ve gerçek
+
+| İpucu | İzleyici ne düşünür | Gerçek (sonra açılır) |
+|---|---|---|
+| Telsiz: Henrik 3:12'de aramış | Henrik gitmemiş, gizlice adada | Arayan **Jens**: yıllardır kıyıya Henrik'in adıyla bildirim yapıyor, kimse adaya bakmaya gelmesin diye. |
+| *„Der Neue ist da… Noch."* | Henrik seni izliyor ve tehdit ediyor | Jens'in kelimeleri. **Gerçek Henrik hiç „der Neue" demez, hep „der Nächste" der** (defter: *„Für den Nächsten"*). Dürüst sözel ipucu. |
+| Saat 3:12'de durmuş | Henrik bir şey yaptı | Jens içeri girerken saate çarptı. 3:12 Jens'in gece teknesinin saati (gelgit). |
+| İki fincan | Henrik gece kulübedeydi | Henrik gerçekten geldi: senin uyandığını görüp kaçtı. Seni uyaracaktı. |
+| Islak sarı yağmurluk | Henrik geceleri dolaşıyor | Henrik gece dışarıda nöbet tuttu, Jens'in teknesini izledi. |
+| Kural *„Zähl sie nicht… Zähl lieber die Stufen"* | Henrik her şeyi önceden biliyor, izler onun | 41 yılda öğrendi. İzler Jens'in adamlarının (deniz suyu, ıslak). Basamaklar Henrik'in sana bıraktığı yol. |
+| Beş el izi | Kayıp bekçiler + sen? Hayalet mi? | Seri boyunca açık kalan bir soru; Tag ~20'de açılır (izler, Jens'in fenerde ışıkla verdiği işaretin elle tutulan yerleri). |
+| Polaroid, kapıdaki yağmurluklu figür | Henrik seni uyurken izledi | Fotoğrafı Henrik pencereden çekti. Kapıdaki **Jens** (koyu yeşil yağmurluk; Henrik'inki sarı). Arkadaki „3:12" bir uyarı: *O saatte uyuma.* |
+
 ## Teknik notlar
 
 | | |
 |---|---|
-| Metin | ~205 kelime (anlatıcı ~145, Henrik ~45, Küstenfunk ~15) → ~2:00 (Tag 1: 287 kelime = 2:50) |
-| Ses satırları | 20 satır: Stefan 14 (`e01–e14`), Cornelius 3 (`h01–h03`), Küstenfunk 3 (`k01–k03`) · her satır 1 versiyon |
-| Kredi | ~1.800 karakter (yönergeler dahil); hesapta 2.099 kalan, yeniden üretme payı neredeyse yok |
+| Metin | ~215 kelime (anlatıcı ~150, Henrik ~50, Küstenfunk ~25) → ~2:00 |
+| Ses satırları | 21 satır: Stefan 15 (`e01–e15`), Cornelius 3 (`h01–h03`), Küstenfunk 3 (`k01–k03`). Hepsi Chatterbox; Küstenfunk için kadın referans klibi gerekiyor. |
 | Küstenfunk | Kadın sesi + telsiz filtresi (band-pass 300–3.000 Hz, hafif distorsiyon, parazit) mix'te |
 | Seri etiketi / sayaç | `DER LEUCHTTURM · TAG 2 / 30` · `1.000 €` → sonda `2.000 €` |
-| Yeni setler | Şafakta kulübe (ranza, pencere, askılık + kep, telsiz köşesi), gündüz fener odası (prizma gökkuşakları), spiral merdivenin dibi |
-| Yeni çizimler | Uyanma, telsiz, eldivenle silme (2 kare), hohlama, eğilip tahtayı kaldırma, yukarı bakma; martı: cama vurma, kep kapma, kepli duruş (`cap`, `capScream` hazır), kaşıklı duruş; polaroid yakın çekimi |
-| Native move | Buğunun içinde beliren yazı; gün ışığının prizmalarda gökkuşağına bölünmesi |
-| Sessizlikler | Şafak başı (sadece vuruş), telsiz (müzik yok), buğu (sert kesme), cliffhanger (neredeyse tam sessizlik) |
-| Tekrar eden motifler | Hook → „… Stunden vorher", Henrik'in „Moin"i, arp teması, martı gag'i, sayaç, izleyiciye soru, „folgt" kartı |
+| Yeni setler | Şafakta kulübe (ranza, pencere, askılık + kep + sarı yağmurluk, mutfak saati, masa + iki fincan, telsiz köşesi), gündüz fener odası (prizma gökkuşakları, buğuda el izleri), spiral merdivenin dibi |
+| Yeni çizimler | Uyanma, telsiz, eldivenle silme (2 kare), hohlama, eğilip tahtayı kaldırma; martı: cama vurma, kep kapma, kepli duruş (`cap`, `capScream` hazır); polaroid (uyuyan sen + kapıda koyu yeşil yağmurluklu figür) |
+| Native move | Buğunun içinde beliren el izleri; gün ışığının prizmalarda gökkuşağına bölünmesi |
+| Sessizlikler | Hook (sadece parazit), durmuş saat (tıkırtı yok), hohlama (sert kesme), telsiz (müzik yok), cliffhanger |
+| Tekrar eden motifler | Hook → „… Stunden vorher", Henrik'in „Moin"i, arp teması, martı gag'i, sayaç, izleyiciye soru, „folgt" kartı. **Yeni motif: 3:12** (her bölümde bir yerde görünür) |
 
 ## Gizem takibi
 
 | Bölüm | İpucu | Soru |
 |---|---|---|
-| Tag 1 | Kâğıt: „Steig an Tag 30 nicht aufs Boot." / „Am Steuer saß niemand." | 30. gün ne olacak? |
-| Tag 2 | Küstenfunk Henrik'in hâlâ adada olduğunu sanıyor · camın içindeki „132" · fenerden çekilmiş polaroid, Henrik'in yazısıyla „Tag 1" | Henrik adada mı? Seni kim izliyor? |
-| Tag 3 (öneri) | Regel 3: Saat mekanizmasını her 4 saatte bir kur. Sabah mekanizma çoktan kurulmuş. | Gece fenere biri mi çıkıyor? |
+| Tag 1 | Kâğıt: „Steig an Tag 30 nicht aufs Boot." / „Am Steuer saß niemand." · Jens bavulunu götürüyor | 30. gün ne olacak? |
+| Tag 2 | Henrik 3:12'de telsizden „aramış" · ıslak yağmurluk · camın içinde ıslak el izleri · polaroid: uyuyan sen, kapıda biri | Henrik adada mı? Henrik seni mi izliyor? |
+| Tag 3 (öneri) | Regel 3: Saat mekanizmasını her 4 saatte bir kur. Gece 3:12'de uyanık kalıyorsun; mekanizma senin gözünün önünde değil, **sen bakmazken** kurulmuş. Seyir defterinde senin el yazına benzeyen bir kayıt. | Gece fenerde kim var? |
