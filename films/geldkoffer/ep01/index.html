@@ -7,8 +7,12 @@ html,body{margin:0;background:#F3F0EA;overflow:hidden}canvas{display:block}
 <body><canvas id="c"></canvas>
 <script src="../lib/figures.js"></script>
 <script>
-const W = innerWidth, H = innerHeight, PIC = 1440;
-const cv = document.getElementById('c'); cv.width = W; cv.height = H;
+// scenes are drawn in a 1080×1440 world. Vertical (1080×1920): picture on top, subtitles and PART label below.
+// Horizontal (1920×1080, ?land or a wide window): picture on the left at 0.75, title, HUD and subtitles on the right.
+const CW = innerWidth, CH = innerHeight, LAND = CW > CH, W = 1080, H = 1920, PIC = 1440;
+const EPN = 1, SERIES = 'THE FREEZER';
+const LK = 1080 / PIC, LX = 110;          // landscape picture scale and left offset (810×1080 frame)
+const cv = document.getElementById('c'); cv.width = CW; cv.height = CH;
 const g = cv.getContext('2d');
 const C = { paper:'#F3F0EA', ink:'#24242C', mute:'#9C978C', tint:'#E2DDD2', card:'#E9E4D8',
   money:'#3E9B5F', moneyD:'#2E7C4A', wall:'#D9D2C4', wallD:'#CBC3B3', floor:'#B9B09F', floorD:'#A99F8C',
@@ -278,18 +282,18 @@ S.choice=(t,s0,s1)=>{
 };
 
 // ---------- HUD ----------
-function hud(t){
+function hud(t,x0=56,y0=64,dx=null){
   const sc=TL.scenes, tOpen=SC.open.t0, tChoice=SC.choice.t0;
   const a=seg(t,tOpen+.2,tOpen+.6); if(a<=0)return;
   g.globalAlpha=a;
   const items=[['CASH','$1,800,000',1],['IN THE BANK','$0',0],['SUSPICION','0%',0]];
-  let x=56;const y=64;
+  let x=x0;const y=y0;
   for(const [lab,val,acc] of items){font(500,18);g.letterSpacing='3px';const wl=g.measureText(lab).width;font(600,38);g.letterSpacing='0px';const wv=g.measureText(val).width;
     const w=Math.max(wl,wv)+36;rr(x,y,w,96,10);g.fillStyle='#2B2B33';g.fill();
     font(500,18);g.letterSpacing='3px';g.fillStyle=C.mute;g.fillText(lab,x+18,y+34);font(600,38);g.letterSpacing='0px';g.fillStyle=acc?'#6CC48C':C.paper;g.fillText(val,x+18,y+78);x+=w+12;}
   // DAYS LEFT chip from "in twelve days"
   const d=seg(t,wt('l18','twelve')-.1,wt('l18','twelve')+.3);
-  if(d>0){g.globalAlpha=a*d;const w=150;rr(W-56-w,y,w,96,10);g.fillStyle=C.money;g.fill();font(500,18);g.letterSpacing='3px';g.fillStyle=C.paper;g.fillText('DAYS LEFT',W-56-w+18,y+34);g.letterSpacing='0px';font(600,38);g.fillText('12',W-56-w+18,y+78);}
+  if(d>0){g.globalAlpha=a*d;const w=150;const dxx=dx??W-56-w, yy=dx!=null?y+116:y;rr(dxx,yy,w,96,10);g.fillStyle=C.money;g.fill();font(500,18);g.letterSpacing='3px';g.fillStyle=C.paper;g.fillText('DAYS LEFT',dxx+18,yy+34);g.letterSpacing='0px';font(600,38);g.fillText('12',dxx+18,yy+78);}
   g.globalAlpha=1;
 }
 // ---------- subtitles ----------
@@ -299,16 +303,39 @@ function subs(t){
   g.globalAlpha=a;g.fillStyle=C.money;g.fillRect(56,1500,6,60);let fs=50;font(600,fs);while(g.measureText(s.text).width>W-140&&fs>36){fs-=2;font(600,fs);}g.fillStyle=C.ink;g.fillText(s.text,84,1548);g.globalAlpha=1;
 }
 
+// series label: "THE FREEZER · PART 1"
+function partLabel(x,y,big){
+  font(600,big?40:34);g.letterSpacing='0px';const p='PART '+EPN, wp=g.measureText(p).width;
+  rr(x,y,wp+40,big?66:58,10);g.fillStyle=C.ink;g.fill();g.fillStyle='#F2B82E';g.fillText(p,x+20,y+(big?46:41));
+  font(500,big?24:22);g.letterSpacing='5px';g.fillStyle=C.mute;g.fillText(SERIES,x+wp+64,y+(big?44:39));g.letterSpacing='0px';
+}
+// wrap a subtitle into at most two lines of width mw
+function wrap(text,mw){const ws=text.split(' ');const out=[];let cur='';for(const w of ws){const n=cur?cur+' '+w:w;if(g.measureText(n).width>mw&&cur){out.push(cur);cur=w;}else cur=n;}if(cur)out.push(cur);return out;}
+function subsLand(t,x,y,mw){
+  const s=TL.subs.find(q=>t>=q.t0&&t<q.t1); if(!s)return;
+  const a=Math.min(seg(t,s.t0,s.t0+.12),1-seg(t,s.t1-.1,s.t1));
+  g.globalAlpha=a;font(600,62);const L=wrap(s.text,mw);g.fillStyle=C.money;g.fillRect(x,y-52,7,L.length*78-14);
+  g.fillStyle=C.ink;L.forEach((l,i)=>g.fillText(l,x+30,y+i*78));g.globalAlpha=1;
+}
 window.render=(t)=>{
-  g.setTransform(1,0,0,1,0,0);g.fillStyle=C.paper;g.fillRect(0,0,W,H);
+  g.setTransform(1,0,0,1,0,0);g.fillStyle=C.paper;g.fillRect(0,0,CW,CH);
   const sc=TL.scenes.find(s=>t>=s.t0&&t<s.t1)||TL.scenes[TL.scenes.length-1];
-  g.save();g.beginPath();g.rect(0,0,W,PIC);g.clip();S[sc.id](t,sc.t0,sc.t1);g.restore();
-  hud(t);subs(t);
+  if(!LAND){
+    g.save();g.beginPath();g.rect(0,0,W,PIC);g.clip();S[sc.id](t,sc.t0,sc.t1);g.restore();
+    hud(t);subs(t);partLabel(56,1650,false);return;
+  }
+  g.save();g.translate(LX,0);g.scale(LK,LK);g.beginPath();g.rect(0,0,W,PIC);g.clip();S[sc.id](t,sc.t0,sc.t1);g.restore();
+  g.strokeStyle=C.ink;g.lineWidth=4;g.strokeRect(LX,-4,W*LK,CH+8);
+  const RX=LX+W*LK+90, RW=CW-RX-90;
+  partLabel(RX,96,true);
+  hud(t,RX,230,RX);
+  subsLand(t,RX,640,RW-30);
 };
 window.TEXTS=(t)=>{
   const out=[];const sc=TL.scenes.find(s=>t>=s.t0&&t<s.t1);if(!sc)return out;
   if(sc.id==='rule'&&t>lt('l12'))out.push({id:'rule1',text:'FOUND CASH',x0:64,y0:340,x1:700,y1:440});
   if(sc.id==='choice'&&t>sc.t0+.6)out.push({id:'q',text:'What would you do?',x0:64,y0:370,x1:700,y1:580});
+  if(LAND)for(const o of out){o.x0=LX+o.x0*LK;o.x1=LX+o.x1*LK;o.y0*=LK;o.y1*=LK;}
   return out;
 };
 (async()=>{
