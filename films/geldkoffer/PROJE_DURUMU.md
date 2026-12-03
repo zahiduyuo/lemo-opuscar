@@ -142,8 +142,19 @@ Yeni sohbette şunu yaz: **"films/geldkoffer/PROJE_DURUMU.md dosyasını oku ve 
 - Yeni araçlar: `ep03/check_wt.py` (index.html'deki tüm `wt()` parçaları words.json'da var mı), `ep03/asr_final.py` (bitmiş videoyu medium.en ile senaryoyla karşılaştırır).
 - Teslim: `ep03/the-freezer-ep03.mp4` (1920×1080, 60 fps, −14 LUFS), `ep03/the-freezer-ep03_vertical.mp4`, `poster.jpg`, `subtitles_en.srt`, `CREDITS`, `build.sh`. Siyah kare 0.
 
-## 4. bölüm için
-- "Shiny Things" (TREATMENT.md): 10.000 $ üstü nakit alan işletmeler IRS Form 8300 doldurur (araba, altın, saat). SUSPICION 35 → 45 %, DAYS LEFT 9. Aynı yöntem: ep03'ü şablon al, ses kontrolü yukarıdaki gibi.
+## 4. bölüm için talimat (yeni sohbet)
+
+Yeni sohbete yazılacak: **"Önce `git fetch origin claude/eloquent-mayer-lue9pg` yapıp bu dalı birleştir. Sonra films/geldkoffer/PROJE_DURUMU.md dosyasını oku ve The Freezer 4. bölümünü yap. 3. bölümdeki gibi hızlı ve canlı olsun, sesleri iyi kontrol et, toplam süre 1 dakika 10 sn olsun. Sonunda TikTok ve YouTube Shorts açıklamalarını da ver."**
+
+- **En güncel dal:** `claude/eloquent-mayer-lue9pg` (1–3. bölüm burada). Yeni oturum kendi dalına `git merge FETCH_HEAD` ile alır. Videolar (mp4, wav) git'te yok; ses `.qvenv` ile yeniden üretilir.
+- Kurulum ve "Başlarken" adımları 3. bölüm talimatındaki gibi; şablon olarak **`ep03/`** kopyalanır (`ep03`→`ep04`, PART 3→4, `EPN = 4`, `check_wt.py`, `asr_final.py` dahil).
+- **Bölüm 4: "Shiny Things".** DAYS LEFT 9 (açılışta 10→9) · SUSPICION 35 % → 45 % · başlangıç HUD: CASH $1,752,500 · IN THE BANK $47,500.
+  - Kural: 10.000 $'ın üstünde nakit alan işletmeler (araba galerisi, kuyumcu, saatçi…) 15 gün içinde IRS **Form 8300** doldurur, alıcının adı ve kimliğiyle. Satıcıyı bölmeye ikna etmek de işe yaramaz: birbiriyle bağlantılı ödemeler toplanır (12 ay içinde), ve bu da structuring sayılır.
+  - Bağlantı: 3. bölümde bankaya yatırmak riskli oldu → "o zaman parayı bankaya hiç sokmadan harca" fikri. Galerici (`haendler` rolü) nakit görünce gülümsüyor ve bir form çıkarıyor. Açılış: kısa "Previously" (structuring, SAR, CASE #0047).
+  - Marka adı yok (araba, saat markası söylenmez). Yeşil sadece para.
+- **Süre tam 70,0 sn:** önce `tools/timeline.py` ile süreyi gör, sonra `tail`/`post`/`pre` ile tam 70'e ayarla (3. bölümde: pre 0,12, head 0,15).
+- Ses kontrolü ve tempo kuralları 3. bölüm talimatındaki gibi. Efektleri kelimelerin üstüne koyma (ep03'te silme efekti "Steve"i örtmüştü).
+- Bitince `ep04/ACIKLAMA.md` (aşağıdaki kurala göre) ve `PROJE_DURUMU.md` güncellemesi; 5. bölüm ("The Laundromat") için talimat bırak.
 
 ## Açıklama metinleri (kullanıcı kararı, 3. bölümden sonra)
 - **Her bölümle birlikte** TikTok ve YouTube Shorts açıklama metni de teslim edilir: `<ep>/ACIKLAMA.md` (TikTok açıklaması; Shorts başlığı ≤ 100 karakter ve açıklaması **en fazla 100 karakter**, hashtagler dahil (kullanıcı kararı, her bölümde böyle; "Not legal advice" sığmazsa kanal açıklamasında zaten var)). İngilizce, kanal dili. Kalıp: bölüm adı + kanca, "Real rule" cümlesi, bölüm sonu sorusu, önceki/sonraki bölüm, "Not legal advice", hashtagler (#thefreezer #partN … , Shorts'ta #shorts). Marka adı yok. Metni sohbete de yapıştırılabilir hâlde yaz.
