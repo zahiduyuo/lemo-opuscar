@@ -131,3 +131,16 @@ Yeni sohbette şunu yaz: **"films/geldkoffer/PROJE_DURUMU.md dosyasını oku ve 
 - Vurucu son kelimeli sahneye `"post": 0.3` ver ki kesme kelimeyi kesmesin.
 - Bir test kopyasında sahte `words.json` ile kareleri önceden render etmek (`node core/render/still.mjs`) yerleşim hatalarını sesi beklemeden yakalıyor.
 - Render: `sh ep03/build.sh` (~2 dk görüntü + mix + mux + dikey + srt). Poster: `ffmpeg -ss <t> -i ep03/the-freezer-ep03.mp4 -frames:v 1 -q:v 2 ep03/poster.jpg`.
+
+## 3. bölümün durumu: TAMAM ("Small Deposits", tam 70,0 sn)
+
+- Metin 158 kelime, 9 sahne (`BOLUM_3_INCELEME.md`, İngilizce + Türkçe): recap → habit (MON/TUE/WED şubeler) → steve (gözlük + şapka, "Hi, Steve!") → genius ($47,500, 0 rapor) → rule (STRUCTURING = FEDERAL CRIME, 31 U.S.C. § 5324, "even with clean money") → sar (CUSTOMER NOTES → SUSPICIOUS ACTIVITY REPORT, FILED, CAN'T TELL YOU) → look (iki memur bakışıyor, CUSTOMER → CASE #0047) → folder (SUSPICION 35 %, dosya açılıyor) → choice (KEEP GOING / STOP NOW, NEXT · PART 4: SHINY THINGS).
+- HUD sonu: CASH $1,752,500 · IN THE BANK $47,500 · SUSPICION 35 % · DAYS LEFT 10.
+- **Süre:** kullanıcı tam 1:10 istedi. `scenes.json`: `pre` 0,12, `head` 0,15, `tail` 1,23, post değerleri kısaltıldı → 70,0 sn.
+- **Ses:** tohum 0 hepsi; recap, sar, folder tohum 1 (recap'te 0,9 sn duraklama ve yavaş okuma, sar'da başta fazladan "Right?" vardı). Adaylar `ep03/takes_s0..2/`.
+- **Ses kontrolü:** split.py (small.en) tüm satırlar sim ≥ 0,96 (l11 0,85 = yalnızca "35%" yazımı). Bitmiş video medium.en: 0,949; farklar sayı yazımı + "rule → role" (o bölüm tek başına dinletilince "rule", yani bağlam hatası). İlk miksde "Steve" kelimesi silme efektinin altında kalıyordu: efekt kelimeden sonraya alındı. Müzik sesin 13,5 dB altında (ep02: 12), "rule" sahnesinde vibrafon yok.
+- Yeni araçlar: `ep03/check_wt.py` (index.html'deki tüm `wt()` parçaları words.json'da var mı), `ep03/asr_final.py` (bitmiş videoyu medium.en ile senaryoyla karşılaştırır).
+- Teslim: `ep03/the-freezer-ep03.mp4` (1920×1080, 60 fps, −14 LUFS), `ep03/the-freezer-ep03_vertical.mp4`, `poster.jpg`, `subtitles_en.srt`, `CREDITS`, `build.sh`. Siyah kare 0.
+
+## 4. bölüm için
+- "Shiny Things" (TREATMENT.md): 10.000 $ üstü nakit alan işletmeler IRS Form 8300 doldurur (araba, altın, saat). SUSPICION 35 → 45 %, DAYS LEFT 9. Aynı yöntem: ep03'ü şablon al, ses kontrolü yukarıdaki gibi.
