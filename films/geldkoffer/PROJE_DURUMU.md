@@ -93,11 +93,41 @@ Not: torch 2.15 ile torchaudio uyumsuz, 2.9.1 çifti çalışıyor. 1.7B modeli 
 
 ## 3. bölüm için talimat (yeni sohbet)
 
+Kullanıcı 2. bölümü beğendi ("böyle çok iyi"). **3. bölüm aynı tempo ve aynı yöntemle yapılacak.**
+
 Yeni sohbette şunu yaz: **"films/geldkoffer/PROJE_DURUMU.md dosyasını oku ve The Freezer 3. bölümünü yap."**
 
-- Dal: `claude/cool-galileo-88kwrm` (2. bölüm burada). `films/` gitignore'da, yeni dosyaları `git add -f` ile ekle.
-- Kurulum yukarıda; müzik için `setup.sh deps music` ve `sh tools/fetch.sh instruments vcsl`.
-- **Şablon: `ep02/`** (ep01 değil): `index.html`, `scenes.json` (instruct + pre), `mix.py`, `build.sh`. Tempo kuralı: ~150 kelime, ~70 sn, kısa cümle, her sahnede bir espri.
-- **Bölüm 3: "Small Deposits"**: DAYS LEFT 10, SUSPICION 10 % → 35 %. Kural: raporu atlatmak için parayı bölmek ("structuring") başlı başına federal suçtur; banka şüpheli işlem raporu (SAR) gönderir ve müşteriye söylemez. 2. bölümün sonundaki "dâhice" fikir burada çöküyor (memurun yazdığı not = SAR).
-- Ses: her sahneyi üret, `tools/split.py` + Whisper ile kontrol et; gülme/kısık/bozuk sahneyi başka tohumla yeniden üret, adayları karşılaştır.
-- Önce kullanıcıya `BOLUM_3_INCELEME.md` gönder (İngilizce metin ve Türkçesi).
+### Başlarken
+- Dal: `git fetch origin claude/cool-galileo-88kwrm && git checkout claude/cool-galileo-88kwrm` (ya da yeni oturumun dalına `git merge origin/claude/cool-galileo-88kwrm`). Proje `films/geldkoffer/`. `films/` gitignore'da: yeni dosyaları `git add -f` ile ekle; mp4, wav, `scene_takes/`, `takes_s*/`, `out/` git'e girmez.
+- Kurulum (~10 dk, arka planda başlat, beklerken senaryoyu yaz):
+  - kütüphane kökünden `sh plugin/skills/lemo-opuscar/scripts/setup.sh deps voice music` ve `sh tools/fetch.sh instruments vcsl`
+  - `films/geldkoffer/` içinde `.qvenv` (yukarıdaki "Kurulum" bölümü; torch 2.9.1 + qwen-tts, model ~4,3 GB)
+- `ep02/` klasörünü `ep03/` olarak şablon al: `index.html`, `scenes.json`, `lines.json`, `mix.py`, `build.sh`, `CREDITS` (build.sh ve to_vertical'da `ep02`→`ep03`, PART 2→3; index.html'de `EPN`).
+
+### Bölüm 3: "Small Deposits"
+- DAYS LEFT 10 · SUSPICION 10 % → 35 % · Başlangıç HUD: CASH $1,790,500 · IN THE BANK $9,500.
+- Kural: raporu atlatmak için yatırımları 10.000 $'ın altına bölmek ("structuring", 31 U.S.C. § 5324) **başlı başına federal suçtur**, para temiz olsa bile. Banka şüpheli işlem raporu (Suspicious Activity Report, SAR) gönderir ve müşteriye **söyleyemez**.
+- Bağlantı: 2. bölümün sonundaki "dâhice" fikir çöküyor; 2. bölümde memurun yazdığı uzun not aslında bir SAR'dı. Açılış: kısa "Previously" (0:00–0:07) ve DAYS LEFT 11→10.
+- Akış önerisi: birkaç gün farklı şubelerde 9.500 $ yatırıyorsun (hızlı montaj, takvim, şubeler) → kendini dâhi sanıyorsun → kural kartı: STRUCTURING = FEDERAL CRIME → SAR kartı, "the bank can't tell you" → memurlar arası bakışma esprisi → bölüm sonu soru.
+- Gerçek kişi, banka, şirket ya da marka adı yok. Yeşil sadece para.
+
+### Tempo kuralları (kullanıcı onaylı, 2. bölüm)
+- **~150 kelime, ~65–70 sn**, 9–10 kısa sahne (4–8 sn), kısa cümleler, her sahnede bir espri.
+- `scenes.json`: `"instruct"` (enerjik okuma talimatı, ep02'den aynen al), `"pre": 0.18`, `"head": 0.25`, `"tail": 2.4`. Ses hızlandırılmaz.
+- Görüntü: anahtar kelimede `punch()`, sahne girişinde `settle()`, damgalarda `SHAKE`. HUD 1,2× büyük. Önemli şeyler kadrajın ortasında; altyazı kutusu altta.
+- Müzik 116 BPM (ep02/mix.py).
+- Önce `BOLUM_3_INCELEME.md` yaz (İngilizce metin + Türkçesi, sahne tablosu); kullanıcı doğrudan "yap" derse bekletmeden üret.
+
+### Ses kontrolü (kullanıcı özellikle istedi: "sesleri iyi kontrol et")
+1. `.qvenv/bin/python tools/qscene.py ep03` → sonra `LIB=$PWD/../.. ../../.venv/bin/python tools/split.py ep03` ve `../../.venv/bin/python tools/vcheck.py ep03`.
+2. Bak: `sim` < 0,9 (sayı yazımı farkı hariç), garip kelimeler ("Hmm", "heh heh", yanlış kelime), wps < 2 ya da > 3,8, 0,7 sn'den uzun iç duraklama, kısık satır (rms < −28 dB).
+3. Şüpheli sahneyi önce `takes_s0/` klasörüne yedekle, sonra 2–3 tohumla yeniden üret (`tools/qscene.py ep03 <sahne,sahne> <tohum>`, her seferinde `takes_s<tohum>/` içine kopyala), `tools/cand.py ep03 <sahneler>` ile karşılaştır, en iyisini `scene_takes/`a koyup `split.py` çalıştır.
+4. Vurgu kelimesi satır sonundaysa (ör. "Genius.") süresi ve seviyesi ayrıca ölç: 0,15 sn'den kısa ya da −28 dB'den kısıksa yeniden üret.
+5. Render sonrası bitmiş videoyu **medium.en** ile baştan sona Whisper'dan geçir (small.en, müzik altında birkaç kelimeyi kaçırıyor; kesin karar medium ile).
+
+### 2. bölümde öğrenilenler
+- Whisper sayıları rakamla yazar: `wt()` işaretlerinde `'fifty'` değil `'50'`, `'eleven'` değil `'11'`. Render öncesi tüm `wt('lNN','...')` parçalarının `voice/words.json` içinde bulunduğunu kontrol et.
+- Efekti kelimenin üstüne koyma: konuşulan bir kelimeyle aynı ana denk gelen pop/whoosh/thump o kelimeyi örtüyor. Kelime sonrasına koy (`wt(id, frag, 'e') + .1`). Sahne geçiş whoosh'u ep02'de kısık (.16) ve kesmeden sonra.
+- Vurucu son kelimeli sahneye `"post": 0.3` ver ki kesme kelimeyi kesmesin.
+- Bir test kopyasında sahte `words.json` ile kareleri önceden render etmek (`node core/render/still.mjs`) yerleşim hatalarını sesi beklemeden yakalıyor.
+- Render: `sh ep03/build.sh` (~2 dk görüntü + mix + mux + dikey + srt). Poster: `ffmpeg -ss <t> -i ep03/the-freezer-ep03.mp4 -frames:v 1 -q:v 2 ep03/poster.jpg`.
