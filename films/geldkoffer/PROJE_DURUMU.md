@@ -4,7 +4,7 @@ Bu dosya projenin özeti. Yeni bir sohbette devam edilecekse önce bu dosya okun
 
 ## Kararlar (kullanıcı onayladı)
 
-- **Kanal:** "Yellow Beanie Stories" (@yellowbeaniestories). Her hikâye ~10 bölüm, sonra yeni hikâye; "The Freezer" ilk hikâye (kanal adı değil).
+- **Kanal:** "Yellow Beanie Stories" (@yellowbeanie.stories). Her hikâye ~10 bölüm, sonra yeni hikâye; "The Freezer" ilk hikâye (kanal adı değil).
 
 - **Seri:** "The Freezer", 10 bölüm, her biri yaklaşık 80 sn. Dikey 1080×1920, 60 fps.
 - **Dil:** İngilizce seslendirme ve İngilizce altyazı. Almanca, Qwen'de aksanlı çıktığı için bırakıldı.
@@ -35,7 +35,7 @@ Bu dosya projenin özeti. Yeni bir sohbette devam edilecekse önce bu dosya okun
 | `sample/` | Stil örnek sahnesi (`ornek_sahne.jpg`). Para henüz kırmızı, yeşile çevrilecek |
 | `tools/qvoice.py`, `tools/pick.py` | Ses üretimi ve kontrolü |
 | `fonts/Jost.ttf` | Yazı tipi (OFL) |
-| `channel/` | Kanal: **Yellow Beanie Stories**, @yellowbeaniestories (`CHANNEL.md`). Profil fotoğrafı `channel/avatar.jpg` (lacivert zemin, sarı bereli kahraman), alternatif `channel/avatar_wall.jpg`. Kapak `channel/banner_2560x1440.jpg`, profil metinleri `channel/PROFIL.md` |
+| `channel/` | Kanal: **Yellow Beanie Stories**, @yellowbeanie.stories (`CHANNEL.md`). Profil fotoğrafı `channel/avatar.jpg` (lacivert zemin, sarı bereli kahraman), alternatif `channel/avatar_wall.jpg`. Kapak `channel/banner_2560x1440.jpg`, profil metinleri `channel/PROFIL.md` |
 | `freezer_cover.jpg`, `avatar/` | "The Freezer" hikâye görseli (dondurucu ve yeşil para), daire kırpmaya uygun; oynatma listesi kapağı / 1. bölüm küçük resmi için |
 
 ## Kurulum (yeni oturumda)

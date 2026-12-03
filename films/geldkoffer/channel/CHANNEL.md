@@ -1,6 +1,6 @@
 # Kanal
 
-Ad: **Yellow Beanie Stories**, tutamak **@yellowbeaniestories** (kullanıcı seçti, 2026-12-03). Kanal tek bir hikâyeye bağlı değil: her hikâye ~10 bölüm, sonra yeni hikâye. İlk hikâye: "The Freezer".
+Ad: **Yellow Beanie Stories**, tutamak **@yellowbeanie.stories** (kullanıcı seçti, 2026-12-03). Kanal tek bir hikâyeye bağlı değil: her hikâye ~10 bölüm, sonra yeni hikâye. İlk hikâye: "The Freezer".
 Format: "sen" anlatımı, gerçek bir kural, her sahnede kuru bir espri. Kahraman her hikâyede aynı: sarı bere, sarı atkı.
 
 - Profil fotoğrafı: `avatar.jpg` (1080×1080, lacivert zemin). Alternatif: `avatar_wall.jpg` (duvar zemini). Çizim: `index.html` (`?bg=night|wall`).
