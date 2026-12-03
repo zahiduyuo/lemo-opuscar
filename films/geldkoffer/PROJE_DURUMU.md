@@ -146,5 +146,5 @@ Yeni sohbette şunu yaz: **"films/geldkoffer/PROJE_DURUMU.md dosyasını oku ve 
 - "Shiny Things" (TREATMENT.md): 10.000 $ üstü nakit alan işletmeler IRS Form 8300 doldurur (araba, altın, saat). SUSPICION 35 → 45 %, DAYS LEFT 9. Aynı yöntem: ep03'ü şablon al, ses kontrolü yukarıdaki gibi.
 
 ## Açıklama metinleri (kullanıcı kararı, 3. bölümden sonra)
-- **Her bölümle birlikte** TikTok ve YouTube Shorts açıklama metni de teslim edilir: `<ep>/ACIKLAMA.md` (TikTok açıklaması; Shorts başlığı ≤ 100 karakter ve açıklaması). İngilizce, kanal dili. Kalıp: bölüm adı + kanca, "Real rule" cümlesi, bölüm sonu sorusu, önceki/sonraki bölüm, "Not legal advice", hashtagler (#thefreezer #partN … , Shorts'ta #shorts). Marka adı yok. Metni sohbete de yapıştırılabilir hâlde yaz.
+- **Her bölümle birlikte** TikTok ve YouTube Shorts açıklama metni de teslim edilir: `<ep>/ACIKLAMA.md` (TikTok açıklaması; Shorts başlığı ≤ 100 karakter ve açıklaması **en fazla 150 karakter**, hashtagler dahil). İngilizce, kanal dili. Kalıp: bölüm adı + kanca, "Real rule" cümlesi, bölüm sonu sorusu, önceki/sonraki bölüm, "Not legal advice", hashtagler (#thefreezer #partN … , Shorts'ta #shorts). Marka adı yok. Metni sohbete de yapıştırılabilir hâlde yaz.
 - Hazır: `ep02/ACIKLAMA.md`, `ep03/ACIKLAMA.md`.

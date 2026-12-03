@@ -19,19 +19,7 @@ Keep depositing, or stop right now? 👇
 $9,500 at a Time. Genius? No. A Federal Crime. | The Freezer Part 3
 ```
 
-**Açıklama:**
+**Açıklama (en fazla 150 karakter):**
 ```
-Part 3 of 10: Small Deposits.
-You keep every deposit just under $10,000 so the bank never files a report. Monday, Tuesday, Wednesday... and by Thursday the teller calls you Steve.
-
-The real rule: breaking up cash deposits to avoid the $10,000 report is "structuring" (31 U.S.C. § 5324). It's a federal crime on its own, even when the money is legal. Banks file Suspicious Activity Reports (SARs), and they are not allowed to tell you.
-
-Keep depositing, or stop right now? Tell me in the comments.
-
-▶ Previous: Part 2, The Bank
-▶ Next: Part 4, Shiny Things
-
-Not legal advice. US rules, simplified; they can change.
-
-#shorts #thefreezer #storytime #money #cash #bank #structuring #animation #whatwouldyoudo
+Splitting cash to dodge the $10,000 report is a federal crime, even with clean money. Part 3/10. Not legal advice. #shorts #thefreezer #money
 ```

@@ -19,19 +19,7 @@ Would you split it up? 👇
 You Deposit $50,000 Cash. The Bank Smiles. | The Freezer Part 2
 ```
 
-**Açıklama:**
+**Açıklama (en fazla 150 karakter):**
 ```
-Part 2 of 10: The Bank.
-You found $1.8 million in a freezer. Plan A: put a little in the bank. Just a test.
-
-The real rule: cash deposits over $10,000 trigger a Currency Transaction Report (CTR). The bank files it automatically. It isn't illegal, it's just a record, with your name on it.
-
-Would you split it up? Tell me in the comments.
-
-▶ Previous: Part 1
-▶ Next: Part 3, Small Deposits
-
-Not legal advice. US rules, simplified; they can change.
-
-#shorts #thefreezer #storytime #money #cash #bank #animation #whatwouldyoudo
+Over $10,000 in cash? The bank files a report. Automatically. Would you split it up? Part 2/10. Not legal advice. #shorts #thefreezer #money
 ```
