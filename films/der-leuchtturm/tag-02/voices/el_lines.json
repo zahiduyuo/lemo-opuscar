@@ -1,0 +1,170 @@
+[
+ {
+  "id": "e01",
+  "who": "ERZÄHLER",
+  "prompt": "[whispers] Henrik ist seit gestern weg. Einundvierzig Jahre war er hier. Und heute Nacht… hat er gefunkt.",
+  "text": "Henrik ist seit gestern weg. Einundvierzig Jahre war er hier. Und heute Nacht… hat er gefunkt.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e02",
+  "who": "ERZÄHLER",
+  "prompt": "[tired] Tag zwei. Die Küchenuhr steht. Drei Uhr zwölf.",
+  "text": "Tag zwei. Die Küchenuhr steht. Drei Uhr zwölf.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e03",
+  "who": "ERZÄHLER",
+  "prompt": "[uneasy] Auf dem Tisch: zwei Tassen. Du hast gestern nur eine rausgestellt.",
+  "text": "Auf dem Tisch: zwei Tassen. Du hast gestern nur eine rausgestellt.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e04",
+  "who": "ERZÄHLER",
+  "prompt": "[amused] Kaum ist das Fenster offen, schnappt sich die Möwe Henriks Kapitänsmütze. Steht ihr besser als ihm.",
+  "text": "Kaum ist das Fenster offen, schnappt sich die Möwe Henriks Kapitänsmütze. Steht ihr besser als ihm.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e05",
+  "who": "ERZÄHLER",
+  "prompt": "[dry] Du nennst sie Käpt'n. Sie nennt dich gar nichts.",
+  "text": "Du nennst sie Käpt'n. Sie nennt dich gar nichts.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e06",
+  "who": "ERZÄHLER",
+  "prompt": "[uneasy] Unter der Mütze hängt Henriks Ölzeug. Klatschnass. Gestern war es trocken.",
+  "text": "Unter der Mütze hängt Henriks Ölzeug. Klatschnass. Gestern war es trocken.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "h01",
+  "who": "HENRIK",
+  "prompt": "[warmly] Moin. Regel zwei: Die Linse wird jeden Morgen geputzt. Lederlappen, ein Tropfen Spiritus, immer im Kreis.",
+  "text": "Moin. Regel zwei: Die Linse wird jeden Morgen geputzt. Lederlappen, ein Tropfen Spiritus, immer im Kreis.",
+  "voice": "Cornelius 2baru8J0e15nxuG3bzXy",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "h02",
+  "who": "HENRIK",
+  "prompt": "[serious] Ein einziger Fingerabdruck… und das Licht reicht nur halb so weit.",
+  "text": "Ein einziger Fingerabdruck… und das Licht reicht nur halb so weit.",
+  "voice": "Cornelius 2baru8J0e15nxuG3bzXy",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "h03",
+  "who": "HENRIK",
+  "prompt": "[quietly] Und wenn du Abdrücke findest, die nicht deine sind… wisch sie weg. Und zähl sie nicht. Zähl lieber die Stufen.",
+  "text": "Und wenn du Abdrücke findest, die nicht deine sind… wisch sie weg. Und zähl sie nicht. Zähl lieber die Stufen.",
+  "voice": "Cornelius 2baru8J0e15nxuG3bzXy",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e07",
+  "who": "ERZÄHLER",
+  "prompt": "[softly] Morgensonne, in hunderten Prismen. Für einen Moment ist es fast schön.",
+  "text": "Morgensonne, in hunderten Prismen. Für einen Moment ist es fast schön.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e08",
+  "who": "ERZÄHLER",
+  "prompt": "[tense] Dann hauchst du aufs Glas. Handabdrücke. Von innen. Größer als deine. Und sie sind nass.",
+  "text": "Dann hauchst du aufs Glas. Handabdrücke. Von innen. Größer als deine. Und sie sind nass.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e09",
+  "who": "ERZÄHLER",
+  "prompt": "[whispers] Du zählst nicht. Ganz bestimmt nicht.",
+  "text": "Du zählst nicht. Ganz bestimmt nicht.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e10",
+  "who": "ERZÄHLER",
+  "prompt": "[calm] Acht Uhr. Funkmeldung. Licht an, Wind Nordwest, alles ruhig.",
+  "text": "Acht Uhr. Funkmeldung. Licht an, Wind Nordwest, alles ruhig.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e11",
+  "who": "ERZÄHLER",
+  "prompt": "[quietly] Dann nur noch Rauschen.",
+  "text": "Dann nur noch Rauschen.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e12",
+  "who": "ERZÄHLER",
+  "prompt": "[calm] Du zählst die Stufen. Hundertzweiunddreißig. Die letzte wackelt.",
+  "text": "Du zählst die Stufen. Hundertzweiunddreißig. Die letzte wackelt.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e13",
+  "who": "ERZÄHLER",
+  "prompt": "[tense] Darunter: eine Blechdose. Darin ein Foto. Du. Heute Nacht. Im Schlaf.",
+  "text": "Darunter: eine Blechdose. Darin ein Foto. Du. Heute Nacht. Im Schlaf.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e14",
+  "who": "ERZÄHLER",
+  "prompt": "[low] In der Tür steht jemand im Ölzeug. Und hinten drauf, in Henriks Schrift: drei Uhr zwölf.",
+  "text": "In der Tür steht jemand im Ölzeug. Und hinten drauf, in Henriks Schrift: drei Uhr zwölf.",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "e15",
+  "who": "ERZÄHLER",
+  "prompt": "[intense] Heute Nacht, um drei Uhr zwölf… stellst du dich schlafend? Oder machst du die Augen auf?",
+  "text": "Heute Nacht, um drei Uhr zwölf… stellst du dich schlafend? Oder machst du die Augen auf?",
+  "voice": "Stefan vDwyDGr1eD8s7GL6PX9i",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "k01",
+  "who": "KÜSTENFUNK",
+  "prompt": "[calm] …und Henrik hat sich heute Nacht gemeldet. Um drei Uhr zwölf.",
+  "text": "…und Henrik hat sich heute Nacht gemeldet. Um drei Uhr zwölf.",
+  "voice": "Melissa paJLeKT4SGdqKEMFGc6U",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "k02",
+  "who": "KÜSTENFUNK",
+  "prompt": "[casual] Verstanden, Kaltensand. Henrik war heute Nacht ja schon dran.",
+  "text": "Verstanden, Kaltensand. Henrik war heute Nacht ja schon dran.",
+  "voice": "Melissa paJLeKT4SGdqKEMFGc6U",
+  "model": "eleven_v4"
+ },
+ {
+  "id": "k03",
+  "who": "KÜSTENFUNK",
+  "prompt": "[calm] Er sagte: Der Neue ist da. Er hält sich an die Regeln. Noch.",
+  "text": "Er sagte: Der Neue ist da. Er hält sich an die Regeln. Noch.",
+  "voice": "Melissa paJLeKT4SGdqKEMFGc6U",
+  "model": "eleven_v4"
+ }
+]
