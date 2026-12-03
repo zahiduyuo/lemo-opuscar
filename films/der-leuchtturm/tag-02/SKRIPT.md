@@ -47,7 +47,7 @@ Satır kodları (`e01`…) ses dosyalarının adlarıdır. Parantez içindeki T�
 ## 0:18–0:34 · Kep · *mizah, sonra ürperti*
 
 **Görüntü:** *Tık. Tık.* Martı gagasıyla cama vuruyor. Pencereyi aralıyorsun; martı yanından geçip kapının yanındaki askılığa gidiyor, Henrik'in **lacivert, altın şeritli kaptan kepini** kapıyor, kafasına geçiriyor (biraz yamuk), pervaza konup kabarıyor. Kep kanalın dört notalı imzasıyla oturuyor.
-Sonra kamera askılığa geri dönüyor: kepin asılı olduğu yerin altında Henrik'in **sarı muşamba yağmurluğu**. Sırılsıklam. Yere damlıyor.
+Sonra kamera askılığa geri dönüyor: kepin asılı olduğu yerin altında Henrik'in **koyu yeşil muşamba yağmurluğu**. Sırılsıklam. Yere damlıyor.
 **Kamera:** Yüksek 3/4 açı; kepli martıya yakın plan; yavaşça askılığa pan, damlalara yakın.
 **Ses:** Cam vuruşu, pencere gıcırtısı, kanat, memnun bir "kek-kek", arp + glockenspiel imzası. Sonra müzik çekiliyor, sadece damlalar.
 
@@ -115,7 +115,7 @@ Sonra kamera askılığa geri dönüyor: kepin asılı olduğu yerin altında He
 ## 1:44–2:02 · CLIFFHANGER
 
 **Görüntü:** Kutuyu açıyorsun. İçinde bir **polaroid**: **sen**, bu gece, ranzada uyurken. Fotoğraf pencereden, dışarıdan çekilmiş. Kapı aralığında, karanlıkta, kapüşonlu bir **yağmurluk** içinde biri duruyor; yüzü görünmüyor. Fotoğrafı çeviriyorsun. Arkasında Henrik'in el yazısıyla: **„3:12"**.
-**Gizli detay:** Kapıdaki yağmurluk **koyu yeşil**. Henrik'inki sarı (0:30'da askıda gördük). Fark pixel düzeyinde, sadece dikkatli izleyici görür.
+**Gizli detay:** Kapıdaki yağmurluk **sarı**, tıpkı Tag 1'de Jens'in giydiği gibi. Henrik'inki koyu yeşil (0:30'da askıda gördük). Fark pixel düzeyinde, sadece dikkatli izleyici görür.
 **Kamera:** Fotoğrafa yavaş itme; kapıdaki figüre; çevirme.
 **Ses:** Neredeyse sessizlik, tek bir alçak vibrafon tonu. Uzakta bir tekne motoru, çok kısa (Jens için gizli ipucu; kimse dikkat etmez).
 
@@ -138,10 +138,10 @@ Sonra kamera askılığa geri dönüyor: kepin asılı olduğu yerin altında He
 | *„Der Neue ist da… Noch."* | Henrik seni izliyor ve tehdit ediyor | Jens'in kelimeleri. **Gerçek Henrik hiç „der Neue" demez, hep „der Nächste" der** (defter: *„Für den Nächsten"*). Dürüst sözel ipucu. |
 | Saat 3:12'de durmuş | Henrik bir şey yaptı | Jens içeri girerken saate çarptı. 3:12 Jens'in gece teknesinin saati (gelgit). |
 | İki fincan | Henrik gece kulübedeydi | Henrik gerçekten geldi: senin uyandığını görüp kaçtı. Seni uyaracaktı. |
-| Islak sarı yağmurluk | Henrik geceleri dolaşıyor | Henrik gece dışarıda nöbet tuttu, Jens'in teknesini izledi. |
+| Islak yeşil yağmurluk | Henrik geceleri dolaşıyor | Henrik gece dışarıda nöbet tuttu, Jens'in teknesini izledi. |
 | Kural *„Zähl sie nicht… Zähl lieber die Stufen"* | Henrik her şeyi önceden biliyor, izler onun | 41 yılda öğrendi. İzler Jens'in adamlarının (deniz suyu, ıslak). Basamaklar Henrik'in sana bıraktığı yol. |
 | Beş el izi | Kayıp bekçiler + sen? Hayalet mi? | Seri boyunca açık kalan bir soru; Tag ~20'de açılır (izler, Jens'in fenerde ışıkla verdiği işaretin elle tutulan yerleri). |
-| Polaroid, kapıdaki yağmurluklu figür | Henrik seni uyurken izledi | Fotoğrafı Henrik pencereden çekti. Kapıdaki **Jens** (koyu yeşil yağmurluk; Henrik'inki sarı). Arkadaki „3:12" bir uyarı: *O saatte uyuma.* |
+| Polaroid, kapıdaki yağmurluklu figür | Henrik seni uyurken izledi | Fotoğrafı Henrik pencereden çekti. Kapıdaki **Jens** (sarı yağmurluk, Tag 1'deki gibi; Henrik'inki koyu yeşil). Arkadaki „3:12" bir uyarı: *O saatte uyuma.* |
 
 ## Teknik notlar
 
@@ -151,8 +151,8 @@ Sonra kamera askılığa geri dönüyor: kepin asılı olduğu yerin altında He
 | Ses satırları | 21 satır: Stefan 15 (`e01–e15`), Cornelius 3 (`h01–h03`), Küstenfunk 3 (`k01–k03`). Hepsi Chatterbox; Küstenfunk için kadın referans klibi gerekiyor. |
 | Küstenfunk | Kadın sesi + telsiz filtresi (band-pass 300–3.000 Hz, hafif distorsiyon, parazit) mix'te |
 | Seri etiketi / sayaç | `DER LEUCHTTURM · TAG 2 / 30` · `1.000 €` → sonda `2.000 €` |
-| Yeni setler | Şafakta kulübe (ranza, pencere, askılık + kep + sarı yağmurluk, mutfak saati, masa + iki fincan, telsiz köşesi), gündüz fener odası (prizma gökkuşakları, buğuda el izleri), spiral merdivenin dibi |
-| Yeni çizimler | Uyanma, telsiz, eldivenle silme (2 kare), hohlama, eğilip tahtayı kaldırma; martı: cama vurma, kep kapma, kepli duruş (`cap`, `capScream` hazır); polaroid (uyuyan sen + kapıda koyu yeşil yağmurluklu figür) |
+| Yeni setler | Şafakta kulübe (ranza, pencere, askılık + kep + koyu yeşil yağmurluk, mutfak saati, masa + iki fincan, telsiz köşesi), gündüz fener odası (prizma gökkuşakları, buğuda el izleri), spiral merdivenin dibi |
+| Yeni çizimler | Uyanma, telsiz, eldivenle silme (2 kare), hohlama, eğilip tahtayı kaldırma; martı: cama vurma, kep kapma, kepli duruş (`cap`, `capScream` hazır); polaroid (uyuyan sen + kapıda sarı yağmurluklu figür) |
 | Native move | Buğunun içinde beliren el izleri; gün ışığının prizmalarda gökkuşağına bölünmesi |
 | Sessizlikler | Hook (sadece parazit), durmuş saat (tıkırtı yok), hohlama (sert kesme), telsiz (müzik yok), cliffhanger |
 | Tekrar eden motifler | Hook → „… Stunden vorher", Henrik'in „Moin"i, arp teması, martı gag'i, sayaç, izleyiciye soru, „folgt" kartı. **Yeni motif: 3:12** (her bölümde bir yerde görünür) |

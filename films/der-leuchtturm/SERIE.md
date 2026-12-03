@@ -62,7 +62,7 @@ Adaya gidiyorsun. Senden önceki bekçi Henrik sana kuralların yazılı olduğu
 | Bölüm | İzleyiciye görünen (Henrik şüpheli) | Gerçek | Jens'e giden dürüst ipucu |
 |---|---|---|---|
 | 1 | Fotoğrafı var, kendisi yok. Kâğıtta: *„Am Steuer saß niemand."* | Henrik 30. gün tekneye binmedi; dümende kimse yoktu çünkü Jens kamarada saklanıyordu. | Jens bavulunu götürüyor; *„Mach das Licht an. Jeden Abend."* |
-| 2 | Telsizde 3:12'de „Henrik" aramış; ıslak yağmurluk; kural izleri önceden biliyor; polaroid: uyuyan sen, kapıda yağmurluklu biri | Telsizdeki Jens; yağmurluk ıslak çünkü Henrik gece nöbet tuttu; fotoğrafı Henrik pencereden çekti, kapıdaki Jens | Telsizdeki „**der Neue**" (Henrik hep „**der Nächste**" der); kapıdaki yağmurluk koyu yeşil, Henrik'inki sarı; uzakta tekne motoru |
+| 2 | Telsizde 3:12'de „Henrik" aramış; ıslak yağmurluk; kural izleri önceden biliyor; polaroid: uyuyan sen, kapıda yağmurluklu biri | Telsizdeki Jens; yağmurluk ıslak çünkü Henrik gece nöbet tuttu; fotoğrafı Henrik pencereden çekti, kapıdaki Jens | Telsizdeki „**der Neue**" (Henrik hep „**der Nächste**" der); kapıdaki yağmurluk sarı (Jens Tag 1'de sarı yağmurlukla), Henrik'inki koyu yeşil; uzakta tekne motoru |
 | 3 | Seyir defterindeki "senin" kaydının el yazısı Henrik'inkine çok benziyor | Henrik senin yerine kaydı tuttu: sen uyuyakalmıştın ve boş kayıt Jens'e „bekçi kuralı bozdu" demek olurdu | — |
 | 5 | Hansen'in 1923'ten gelen telsiz sesi Henrik'in adını söylüyor | Eski bir kayıt bandı; Jens çalıyor, korkutmak için | Bandın arkasında tekne motoru |
 | 6 | Bodrum kapısının anahtarı Henrik'in pipo kutusunda. *Kilidi kim kilitledi?* | Henrik kilitledi: „Unten" Jens'in ailesinin tüneli | — |
