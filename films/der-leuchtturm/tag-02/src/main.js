@@ -1,8 +1,8 @@
-// Der Leuchtturm · Tag 1. Page contract: window.DUR, render(t), READY, EV, TEXTS.
+// Der Leuchtturm · Tag 2. Page contract: window.DUR, render(t), READY, EV, TEXTS.
 import * as THREE from 'three';
 import { makePost } from './post_ts.js';
 import { DUR, SHOTS, S, T, VO, shotAt } from './story.js';
-import { buildSets } from './island.js';
+import { buildSets } from './sets.js';
 import { drawOverlay, overlayReady, texts, W, H } from './ui.js';
 
 const Q = new URLSearchParams(location.search), SS = +(Q.get('ss') ?? 1);
@@ -18,7 +18,7 @@ const post = makePost(renderer, SETS.scene, camera, W, H, { ssaa: SS });
 const V = post.vig.uniforms;
 await overlayReady();
 // shots drawn entirely in 2D (paper inserts, cards)
-const NO3D = new Set(['hook', 'flash', 'rule', 'log', 'note', 'end']);
+const NO3D = new Set(['hook', 'flash', 'rule', 'glass', 'dial', 'photo', 'end']);
 const _v = new THREE.Vector3();
 window.DUR = DUR;
 window.render = t => {
@@ -28,8 +28,8 @@ window.render = t => {
     const r = SETS.update(t, shot, camera, post, renderer);
     let tc = r.tiltC;
     if (tc == null) { camera.updateMatrixWorld(); r.hero.root.getWorldPosition(_v); _v.y += .7; _v.project(camera); tc = Math.min(.8, Math.max(.2, _v.y * .5 + .5)); }
-    const wide = ['boat', 'isle', 'night'].includes(shot.id);
-    post.dof.tiltAmt = shot.id.startsWith('hut') ? 8 : 16; post.dof.tiltC = tc; post.dof.tiltW = wide ? .06 : .09; post.dof.tiltF = .28; post.dof.maxCoc = Math.max(post.dof.maxCoc, 22);
+    const wide = shot.id === 'lamp';
+    post.dof.tiltAmt = ['dawn', 'gull', 'read', 'radio'].includes(shot.id) ? 8 : 16; post.dof.tiltC = tc; post.dof.tiltW = wide ? .06 : .09; post.dof.tiltF = .28; post.dof.maxCoc = Math.max(post.dof.maxCoc, 22);
     V.sat.value *= 1.12;
     post.composer.render();
   } else { renderer.setRenderTarget(null); renderer.setClearColor('#000'); renderer.clear(); }
@@ -40,7 +40,6 @@ window.EV = [
   ...VO.map(v => ({ t: v.t, type: 'vo', id: v.id })),
   ...SHOTS.map(s => ({ t: s.a, type: 'cut_' + s.id })),
   ...Object.entries(T).filter(([k, v]) => typeof v === 'number').map(([k, v]) => ({ t: v, type: k })),
-  ...T.rows.map((v, i) => ({ t: v, type: 'row' + i })),
 ];
 window.TEXTS = texts;
 window.READY = true;

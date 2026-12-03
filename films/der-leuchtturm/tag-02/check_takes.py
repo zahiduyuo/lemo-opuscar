@@ -12,7 +12,7 @@ only = set(sys.argv[1:])
 m = WhisperModel(os.environ.get('WHISPER_MODEL', 'small'), device='cpu', compute_type='int8')
 NUM = {'3': 'drei', '12': 'zwölf', '132': 'hundertzweiunddreißig', '41': 'einundvierzig', '8': 'acht', '2': 'zwei'}
 def norm(s):
-    s = s.lower().replace('ß', 'ss').replace("käpt'n", 'käptn').replace('käpt’n', 'käptn')
+    s = s.lower().replace('ß', 'ss').replace("'s ", 's ').replace('’s ', 's ').replace("käpt'n", 'käptn').replace('käpt’n', 'käptn')
     return [NUM.get(w, w).replace('ß', 'ss') for w in re.sub(r"[^\wäöü ]", ' ', s).split()]
 PROMPT = 'Leuchtturm, Henrik, Möwe, Käpt’n, Kaltensand, Küstenfunk, Ölzeug, Spiritus, Lederlappen, Prismen.'
 
