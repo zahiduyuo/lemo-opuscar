@@ -1,0 +1,62 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>@font-face{font-family:Jost;src:url(../fonts/Jost.ttf);font-weight:100 900}html,body{margin:0;background:#D9D2C4;overflow:hidden}canvas{display:block}</style>
+</head><body><canvas id="c"></canvas>
+<script src="../lib/figures.js"></script>
+<script>
+// Channel profile picture for "The Freezer": square, safe inside the centred circle crop.
+const W=innerWidth,H=innerHeight,cv=document.getElementById('c');cv.width=W;cv.height=H;const g=cv.getContext('2d');
+const S=W/1080; window.DUR=1;
+const C={ink:'#24242C',paper:'#F3F0EA',wall:'#D9D2C4',wallD:'#CBC3B3',money:'#3E9B5F',moneyD:'#2F7C4B',inside:'#3B4252',light:'#FFF1CC'};
+const rr=(x,y,w,h,r)=>{g.beginPath();g.roundRect(x,y,w,h,r);};
+const poly=p=>{g.beginPath();g.moveTo(...p[0]);for(const q of p.slice(1))g.lineTo(...q);g.closePath();};
+function bundle(x,y,w,h,a=0){g.save();g.translate(x,y);g.rotate(a);
+  g.fillStyle=C.money;rr(-w/2,-h/2,w,h,5);g.fill();g.strokeStyle=C.moneyD;g.lineWidth=3;g.stroke();
+  g.fillStyle=C.paper;g.fillRect(-w*.08,-h/2,w*.16,h);g.restore();}
+window.render=()=>{
+  g.setTransform(S,0,0,S,0,0);
+  // wall with block courses
+  g.fillStyle=C.wall;g.fillRect(0,0,1080,1080);
+  g.strokeStyle=C.wallD;g.lineWidth=3;
+  for(let y=40,i=0;y<1080;y+=72,i++){g.beginPath();g.moveTo(0,y);g.lineTo(1080,y);g.stroke();
+    for(let x=(i%2)*90-90;x<1080;x+=180){g.beginPath();g.moveTo(x,y);g.lineTo(x,y+72);g.stroke();}}
+  // warm pool of light from above
+  const rg=g.createRadialGradient(540,300,40,540,420,560);rg.addColorStop(0,'rgba(255,241,204,.75)');rg.addColorStop(1,'rgba(255,241,204,0)');
+  g.fillStyle=rg;g.fillRect(0,0,1080,1080);
+  // freezer geometry
+  const L=130,R=950,T=770,BK=694,dx=0,FB=1160;
+  // lid, open, leaning back behind the figure
+  poly([[L+20,BK],[R-20,BK],[R-60,BK-330],[L+60,BK-330]]);g.fillStyle='#F6F4EF';g.fill();g.strokeStyle=C.ink;g.lineWidth=11;g.lineJoin='round';g.stroke();
+  g.fillStyle='#E4E0D8';poly([[L+60,BK-26],[R-60,BK-26],[R-92,BK-300],[L+92,BK-300]]);g.fill();
+  // cold light spilling up the lid
+  g.fillStyle='rgba(205,225,240,.55)';poly([[L+60,BK-26],[R-60,BK-26],[R-80,BK-200],[L+80,BK-200]]);g.fill();
+  // YOU behind the freezer: shocked face, a bundle in each hand
+  const pose={hip:[0,190],spC:[-4,252],neck:[0,308],head:[0,352],kL:[-18,96],fL:[-38,0],kR:[18,96],fR:[38,0],
+    eL:[-86,262],hL:[-112,338],eR:[86,262],hR:[112,338]};
+  const J=FIG.draw(g,540,1330,1040,pose,'du',{face:'shock',lw:1.05});
+  // bundles held up in the hands
+  bundle(J.hL[0]-6,J.hL[1]-34,120,58,-0.35);bundle(J.hR[0]+6,J.hR[1]-34,120,58,0.35);
+  // re-draw the fingers over the bundles (small ink knobs)
+  g.fillStyle=C.ink;for(const h of [J.hL,J.hR]){g.beginPath();g.arc(h[0],h[1]-8,11,0,7);g.fill();}
+  // interior with a heap of money
+  poly([[L,T],[R,T],[R-30,BK],[L+30,BK]]);g.fillStyle=C.inside;g.fill();
+  g.save();poly([[L-40,T+4],[R+40,T+4],[R+40,BK-120],[L-40,BK-120]]);g.clip();
+  for(let row=0;row<4;row++)for(let i=0;i<9;i++){
+    const x=L+70+i*82+(row%2)*40, y=BK+52-row*26-Math.sin((i+.5)/9*Math.PI)*row*10;
+    if(x<R-40)bundle(x,y,76,30,(((i*7+row*3)%5)-2)*0.05);}
+  g.restore();
+  poly([[L,T],[R,T],[R-30,BK],[L+30,BK]]);g.strokeStyle=C.ink;g.lineWidth=11;g.stroke();
+  // body
+  rr(L,T,R-L,FB-T,16);g.fillStyle='#EEEBE4';g.fill();g.stroke();
+  g.fillStyle='#E2DDD2';g.fillRect(L+44,T+40,R-L-88,14);
+  g.fillStyle='#9C978C';rr(L+60,T+92,130,30,10);g.fill();
+  // snowflake on the front panel, so it reads as a freezer
+  const sx=540,sy=930,sr=62;g.strokeStyle='#8FA9BE';g.lineWidth=10;g.lineCap='round';
+  for(let k=0;k<6;k++){const a=k*Math.PI/3,c=Math.cos(a),s=Math.sin(a);
+    g.beginPath();g.moveTo(sx,sy);g.lineTo(sx+c*sr,sy+s*sr);g.stroke();
+    for(const sg of [-1,1]){const b=a+sg*0.7,m=0.58;g.beginPath();g.moveTo(sx+c*sr*m,sy+s*sr*m);g.lineTo(sx+c*sr*m+Math.cos(b)*22,sy+s*sr*m+Math.sin(b)*22);g.stroke();}}
+  // frost along the rim
+  g.fillStyle='rgba(255,255,255,.85)';for(let x=L+30;x<R-20;x+=46){g.beginPath();g.moveTo(x,T+6);g.lineTo(x+14,T+6);g.lineTo(x+7,T+18+((x/46)%3)*7);g.closePath();g.fill();}
+};
+document.fonts.load('600 40px Jost').then(()=>{render(0);window.READY=true;});
+</script></body></html>

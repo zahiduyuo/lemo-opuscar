@@ -1,0 +1,22 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>@font-face{font-family:Jost;src:url(../fonts/Jost.ttf);font-weight:100 900}html,body{margin:0;overflow:hidden}canvas{display:block}</style>
+</head><body><canvas id="c"></canvas>
+<script src="../lib/figures.js"></script>
+<script>
+// Channel profile picture for "Yellow Beanie": the hero's head is the logo. ?bg=night|wall
+const W=innerWidth,H=innerHeight,cv=document.getElementById('c');cv.width=W;cv.height=H;const g=cv.getContext('2d');
+const S=W/1080, Q=new URLSearchParams(location.search), BG=Q.get('bg')||'night'; window.DUR=1;
+window.render=()=>{
+  g.setTransform(S,0,0,S,0,0);
+  if(BG==='night'){g.fillStyle='#2F3646';g.fillRect(0,0,1080,1080);
+    const rg=g.createRadialGradient(540,430,60,540,500,600);rg.addColorStop(0,'rgba(255,241,204,.22)');rg.addColorStop(1,'rgba(255,241,204,0)');g.fillStyle=rg;g.fillRect(0,0,1080,1080);}
+  else{g.fillStyle='#D9D2C4';g.fillRect(0,0,1080,1080);g.strokeStyle='#CBC3B3';g.lineWidth=3;
+    for(let y=40,i=0;y<1080;y+=72,i++){g.beginPath();g.moveTo(0,y);g.lineTo(1080,y);g.stroke();for(let x=(i%2)*90-90;x<1080;x+=180){g.beginPath();g.moveTo(x,y);g.lineTo(x,y+72);g.stroke();}}
+    const rg=g.createRadialGradient(540,380,40,540,460,560);rg.addColorStop(0,'rgba(255,241,204,.8)');rg.addColorStop(1,'rgba(255,241,204,0)');g.fillStyle=rg;g.fillRect(0,0,1080,1080);}
+  // paper disc behind the head so the ink outline reads on the dark ground
+  if(BG==='night'){g.fillStyle='rgba(243,240,234,.06)';g.beginPath();g.arc(540,560,400,0,7);g.fill();}
+  FIG.draw(g,540,2290,1880,'stand','du',{face:'neutral',lw:.9});
+};
+document.fonts.load('600 40px Jost').then(()=>{render(0);window.READY=true;});
+</script></body></html>
